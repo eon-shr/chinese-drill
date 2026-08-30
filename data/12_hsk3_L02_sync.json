@@ -1,0 +1,434 @@
+{
+ "lesson_id": "12_hsk3_L02",
+ "title": "12 中級（HSK3）第2課 自己紹介・趣味",
+ "mp3": "12_hsk3_L02.mp3",
+ "duration_ms": 525120,
+ "items": [
+  {
+   "n": 1,
+   "t": 500
+  },
+  {
+   "n": 2,
+   "t": 61314
+  },
+  {
+   "n": 3,
+   "t": 105601
+  },
+  {
+   "n": 4,
+   "t": 151867
+  },
+  {
+   "n": 5,
+   "t": 218357
+  },
+  {
+   "n": 6,
+   "t": 275200
+  },
+  {
+   "n": 7,
+   "t": 325862
+  },
+  {
+   "n": 8,
+   "t": 374073
+  },
+  {
+   "n": 9,
+   "t": 439327
+  },
+  {
+   "n": 10,
+   "t": 470822
+  }
+ ],
+ "timeline": [
+  {
+   "t": 500,
+   "kind": "num",
+   "text": "第1题",
+   "pinyin": ""
+  },
+  {
+   "t": 3076,
+   "kind": "base",
+   "text": "我的生日是八月十六号。",
+   "pinyin": "Wǒ de shēngrì shì bāyuè shíliù hào."
+  },
+  {
+   "t": 14660,
+   "kind": "inst",
+   "text": "请用“什么时候”提问",
+   "pinyin": ""
+  },
+  {
+   "t": 24667,
+   "kind": "answer",
+   "text": "你的生日是什么时候？",
+   "pinyin": "Nǐ de shēngrì shì shénme shíhou?"
+  },
+  {
+   "t": 31459,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 35595,
+   "kind": "prompt",
+   "text": "私の誕生日は8月16日です。",
+   "pinyin": ""
+  },
+  {
+   "t": 51779,
+   "kind": "answer",
+   "text": "我的生日是八月十六号。",
+   "pinyin": "Wǒ de shēngrì shì bāyuè shíliù hào."
+  },
+  {
+   "t": 61314,
+   "kind": "num",
+   "text": "第2题",
+   "pinyin": ""
+  },
+  {
+   "t": 63914,
+   "kind": "base",
+   "text": "我是中文老师。",
+   "pinyin": "Wǒ shì Zhōngwén lǎoshī."
+  },
+  {
+   "t": 73074,
+   "kind": "inst",
+   "text": "请用“什么”提问",
+   "pinyin": ""
+  },
+  {
+   "t": 82086,
+   "kind": "answer",
+   "text": "你是做什么的？",
+   "pinyin": "Nǐ shì zuò shénme de?"
+  },
+  {
+   "t": 87701,
+   "kind": "inst",
+   "text": "请改成否定句",
+   "pinyin": ""
+  },
+  {
+   "t": 97361,
+   "kind": "answer",
+   "text": "我不是中文老师。",
+   "pinyin": "Wǒ bú shì Zhōngwén lǎoshī."
+  },
+  {
+   "t": 105601,
+   "kind": "num",
+   "text": "第3题",
+   "pinyin": ""
+  },
+  {
+   "t": 108273,
+   "kind": "base",
+   "text": "我想去日本留学。",
+   "pinyin": "Wǒ xiǎng qù Rìběn liúxué."
+  },
+  {
+   "t": 117936,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
+  },
+  {
+   "t": 128280,
+   "kind": "answer",
+   "text": "你想去日本留学吗？",
+   "pinyin": "Nǐ xiǎng qù Rìběn liúxué ma?"
+  },
+  {
+   "t": 134688,
+   "kind": "inst",
+   "text": "请改成否定句",
+   "pinyin": ""
+  },
+  {
+   "t": 144059,
+   "kind": "answer",
+   "text": "我不想去留学。",
+   "pinyin": "Wǒ bù xiǎng qù liúxué."
+  },
+  {
+   "t": 151867,
+   "kind": "num",
+   "text": "第4题",
+   "pinyin": ""
+  },
+  {
+   "t": 154491,
+   "kind": "base",
+   "text": "因为工作需要，所以我学习中文。",
+   "pinyin": "Yīnwèi gōngzuò xūyào, suǒyǐ wǒ xuéxí Zhōngwén."
+  },
+  {
+   "t": 168619,
+   "kind": "inst",
+   "text": "请用“为什么”提问",
+   "pinyin": ""
+  },
+  {
+   "t": 178254,
+   "kind": "answer",
+   "text": "你为什么学习中文？",
+   "pinyin": "Nǐ wèishénme xuéxí Zhōngwén?"
+  },
+  {
+   "t": 184590,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 188726,
+   "kind": "prompt",
+   "text": "仕事で必要なので、中国語を勉強しています。",
+   "pinyin": ""
+  },
+  {
+   "t": 207166,
+   "kind": "answer",
+   "text": "因为工作需要，所以我学习中文。",
+   "pinyin": "Yīnwèi gōngzuò xūyào, suǒyǐ wǒ xuéxí Zhōngwén."
+  },
+  {
+   "t": 218357,
+   "kind": "num",
+   "text": "第5题",
+   "pinyin": ""
+  },
+  {
+   "t": 220981,
+   "kind": "base",
+   "text": "我学中文快十年了。",
+   "pinyin": "Wǒ xué Zhōngwén kuài shí nián le."
+  },
+  {
+   "t": 231365,
+   "kind": "inst",
+   "text": "请用“几”提问",
+   "pinyin": ""
+  },
+  {
+   "t": 240893,
+   "kind": "answer",
+   "text": "你学了几年中文了？",
+   "pinyin": "Nǐ xuéle jǐ nián Zhōngwén le?"
+  },
+  {
+   "t": 247373,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 251508,
+   "kind": "prompt",
+   "text": "中国語を学んで10年近くになります。",
+   "pinyin": ""
+  },
+  {
+   "t": 266432,
+   "kind": "answer",
+   "text": "我学中文快十年了。",
+   "pinyin": "Wǒ xué Zhōngwén kuài shí nián le."
+  },
+  {
+   "t": 275200,
+   "kind": "num",
+   "text": "第6题",
+   "pinyin": ""
+  },
+  {
+   "t": 277848,
+   "kind": "base",
+   "text": "发音有点难。",
+   "pinyin": "Fāyīn yǒudiǎn nán."
+  },
+  {
+   "t": 286551,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
+  },
+  {
+   "t": 296103,
+   "kind": "answer",
+   "text": "发音难吗？",
+   "pinyin": "Fāyīn nán ma?"
+  },
+  {
+   "t": 301335,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 305471,
+   "kind": "prompt",
+   "text": "発音は少し難しいです。",
+   "pinyin": ""
+  },
+  {
+   "t": 318198,
+   "kind": "answer",
+   "text": "发音有点难。",
+   "pinyin": "Fāyīn yǒudiǎn nán."
+  },
+  {
+   "t": 325862,
+   "kind": "num",
+   "text": "第7题",
+   "pinyin": ""
+  },
+  {
+   "t": 328558,
+   "kind": "base",
+   "text": "你经常出差吗？",
+   "pinyin": "Nǐ jīngcháng chūchāi ma?"
+  },
+  {
+   "t": 337670,
+   "kind": "inst",
+   "text": "请用肯定句回答",
+   "pinyin": ""
+  },
+  {
+   "t": 347665,
+   "kind": "answer",
+   "text": "对，我经常出差。",
+   "pinyin": "Duì, wǒ jīngcháng chūchāi."
+  },
+  {
+   "t": 354313,
+   "kind": "inst",
+   "text": "请用否定句回答",
+   "pinyin": ""
+  },
+  {
+   "t": 364849,
+   "kind": "answer",
+   "text": "也不是，一年一次吧。",
+   "pinyin": "Yě bú shì, yì nián yí cì ba."
+  },
+  {
+   "t": 374073,
+   "kind": "num",
+   "text": "第8题",
+   "pinyin": ""
+  },
+  {
+   "t": 376720,
+   "kind": "base",
+   "text": "我会打高尔夫，可是打得不算好。",
+   "pinyin": "Wǒ huì dǎ gāo'ěrfū, kěshì dǎ de bú suàn hǎo."
+  },
+  {
+   "t": 390464,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
+  },
+  {
+   "t": 400700,
+   "kind": "answer",
+   "text": "你会打高尔夫吗？",
+   "pinyin": "Nǐ huì dǎ gāo'ěrfū ma?"
+  },
+  {
+   "t": 406940,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 411075,
+   "kind": "prompt",
+   "text": "ゴルフはできますが、あまり上手とは言えません。",
+   "pinyin": ""
+  },
+  {
+   "t": 428375,
+   "kind": "answer",
+   "text": "我会打高尔夫，可是打得不算好。",
+   "pinyin": "Wǒ huì dǎ gāo'ěrfū, kěshì dǎ de bú suàn hǎo."
+  },
+  {
+   "t": 439327,
+   "kind": "num",
+   "text": "第9题",
+   "pinyin": ""
+  },
+  {
+   "t": 442023,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 446159,
+   "kind": "prompt",
+   "text": "猫と犬ではどちらのほうが好きですか？",
+   "pinyin": ""
+  },
+  {
+   "t": 461286,
+   "kind": "answer",
+   "text": "猫和狗你比较喜欢哪个？",
+   "pinyin": "Māo hé gǒu nǐ bǐjiào xǐhuan nǎge?"
+  },
+  {
+   "t": 470822,
+   "kind": "num",
+   "text": "第10题",
+   "pinyin": ""
+  },
+  {
+   "t": 473518,
+   "kind": "base",
+   "text": "我是坐地铁来的。",
+   "pinyin": "Wǒ shì zuò dìtiě lái de."
+  },
+  {
+   "t": 483110,
+   "kind": "inst",
+   "text": "请用“怎么”提问",
+   "pinyin": ""
+  },
+  {
+   "t": 492085,
+   "kind": "answer",
+   "text": "你是怎么来的？",
+   "pinyin": "Nǐ shì zěnme lái de?"
+  },
+  {
+   "t": 497749,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 501885,
+   "kind": "prompt",
+   "text": "地下鉄で来たのです。",
+   "pinyin": ""
+  },
+  {
+   "t": 513713,
+   "kind": "answer",
+   "text": "我是坐地铁来的。",
+   "pinyin": "Wǒ shì zuò dìtiě lái de."
+  }
+ ]
+}

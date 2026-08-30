@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>中国語ドリル</title>
+<style>
+  :root {
+    --bg: #12141a;
+    --panel: #1c1f28;
+    --panel2: #262a36;
+    --fg: #e8eaf0;
+    --dim: #8a90a0;
+    --accent: #4da3ff;
+    --answer: #58d68d;
+    --prompt: #f0c04d;
+    --border: #333846;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Microsoft YaHei", sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column;
+    overflow-x: hidden;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  header {
+    padding: 10px 14px; display: flex; gap: 10px; align-items: center;
+    background: var(--panel); border-bottom: 1px solid var(--border);
+  }
+  header h1 { font-size: 15px; font-weight: 600; white-space: nowrap; }
+  select {
+    flex: 1; min-width: 0; background: var(--panel2); color: var(--fg);
+    border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 14px;
+  }
+  #display {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 24px 18px; gap: 14px; min-height: 220px; width: 100%;
+  }
+  #display > * { max-width: 100%; min-width: 0; }
+  #kindTag {
+    font-size: 12px; letter-spacing: 2px; color: var(--dim);
+    border: 1px solid var(--border); border-radius: 999px; padding: 3px 12px;
+  }
+  #mainText { font-size: clamp(26px, 7vw, 44px); font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+  #pinyinText { font-size: clamp(15px, 4vw, 20px); color: var(--dim); overflow-wrap: anywhere; }
+  #mainText.kind-inst { color: var(--accent); }
+  #mainText.kind-answer { color: var(--answer); }
+  #mainText.kind-prompt { color: var(--prompt); font-size: clamp(20px, 5.5vw, 32px); }
+  #mainText.kind-num { color: var(--dim); }
+
+  #controls { padding: 8px 16px 4px; }
+  #seekRow { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--dim); font-variant-numeric: tabular-nums; }
+  input[type=range] { flex: 1; accent-color: var(--accent); height: 24px; }
+  #buttons { display: flex; justify-content: center; align-items: center; gap: 26px; padding: 10px 0 6px; }
+  .ctl {
+    background: var(--panel2); color: var(--fg); border: 1px solid var(--border);
+    border-radius: 50%; width: 58px; height: 58px; font-size: 22px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .ctl:active { background: var(--border); }
+  #playBtn { width: 74px; height: 74px; font-size: 30px; background: var(--accent); color: #08121f; border: none; }
+
+  #grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr));
+    gap: 8px; padding: 12px 16px calc(20px + env(safe-area-inset-bottom));
+  }
+  .qbtn {
+    background: var(--panel2); color: var(--fg); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 0; font-size: 16px; cursor: pointer; text-align: center;
+  }
+  .qbtn.active { background: var(--accent); color: #08121f; font-weight: 700; border-color: var(--accent); }
+  #status { text-align: center; color: var(--dim); font-size: 13px; padding: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>中国語ドリル</h1>
+  <select id="lessonSel"></select>
+</header>
+
+<div id="display">
+  <span id="kindTag">－</span>
+  <div id="mainText">レッスンを選んでください</div>
+  <div id="pinyinText"></div>
+</div>
+
+<div id="controls">
+  <div id="seekRow">
+    <span id="curTime">0:00</span>
+    <input type="range" id="seek" min="0" max="100" step="0.1" value="0">
+    <span id="totTime">0:00</span>
+  </div>
+  <div id="buttons">
+    <button class="ctl" id="prevBtn" title="前の問題">⏮</button>
+    <button class="ctl" id="playBtn" title="再生/停止">▶</button>
+    <button class="ctl" id="nextBtn" title="次の問題">⏭</button>
+  </div>
+</div>
+
+<div id="status"></div>
+<div id="grid"></div>
+
+<audio id="player" preload="metadata"></audio>
+
+<script>
+const KIND_LABEL = { num: "問題", base: "元文", inst: "指示", prompt: "出題", answer: "解答" };
+
+const player = document.getElementById("player");
+const lessonSel = document.getElementById("lessonSel");
+const kindTag = document.getElementById("kindTag");
+const mainText = document.getElementById("mainText");
+const pinyinText = document.getElementById("pinyinText");
+const seek = document.getElementById("seek");
+const curTime = document.getElementById("curTime");
+const totTime = document.getElementById("totTime");
+const playBtn = document.getElementById("playBtn");
+const grid = document.getElementById("grid");
+const statusEl = document.getElementById("status");
+
+let lessons = [];       // manifest
+let sync = null;        // 現在レッスンの同期データ
+let seeking = false;
+
+function fmt(sec) {
+  sec = Math.max(0, Math.floor(sec));
+  return Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+}
+
+async function loadManifest() {
+  const res = await fetch("data/lessons.json");
+  lessons = await res.json();
+  lessonSel.innerHTML = lessons.map((l, i) =>
+    `<option value="${i}">${l.stem.replace(/_/g, " ")}　${l.title}</option>`).join("");
+  const saved = JSON.parse(localStorage.getItem("cndrill") || "null");
+  let idx = 0, t = 0;
+  if (saved) {
+    const found = lessons.findIndex(l => l.stem === saved.stem);
+    if (found >= 0) { idx = found; t = saved.t || 0; }
+  }
+  lessonSel.value = idx;
+  await loadLesson(idx, t);
+}
+
+async function loadLesson(idx, startSec = 0) {
+  const l = lessons[idx];
+  statusEl.textContent = "読み込み中…";
+  const res = await fetch(`data/${l.stem}_sync.json`);
+  sync = await res.json();
+  player.src = `audio/${l.stem}.mp3`;
+  player.load();
+  if (startSec > 0) {
+    player.addEventListener("loadedmetadata", () => { player.currentTime = startSec; }, { once: true });
+  }
+  seek.max = sync.duration_ms / 1000;
+  totTime.textContent = fmt(sync.duration_ms / 1000);
+  buildGrid();
+  kindTag.textContent = "－";
+  mainText.textContent = sync.title;
+  mainText.className = "";
+  pinyinText.textContent = "";
+  statusEl.textContent = `全${sync.items.length}問`;
+  if ("mediaSession" in navigator) {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: sync.title, artist: "中国語ドリル", album: l.stem,
+    });
+  }
+}
+
+function buildGrid() {
+  grid.innerHTML = "";
+  sync.items.forEach((it, i) => {
+    const b = document.createElement("button");
+    b.className = "qbtn";
+    b.textContent = it.n;
+    b.onclick = () => { player.currentTime = it.t / 1000 + 0.01; player.play(); };
+    grid.appendChild(b);
+  });
+}
+
+function currentItemIndex() {
+  if (!sync) return -1;
+  const ms = player.currentTime * 1000;
+  let idx = -1;
+  for (let i = 0; i < sync.items.length; i++) {
+    if (sync.items[i].t <= ms + 200) idx = i; else break;
+  }
+  return idx;
+}
+
+function updateDisplay() {
+  if (!sync) return;
+  const ms = player.currentTime * 1000;
+  let cue = null;
+  for (const c of sync.timeline) {
+    if (c.t <= ms + 200) cue = c; else break;
+  }
+  if (cue) {
+    kindTag.textContent = KIND_LABEL[cue.kind] || cue.kind;
+    mainText.textContent = cue.text;
+    mainText.className = "kind-" + cue.kind;
+    pinyinText.textContent = cue.pinyin || "";
+  }
+  const qi = currentItemIndex();
+  [...grid.children].forEach((b, i) => b.classList.toggle("active", i === qi));
+}
+
+player.addEventListener("timeupdate", () => {
+  if (!seeking) {
+    seek.value = player.currentTime;
+    curTime.textContent = fmt(player.currentTime);
+  }
+  updateDisplay();
+  if (sync && Math.floor(player.currentTime) % 5 === 0) {
+    localStorage.setItem("cndrill", JSON.stringify({
+      stem: lessons[lessonSel.value].stem, t: player.currentTime,
+    }));
+  }
+});
+player.addEventListener("play", () => { playBtn.textContent = "⏸"; });
+player.addEventListener("pause", () => { playBtn.textContent = "▶"; });
+
+playBtn.onclick = () => { player.paused ? player.play() : player.pause(); };
+
+function gotoItem(i) {
+  if (!sync || i < 0 || i >= sync.items.length) return;
+  player.currentTime = sync.items[i].t / 1000 + 0.01;
+  updateDisplay();
+}
+document.getElementById("prevBtn").onclick = () => {
+  const qi = currentItemIndex();
+  if (qi < 0) return;
+  // 問題の頭から3秒以上経っていれば頭出し、それ以内なら前の問題へ
+  const intoSec = player.currentTime - sync.items[qi].t / 1000;
+  gotoItem(intoSec > 3 ? qi : qi - 1);
+};
+document.getElementById("nextBtn").onclick = () => gotoItem(currentItemIndex() + 1);
+
+seek.addEventListener("input", () => {
+  seeking = true;
+  curTime.textContent = fmt(seek.value);
+});
+seek.addEventListener("change", () => {
+  player.currentTime = parseFloat(seek.value);
+  seeking = false;
+  updateDisplay();
+});
+
+lessonSel.addEventListener("change", () => loadLesson(parseInt(lessonSel.value)));
+
+if ("mediaSession" in navigator) {
+  navigator.mediaSession.setActionHandler("previoustrack", () => document.getElementById("prevBtn").onclick());
+  navigator.mediaSession.setActionHandler("nexttrack", () => document.getElementById("nextBtn").onclick());
+}
+
+loadManifest().catch(e => { statusEl.textContent = "読み込みエラー: " + e; });
+</script>
+</body>
+</html>

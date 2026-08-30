@@ -1,0 +1,198 @@
+[
+ {
+  "stem": "01_hsk1&2_L01",
+  "lesson_id": "01_hsk1&2_L01",
+  "title": "01 初級（HSK1-2）第1課 日常フレーズ",
+  "items": 10,
+  "duration_ms": 446252
+ },
+ {
+  "stem": "02_hsk1&2_L02",
+  "lesson_id": "02_hsk1&2_L02",
+  "title": "02 初級（HSK1-2）第2課 あいさつ・決まり文句（瞬間作文）",
+  "items": 10,
+  "duration_ms": 272563
+ },
+ {
+  "stem": "03_hsk1&2_L03",
+  "lesson_id": "03_hsk1&2_L03",
+  "title": "03 初級（HSK1-2）第3課 時間・起床",
+  "items": 10,
+  "duration_ms": 420150
+ },
+ {
+  "stem": "04_hsk1&2_L04",
+  "lesson_id": "04_hsk1&2_L04",
+  "title": "04 初級（HSK1-2）第4課 買い物",
+  "items": 10,
+  "duration_ms": 404266
+ },
+ {
+  "stem": "05_hsk1&2_L05",
+  "lesson_id": "05_hsk1&2_L05",
+  "title": "05 初級（HSK1-2）第5課 一日の行動",
+  "items": 10,
+  "duration_ms": 385687
+ },
+ {
+  "stem": "06_hsk1&2_L06",
+  "lesson_id": "06_hsk1&2_L06",
+  "title": "06 初級（HSK1-2）第6課 食事",
+  "items": 10,
+  "duration_ms": 346725
+ },
+ {
+  "stem": "07_hsk1&2_L07",
+  "lesson_id": "07_hsk1&2_L07",
+  "title": "07 初級（HSK1-2）第7課 聞き返し・お願い",
+  "items": 10,
+  "duration_ms": 320169
+ },
+ {
+  "stem": "08_hsk1&2_L08",
+  "lesson_id": "08_hsk1&2_L08",
+  "title": "08 初級（HSK1-2）第8課 朝と夜（独り言）",
+  "items": 10,
+  "duration_ms": 343752
+ },
+ {
+  "stem": "09_hsk1&2_L09",
+  "lesson_id": "09_hsk1&2_L09",
+  "title": "09 初級（HSK1-2）第9課 移動・外出",
+  "items": 10,
+  "duration_ms": 314125
+ },
+ {
+  "stem": "10_hsk1&2_L10",
+  "lesson_id": "10_hsk1&2_L10",
+  "title": "10 初級（HSK1-2）第10課 気持ち・様子",
+  "items": 10,
+  "duration_ms": 308045
+ },
+ {
+  "stem": "11_hsk3_L01",
+  "lesson_id": "11_hsk3_L01",
+  "title": "11 中級（HSK3）第1課 会話と日常",
+  "items": 10,
+  "duration_ms": 504896
+ },
+ {
+  "stem": "12_hsk3_L02",
+  "lesson_id": "12_hsk3_L02",
+  "title": "12 中級（HSK3）第2課 自己紹介・趣味",
+  "items": 10,
+  "duration_ms": 525120
+ },
+ {
+  "stem": "13_hsk3_L03",
+  "lesson_id": "13_hsk3_L03",
+  "title": "13 中級（HSK3）第3課 体調・お願い",
+  "items": 10,
+  "duration_ms": 398871
+ },
+ {
+  "stem": "14_hsk3_L04",
+  "lesson_id": "14_hsk3_L04",
+  "title": "14 中級（HSK3）第4課 週末・予定・お誘い",
+  "items": 10,
+  "duration_ms": 407411
+ },
+ {
+  "stem": "15_hsk3_L05",
+  "lesson_id": "15_hsk3_L05",
+  "title": "15 中級（HSK3）第5課 趣味・娯楽",
+  "items": 10,
+  "duration_ms": 449481
+ },
+ {
+  "stem": "16_hsk3_L06",
+  "lesson_id": "16_hsk3_L06",
+  "title": "16 中級（HSK3）第6課 天気・季節",
+  "items": 10,
+  "duration_ms": 426280
+ },
+ {
+  "stem": "17_hsk3_L07",
+  "lesson_id": "17_hsk3_L07",
+  "title": "17 中級（HSK3）第7課 仕事",
+  "items": 10,
+  "duration_ms": 421635
+ },
+ {
+  "stem": "18_hsk3_L08",
+  "lesson_id": "18_hsk3_L08",
+  "title": "18 中級（HSK3）第8課 レストラン",
+  "items": 10,
+  "duration_ms": 412568
+ },
+ {
+  "stem": "19_hsk3_L09",
+  "lesson_id": "19_hsk3_L09",
+  "title": "19 中級（HSK3）第9課 食の好み・食事の独り言",
+  "items": 10,
+  "duration_ms": 376048
+ },
+ {
+  "stem": "20_hsk3_L10",
+  "lesson_id": "20_hsk3_L10",
+  "title": "20 中級（HSK3）第10課 家事・独り言",
+  "items": 10,
+  "duration_ms": 346826
+ },
+ {
+  "stem": "21_hsk3_L11",
+  "lesson_id": "21_hsk3_L11",
+  "title": "21 中級（HSK3）第11課 身だしなみ・服",
+  "items": 10,
+  "duration_ms": 324310
+ },
+ {
+  "stem": "22_hsk3_L12",
+  "lesson_id": "22_hsk3_L12",
+  "title": "22 中級（HSK3）第12課 出身・家族・海外",
+  "items": 10,
+  "duration_ms": 540784
+ },
+ {
+  "stem": "23_hsk3_L13",
+  "lesson_id": "23_hsk3_L13",
+  "title": "23 中級（HSK3）第13課 連絡・トラブル",
+  "items": 10,
+  "duration_ms": 410799
+ },
+ {
+  "stem": "24_hsk3_L14",
+  "lesson_id": "24_hsk3_L14",
+  "title": "24 中級（HSK3）第14課 健康・生活リズム",
+  "items": 10,
+  "duration_ms": 433295
+ },
+ {
+  "stem": "25_hsk3_L15",
+  "lesson_id": "25_hsk3_L15",
+  "title": "25 中級（HSK3）第15課 街で・宿泊",
+  "items": 10,
+  "duration_ms": 404287
+ },
+ {
+  "stem": "26_hsk4_L01",
+  "lesson_id": "26_hsk4_L01",
+  "title": "26 中級（HSK4）第1課 語順・文法（補語・比較・把・被）",
+  "items": 10,
+  "duration_ms": 407705
+ },
+ {
+  "stem": "27_hsk4_L02",
+  "lesson_id": "27_hsk4_L02",
+  "title": "27 中級（HSK4）第2課 可能補語・方向補語（瞬間作文）",
+  "items": 10,
+  "duration_ms": 342911
+ },
+ {
+  "stem": "28_hsk4_L03",
+  "lesson_id": "28_hsk4_L03",
+  "title": "28 中級（HSK4）第3課 複文・接続パターン（瞬間作文）",
+  "items": 10,
+  "duration_ms": 359408
+ }
+]

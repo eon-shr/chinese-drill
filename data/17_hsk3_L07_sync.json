@@ -1,0 +1,368 @@
+{
+ "lesson_id": "17_hsk3_L07",
+ "title": "17 中級（HSK3）第7課 仕事",
+ "mp3": "17_hsk3_L07.mp3",
+ "duration_ms": 421635,
+ "items": [
+  {
+   "n": 1,
+   "t": 500
+  },
+  {
+   "n": 2,
+   "t": 59802
+  },
+  {
+   "n": 3,
+   "t": 87733
+  },
+  {
+   "n": 4,
+   "t": 135812
+  },
+  {
+   "n": 5,
+   "t": 182426
+  },
+  {
+   "n": 6,
+   "t": 246864
+  },
+  {
+   "n": 7,
+   "t": 277964
+  },
+  {
+   "n": 8,
+   "t": 331806
+  },
+  {
+   "n": 9,
+   "t": 361873
+  },
+  {
+   "n": 10,
+   "t": 391832
+  }
+ ],
+ "timeline": [
+  {
+   "t": 500,
+   "kind": "num",
+   "text": "第1题",
+   "pinyin": ""
+  },
+  {
+   "t": 3076,
+   "kind": "base",
+   "text": "我还没准备会议的资料。",
+   "pinyin": "Wǒ hái méi zhǔnbèi huìyì de zīliào."
+  },
+  {
+   "t": 14108,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
+  },
+  {
+   "t": 24847,
+   "kind": "answer",
+   "text": "你准备会议的资料了吗？",
+   "pinyin": "Nǐ zhǔnbèi huìyì de zīliào le ma?"
+  },
+  {
+   "t": 31807,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 35943,
+   "kind": "prompt",
+   "text": "まだ会議の資料を準備していません。",
+   "pinyin": ""
+  },
+  {
+   "t": 50627,
+   "kind": "answer",
+   "text": "我还没准备会议的资料。",
+   "pinyin": "Wǒ hái méi zhǔnbèi huìyì de zīliào."
+  },
+  {
+   "t": 59802,
+   "kind": "num",
+   "text": "第2题",
+   "pinyin": ""
+  },
+  {
+   "t": 62402,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 66538,
+   "kind": "prompt",
+   "text": "メールに返信しなければなりません。",
+   "pinyin": ""
+  },
+  {
+   "t": 79902,
+   "kind": "answer",
+   "text": "我要回复邮件。",
+   "pinyin": "Wǒ yào huífù yóujiàn."
+  },
+  {
+   "t": 87733,
+   "kind": "num",
+   "text": "第3题",
+   "pinyin": ""
+  },
+  {
+   "t": 90405,
+   "kind": "base",
+   "text": "明天几点开会来着？",
+   "pinyin": "Míngtiān jǐ diǎn kāihuì láizhe?"
+  },
+  {
+   "t": 100549,
+   "kind": "inst",
+   "text": "请用肯定句回答",
+   "pinyin": ""
+  },
+  {
+   "t": 110149,
+   "kind": "answer",
+   "text": "定了，十点。",
+   "pinyin": "Dìng le, shí diǎn."
+  },
+  {
+   "t": 116220,
+   "kind": "inst",
+   "text": "请用否定句回答",
+   "pinyin": ""
+  },
+  {
+   "t": 126684,
+   "kind": "answer",
+   "text": "还没决定，等通知。",
+   "pinyin": "Hái méi juédìng, děng tōngzhī."
+  },
+  {
+   "t": 135812,
+   "kind": "num",
+   "text": "第4题",
+   "pinyin": ""
+  },
+  {
+   "t": 138436,
+   "kind": "base",
+   "text": "今天忙不忙？",
+   "pinyin": "Jīntiān máng bu máng?"
+  },
+  {
+   "t": 146995,
+   "kind": "inst",
+   "text": "请用肯定句回答",
+   "pinyin": ""
+  },
+  {
+   "t": 157675,
+   "kind": "answer",
+   "text": "我忙死了，每天都加班。",
+   "pinyin": "Wǒ máng sǐ le, měitiān dōu jiābān."
+  },
+  {
+   "t": 165331,
+   "kind": "inst",
+   "text": "请用否定句回答",
+   "pinyin": ""
+  },
+  {
+   "t": 174786,
+   "kind": "answer",
+   "text": "今天不太忙。",
+   "pinyin": "Jīntiān bú tài máng."
+  },
+  {
+   "t": 182426,
+   "kind": "num",
+   "text": "第5题",
+   "pinyin": ""
+  },
+  {
+   "t": 185050,
+   "kind": "base",
+   "text": "我在市中心工作，离家不远。",
+   "pinyin": "Wǒ zài shìzhōngxīn gōngzuò, lí jiā bù yuǎn."
+  },
+  {
+   "t": 198458,
+   "kind": "inst",
+   "text": "请用“哪里”提问",
+   "pinyin": ""
+  },
+  {
+   "t": 207733,
+   "kind": "answer",
+   "text": "你在哪里工作？",
+   "pinyin": "Nǐ zài nǎlǐ gōngzuò?"
+  },
+  {
+   "t": 213541,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 217677,
+   "kind": "prompt",
+   "text": "市の中心部で働いていて、家から遠くありません。",
+   "pinyin": ""
+  },
+  {
+   "t": 236129,
+   "kind": "answer",
+   "text": "我在市中心工作，离家不远。",
+   "pinyin": "Wǒ zài shìzhōngxīn gōngzuò, lí jiā bù yuǎn."
+  },
+  {
+   "t": 246864,
+   "kind": "num",
+   "text": "第6题",
+   "pinyin": ""
+  },
+  {
+   "t": 249512,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 253648,
+   "kind": "prompt",
+   "text": "先に仕事を終わらせてから家に帰ります。",
+   "pinyin": ""
+  },
+  {
+   "t": 269124,
+   "kind": "answer",
+   "text": "先做完工作再回家。",
+   "pinyin": "Xiān zuòwán gōngzuò zài huí jiā."
+  },
+  {
+   "t": 277964,
+   "kind": "num",
+   "text": "第7题",
+   "pinyin": ""
+  },
+  {
+   "t": 280660,
+   "kind": "base",
+   "text": "我最近一直很忙。",
+   "pinyin": "Wǒ zuìjìn yìzhí hěn máng."
+  },
+  {
+   "t": 290491,
+   "kind": "inst",
+   "text": "请改成正反疑问句",
+   "pinyin": ""
+  },
+  {
+   "t": 300295,
+   "kind": "answer",
+   "text": "你最近忙不忙？",
+   "pinyin": "Nǐ zuìjìn máng bu máng?"
+  },
+  {
+   "t": 306127,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 310263,
+   "kind": "prompt",
+   "text": "最近ずっと忙しいです。",
+   "pinyin": ""
+  },
+  {
+   "t": 323398,
+   "kind": "answer",
+   "text": "我最近一直很忙。",
+   "pinyin": "Wǒ zuìjìn yìzhí hěn máng."
+  },
+  {
+   "t": 331806,
+   "kind": "num",
+   "text": "第8题",
+   "pinyin": ""
+  },
+  {
+   "t": 334454,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 338590,
+   "kind": "prompt",
+   "text": "今日は仕事が順調に終わりました。",
+   "pinyin": ""
+  },
+  {
+   "t": 352817,
+   "kind": "answer",
+   "text": "今天工作顺利结束了。",
+   "pinyin": "Jīntiān gōngzuò shùnlì jiéshù le."
+  },
+  {
+   "t": 361873,
+   "kind": "num",
+   "text": "第9题",
+   "pinyin": ""
+  },
+  {
+   "t": 364569,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 368705,
+   "kind": "prompt",
+   "text": "よかったですね、お疲れさまでした。",
+   "pinyin": ""
+  },
+  {
+   "t": 382921,
+   "kind": "answer",
+   "text": "太好了，辛苦你了。",
+   "pinyin": "Tài hǎo le, xīnkǔ nǐ le."
+  },
+  {
+   "t": 391832,
+   "kind": "num",
+   "text": "第10题",
+   "pinyin": ""
+  },
+  {
+   "t": 394528,
+   "kind": "inst",
+   "text": "请把日语翻译成中文",
+   "pinyin": ""
+  },
+  {
+   "t": 398664,
+   "kind": "prompt",
+   "text": "一緒に頑張りましょう。",
+   "pinyin": ""
+  },
+  {
+   "t": 410444,
+   "kind": "answer",
+   "text": "我们一起加油吧。",
+   "pinyin": "Wǒmen yìqǐ jiāyóu ba."
+  }
+ ]
+}
