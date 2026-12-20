@@ -2,7 +2,7 @@
  "lesson_id": "03_hsk1&2_L03",
  "title": "03 初級（HSK1-2）第3課 時間・起床",
  "mp3": "03_hsk1&2_L03.mp3",
- "duration_ms": 420150,
+ "duration_ms": 393671,
  "items": [
   {
    "n": 1,
@@ -10,386 +10,326 @@
   },
   {
    "n": 2,
-   "t": 25611
+   "t": 23035
   },
   {
    "n": 3,
-   "t": 75457
+   "t": 70282
   },
   {
    "n": 4,
-   "t": 129924
+   "t": 122076
   },
   {
    "n": 5,
-   "t": 155011
+   "t": 144539
   },
   {
    "n": 6,
-   "t": 199441
+   "t": 186346
   },
   {
    "n": 7,
-   "t": 246260
+   "t": 230516
   },
   {
    "n": 8,
-   "t": 299526
+   "t": 281087
   },
   {
    "n": 9,
-   "t": 324217
+   "t": 303130
   },
   {
    "n": 10,
-   "t": 373811
+   "t": 350028
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 7212,
+   "t": 4636,
    "kind": "prompt",
    "text": "今何時ですか？",
    "pinyin": ""
   },
   {
-   "t": 18043,
+   "t": 15467,
    "kind": "answer",
    "text": "现在几点了？",
    "pinyin": "Xiànzài jǐ diǎn le?"
   },
   {
-   "t": 25611,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 28211,
+   "t": 23035,
    "kind": "base",
    "text": "马上七点了。",
    "pinyin": "Mǎshàng qī diǎn le."
   },
   {
-   "t": 36771,
+   "t": 31595,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 46682,
+   "t": 41507,
    "kind": "answer",
    "text": "马上七点了吗？",
    "pinyin": "Mǎshàng qī diǎn le ma?"
   },
   {
-   "t": 52442,
+   "t": 47266,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 56578,
+   "t": 51402,
    "kind": "prompt",
    "text": "もうすぐ7時です。",
    "pinyin": ""
   },
   {
-   "t": 67890,
+   "t": 62714,
    "kind": "answer",
    "text": "马上七点了。",
    "pinyin": "Mǎshàng qī diǎn le."
   },
   {
-   "t": 75457,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 78129,
+   "t": 70282,
    "kind": "base",
    "text": "电影七点半开始。",
    "pinyin": "Diànyǐng qī diǎn bàn kāishǐ."
   },
   {
-   "t": 88249,
+   "t": 80401,
    "kind": "inst",
    "text": "请用“几点”提问",
    "pinyin": ""
   },
   {
-   "t": 97621,
+   "t": 89773,
    "kind": "answer",
    "text": "电影几点开始？",
    "pinyin": "Diànyǐng jǐ diǎn kāishǐ?"
   },
   {
-   "t": 103644,
+   "t": 95797,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 107780,
+   "t": 99933,
    "kind": "prompt",
    "text": "映画は7時半に始まります。",
    "pinyin": ""
   },
   {
-   "t": 121348,
+   "t": 113500,
    "kind": "answer",
    "text": "电影七点半开始。",
    "pinyin": "Diànyǐng qī diǎn bàn kāishǐ."
   },
   {
-   "t": 129924,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 132548,
+   "t": 122076,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 136683,
+   "t": 126212,
    "kind": "prompt",
    "text": "今日は何日ですか？",
    "pinyin": ""
   },
   {
-   "t": 147779,
+   "t": 137308,
    "kind": "answer",
    "text": "今天几号？",
    "pinyin": "Jīntiān jǐ hào?"
   },
   {
-   "t": 155011,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 157635,
+   "t": 144539,
    "kind": "base",
    "text": "今天星期三。",
    "pinyin": "Jīntiān xīngqīsān."
   },
   {
-   "t": 166338,
+   "t": 153243,
    "kind": "inst",
    "text": "请用“几”提问",
    "pinyin": ""
   },
   {
-   "t": 175470,
+   "t": 162375,
    "kind": "answer",
    "text": "今天星期几？",
    "pinyin": "Jīntiān xīngqī jǐ?"
   },
   {
-   "t": 181374,
+   "t": 168278,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 191106,
+   "t": 178010,
    "kind": "answer",
    "text": "今天不是星期三。",
    "pinyin": "Jīntiān bú shì xīngqīsān."
   },
   {
-   "t": 199441,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 202089,
+   "t": 186346,
    "kind": "base",
    "text": "明天要早起吗？",
    "pinyin": "Míngtiān yào zǎoqǐ ma?"
   },
   {
-   "t": 210937,
+   "t": 195194,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 221329,
+   "t": 205585,
    "kind": "answer",
    "text": "是的，要六点起床。",
    "pinyin": "Shì de, yào liù diǎn qǐchuáng."
   },
   {
-   "t": 228552,
+   "t": 212809,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 238260,
+   "t": 222517,
    "kind": "answer",
    "text": "明天不用早起。",
    "pinyin": "Míngtiān búyòng zǎoqǐ."
   },
   {
-   "t": 246260,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 248956,
+   "t": 230516,
    "kind": "base",
    "text": "我要再睡十分钟。",
    "pinyin": "Wǒ yào zài shuì shí fēnzhōng."
   },
   {
-   "t": 258691,
+   "t": 240252,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 269035,
+   "t": 250596,
    "kind": "answer",
    "text": "你要再睡十分钟吗？",
    "pinyin": "Nǐ yào zài shuì shí fēnzhōng ma?"
   },
   {
-   "t": 275443,
+   "t": 257004,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 279579,
+   "t": 261139,
    "kind": "prompt",
    "text": "もう10分寝ます。",
    "pinyin": ""
   },
   {
-   "t": 291190,
+   "t": 272751,
    "kind": "answer",
    "text": "我要再睡十分钟。",
    "pinyin": "Wǒ yào zài shuì shí fēnzhōng."
   },
   {
-   "t": 299526,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 302174,
+   "t": 281087,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 306310,
+   "t": 285223,
    "kind": "prompt",
    "text": "寝坊しました！",
    "pinyin": ""
   },
   {
-   "t": 316721,
+   "t": 295634,
    "kind": "answer",
    "text": "我睡过头了！",
    "pinyin": "Wǒ shuì guòtóu le!"
   },
   {
-   "t": 324217,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 326913,
+   "t": 303130,
    "kind": "base",
    "text": "我快要迟到了。",
    "pinyin": "Wǒ kuàiyào chídào le."
   },
   {
-   "t": 335545,
+   "t": 311762,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 345456,
+   "t": 321673,
    "kind": "answer",
    "text": "你快要迟到了吗？",
    "pinyin": "Nǐ kuàiyào chídào le ma?"
   },
   {
-   "t": 351240,
+   "t": 327457,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 355376,
+   "t": 331593,
    "kind": "prompt",
    "text": "遅刻しそうです。",
    "pinyin": ""
   },
   {
-   "t": 366196,
+   "t": 342413,
    "kind": "answer",
    "text": "我快要迟到了。",
    "pinyin": "Wǒ kuàiyào chídào le."
   },
   {
-   "t": 373811,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 376507,
+   "t": 350028,
    "kind": "base",
    "text": "明天放假。",
    "pinyin": "Míngtiān fàngjià."
   },
   {
-   "t": 384635,
+   "t": 358156,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 394475,
+   "t": 367996,
    "kind": "answer",
    "text": "明天放假吗？",
    "pinyin": "Míngtiān fàngjià ma?"
   },
   {
-   "t": 400139,
+   "t": 373660,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 409366,
+   "t": 382887,
    "kind": "answer",
    "text": "明天不放假。",
    "pinyin": "Míngtiān bú fàngjià."

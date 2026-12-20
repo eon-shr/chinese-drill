@@ -2,7 +2,7 @@
  "lesson_id": "02_hsk1&2_L02",
  "title": "02 初級（HSK1-2）第2課 あいさつ・決まり文句（瞬間作文）",
  "mp3": "02_hsk1&2_L02.mp3",
- "duration_ms": 272563,
+ "duration_ms": 246084,
  "items": [
   {
    "n": 1,
@@ -10,290 +10,230 @@
   },
   {
    "n": 2,
-   "t": 41018
+   "t": 38442
   },
   {
    "n": 3,
-   "t": 65650
+   "t": 60474
   },
   {
    "n": 4,
-   "t": 93317
+   "t": 85469
   },
   {
    "n": 5,
-   "t": 120288
+   "t": 109816
   },
   {
    "n": 6,
-   "t": 145099
+   "t": 132004
   },
   {
    "n": 7,
-   "t": 170510
+   "t": 154767
   },
   {
    "n": 8,
-   "t": 193713
+   "t": 175274
   },
   {
    "n": 9,
-   "t": 216893
+   "t": 195805
   },
   {
    "n": 10,
-   "t": 244212
+   "t": 220429
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "base",
    "text": "你吃饭了吗？",
    "pinyin": "Nǐ chī fàn le ma?"
   },
   {
-   "t": 11228,
+   "t": 8652,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 19963,
+   "t": 17387,
    "kind": "answer",
    "text": "我吃了。",
    "pinyin": "Wǒ chī le."
   },
   {
-   "t": 24787,
+   "t": 22211,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 33883,
+   "t": 31307,
    "kind": "answer",
    "text": "我还没吃。",
    "pinyin": "Wǒ hái méi chī."
   },
   {
-   "t": 41018,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 43618,
+   "t": 38442,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 47754,
+   "t": 42578,
    "kind": "prompt",
    "text": "お久しぶりです！",
    "pinyin": ""
   },
   {
-   "t": 58418,
+   "t": 53242,
    "kind": "answer",
    "text": "好久不见！",
    "pinyin": "Hǎojiǔ bú jiàn!"
   },
   {
-   "t": 65650,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 68321,
+   "t": 60474,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 72457,
+   "t": 64610,
    "kind": "prompt",
    "text": "結構です、ありがとう。",
    "pinyin": ""
   },
   {
-   "t": 85101,
+   "t": 77253,
    "kind": "answer",
    "text": "不用了，谢谢。",
    "pinyin": "Búyòng le, xièxie."
   },
   {
-   "t": 93317,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 95941,
+   "t": 85469,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 100076,
+   "t": 89605,
    "kind": "prompt",
    "text": "大丈夫です、気にしないでください。",
    "pinyin": ""
   },
   {
-   "t": 113296,
+   "t": 102825,
    "kind": "answer",
    "text": "没关系。",
    "pinyin": "Méi guānxi."
   },
   {
-   "t": 120288,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 122912,
+   "t": 109816,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 127048,
+   "t": 113952,
    "kind": "prompt",
    "text": "心配しないでください。",
    "pinyin": ""
   },
   {
-   "t": 138227,
+   "t": 125132,
    "kind": "answer",
    "text": "别担心。",
    "pinyin": "Bié dānxīn."
   },
   {
-   "t": 145099,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 147747,
+   "t": 132004,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 151883,
+   "t": 136139,
    "kind": "prompt",
    "text": "焦らずゆっくりでいいですよ。",
    "pinyin": ""
   },
   {
-   "t": 163638,
+   "t": 147895,
    "kind": "answer",
    "text": "慢慢来。",
    "pinyin": "Mànmàn lái."
   },
   {
-   "t": 170510,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 173206,
+   "t": 154767,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 177342,
+   "t": 158903,
    "kind": "prompt",
    "text": "本当ですか？",
    "pinyin": ""
   },
   {
-   "t": 187154,
+   "t": 168714,
    "kind": "answer",
    "text": "真的吗？",
    "pinyin": "Zhēn de ma?"
   },
   {
-   "t": 193713,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 196361,
+   "t": 175274,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 200497,
+   "t": 179410,
    "kind": "prompt",
    "text": "素晴らしい！",
    "pinyin": ""
   },
   {
-   "t": 210117,
+   "t": 189030,
    "kind": "answer",
    "text": "太棒了！",
    "pinyin": "Tài bàng le!"
   },
   {
-   "t": 216893,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 219588,
+   "t": 195805,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 223724,
+   "t": 199941,
    "kind": "prompt",
    "text": "お誕生日おめでとうございます！",
    "pinyin": ""
   },
   {
-   "t": 236356,
+   "t": 212573,
    "kind": "answer",
    "text": "祝你生日快乐！",
    "pinyin": "Zhù nǐ shēngrì kuàilè!"
   },
   {
-   "t": 244212,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 246908,
+   "t": 220429,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 251044,
+   "t": 224565,
    "kind": "prompt",
    "text": "幸運を祈っています！",
    "pinyin": ""
   },
   {
-   "t": 262259,
+   "t": 235780,
    "kind": "answer",
    "text": "祝你好运！",
    "pinyin": "Zhù nǐ hǎo yùn!"

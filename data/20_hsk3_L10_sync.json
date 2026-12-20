@@ -2,7 +2,7 @@
  "lesson_id": "20_hsk3_L10",
  "title": "20 中級（HSK3）第10課 家事・独り言",
  "mp3": "20_hsk3_L10.mp3",
- "duration_ms": 346826,
+ "duration_ms": 320347,
  "items": [
   {
    "n": 1,
@@ -10,314 +10,254 @@
   },
   {
    "n": 2,
-   "t": 25299
+   "t": 22723
   },
   {
    "n": 3,
-   "t": 53206
+   "t": 48030
   },
   {
    "n": 4,
-   "t": 81893
+   "t": 74046
   },
   {
    "n": 5,
-   "t": 137452
+   "t": 126980
   },
   {
    "n": 6,
-   "t": 169535
+   "t": 156439
   },
   {
    "n": 7,
-   "t": 200922
+   "t": 185179
   },
   {
    "n": 8,
-   "t": 227245
+   "t": 208806
   },
   {
    "n": 9,
-   "t": 253964
+   "t": 232877
   },
   {
    "n": 10,
-   "t": 311695
+   "t": 287912
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 7212,
+   "t": 4636,
    "kind": "prompt",
    "text": "皿洗いをします。",
    "pinyin": ""
   },
   {
-   "t": 18067,
+   "t": 15491,
    "kind": "answer",
    "text": "我要洗碗。",
    "pinyin": "Wǒ yào xǐ wǎn."
   },
   {
-   "t": 25299,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 27899,
+   "t": 22723,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 32035,
+   "t": 26859,
    "kind": "prompt",
    "text": "テーブルをきれいに拭きます。",
    "pinyin": ""
   },
   {
-   "t": 44654,
+   "t": 39479,
    "kind": "answer",
    "text": "我要把桌子擦干净。",
    "pinyin": "Wǒ yào bǎ zhuōzi cā gānjìng."
   },
   {
-   "t": 53206,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 55878,
+   "t": 48030,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 60014,
+   "t": 52166,
    "kind": "prompt",
    "text": "ゴミを捨てに行かなければなりません。",
    "pinyin": ""
   },
   {
-   "t": 73486,
+   "t": 65638,
    "kind": "answer",
    "text": "我不得不去丢垃圾。",
    "pinyin": "Wǒ bùdébù qù diū lājī."
   },
   {
-   "t": 81893,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 84517,
+   "t": 74046,
    "kind": "base",
    "text": "房间很乱，很脏。",
    "pinyin": "Fángjiān hěn luàn, hěn zāng."
   },
   {
-   "t": 94997,
+   "t": 84525,
    "kind": "inst",
    "text": "请改成正反疑问句",
    "pinyin": ""
   },
   {
-   "t": 104621,
+   "t": 94149,
    "kind": "answer",
    "text": "房间乱不乱？",
    "pinyin": "Fángjiān luàn bu luàn?"
   },
   {
-   "t": 110164,
+   "t": 99693,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 114300,
+   "t": 103829,
    "kind": "prompt",
    "text": "部屋が散らかっていて、汚いです。",
    "pinyin": ""
   },
   {
-   "t": 128636,
+   "t": 118164,
    "kind": "answer",
    "text": "房间很乱，很脏。",
    "pinyin": "Fángjiān hěn luàn, hěn zāng."
   },
   {
-   "t": 137452,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 140076,
+   "t": 126980,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 144211,
+   "t": 131116,
    "kind": "prompt",
    "text": "週末、家で部屋を片付けました。",
    "pinyin": ""
   },
   {
-   "t": 159639,
+   "t": 146544,
    "kind": "answer",
    "text": "周末在家整理了一下房间。",
    "pinyin": "Zhōumò zài jiā zhěnglǐle yíxià fángjiān."
   },
   {
-   "t": 169535,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 172183,
+   "t": 156439,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 176319,
+   "t": 160575,
    "kind": "prompt",
    "text": "見た目がすっきりして、ずっと気持ちよくなりました。",
    "pinyin": ""
   },
   {
-   "t": 192394,
+   "t": 176651,
    "kind": "answer",
    "text": "看着整洁舒服多了。",
    "pinyin": "Kànzhe zhěngjié shūfu duō le."
   },
   {
-   "t": 200922,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 203618,
+   "t": 185179,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 207754,
+   "t": 189315,
    "kind": "prompt",
    "text": "資料をコピーします。",
    "pinyin": ""
   },
   {
-   "t": 219437,
+   "t": 200998,
    "kind": "answer",
    "text": "我要复印资料。",
    "pinyin": "Wǒ yào fùyìn zīliào."
   },
   {
-   "t": 227245,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 229893,
+   "t": 208806,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 234029,
+   "t": 212942,
    "kind": "prompt",
    "text": "目覚まし時計をセットします。",
    "pinyin": ""
   },
   {
-   "t": 246517,
+   "t": 225429,
    "kind": "answer",
    "text": "我要调闹钟。",
    "pinyin": "Wǒ yào tiáo nàozhōng."
   },
   {
-   "t": 253964,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 256660,
+   "t": 232877,
    "kind": "base",
    "text": "明天计划要八点起床。",
    "pinyin": "Míngtiān jìhuà yào bā diǎn qǐchuáng."
   },
   {
-   "t": 267932,
+   "t": 244149,
    "kind": "inst",
    "text": "请用“几点”提问",
    "pinyin": ""
   },
   {
-   "t": 277448,
+   "t": 253664,
    "kind": "answer",
    "text": "你明天几点起床？",
    "pinyin": "Nǐ míngtiān jǐ diǎn qǐchuáng?"
   },
   {
-   "t": 283687,
+   "t": 259904,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 287823,
+   "t": 264040,
    "kind": "prompt",
    "text": "明日は8時に起きる予定です。",
    "pinyin": ""
   },
   {
-   "t": 302375,
+   "t": 278592,
    "kind": "answer",
    "text": "明天计划要八点起床。",
    "pinyin": "Míngtiān jìhuà yào bā diǎn qǐchuáng."
   },
   {
-   "t": 311695,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 314390,
+   "t": 287912,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 318526,
+   "t": 292047,
    "kind": "prompt",
    "text": "テレビを見ながらクッキーを食べます。",
    "pinyin": ""
   },
   {
-   "t": 333450,
+   "t": 306971,
    "kind": "answer",
    "text": "我一边看电视一边吃饼干。",
    "pinyin": "Wǒ yìbiān kàn diànshì yìbiān chī bǐnggān."

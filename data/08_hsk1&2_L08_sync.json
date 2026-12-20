@@ -2,7 +2,7 @@
  "lesson_id": "08_hsk1&2_L08",
  "title": "08 初級（HSK1-2）第8課 朝と夜（独り言）",
  "mp3": "08_hsk1&2_L08.mp3",
- "duration_ms": 343752,
+ "duration_ms": 317273,
  "items": [
   {
    "n": 1,
@@ -10,338 +10,278 @@
   },
   {
    "n": 2,
-   "t": 41102
+   "t": 38527
   },
   {
    "n": 3,
-   "t": 81405
+   "t": 76229
   },
   {
    "n": 4,
-   "t": 107860
+   "t": 100012
   },
   {
    "n": 5,
-   "t": 132599
+   "t": 122128
   },
   {
    "n": 6,
-   "t": 158334
+   "t": 145239
   },
   {
    "n": 7,
-   "t": 190549
+   "t": 174806
   },
   {
    "n": 8,
-   "t": 213669
+   "t": 195229
   },
   {
    "n": 9,
-   "t": 261955
+   "t": 240868
   },
   {
    "n": 10,
-   "t": 287798
+   "t": 264015
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "base",
    "text": "起床了吗？",
    "pinyin": "Qǐchuáng le ma?"
   },
   {
-   "t": 10892,
+   "t": 8316,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 19663,
+   "t": 17087,
    "kind": "answer",
    "text": "起床了。",
    "pinyin": "Qǐchuáng le."
   },
   {
-   "t": 24535,
+   "t": 21959,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 33775,
+   "t": 31199,
    "kind": "answer",
    "text": "还没起床。",
    "pinyin": "Hái méi qǐchuáng."
   },
   {
-   "t": 41102,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 43702,
+   "t": 38527,
    "kind": "base",
    "text": "睡饱了吗？",
    "pinyin": "Shuì bǎo le ma?"
   },
   {
-   "t": 51614,
+   "t": 46438,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 60458,
+   "t": 55282,
    "kind": "answer",
    "text": "睡饱了。",
    "pinyin": "Shuì bǎo le."
   },
   {
-   "t": 65425,
+   "t": 60250,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 74413,
+   "t": 69237,
    "kind": "answer",
    "text": "没睡饱。",
    "pinyin": "Méi shuì bǎo."
   },
   {
-   "t": 81405,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 84077,
+   "t": 76229,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 88213,
+   "t": 80365,
    "kind": "prompt",
    "text": "目覚まし時計がうるさいです。",
    "pinyin": ""
   },
   {
-   "t": 100412,
+   "t": 92564,
    "kind": "answer",
    "text": "闹钟很吵。",
    "pinyin": "Nàozhōng hěn chǎo."
   },
   {
-   "t": 107860,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 110484,
+   "t": 100012,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 114620,
+   "t": 104148,
    "kind": "prompt",
    "text": "準備しなくちゃ。",
    "pinyin": ""
   },
   {
-   "t": 125199,
+   "t": 114728,
    "kind": "answer",
    "text": "我得准备了。",
    "pinyin": "Wǒ děi zhǔnbèi le."
   },
   {
-   "t": 132599,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 135223,
+   "t": 122128,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 139359,
+   "t": 126263,
    "kind": "prompt",
    "text": "トイレに行きたいです。",
    "pinyin": ""
   },
   {
-   "t": 150694,
+   "t": 137599,
    "kind": "answer",
    "text": "我要上厕所。",
    "pinyin": "Wǒ yào shàng cèsuǒ."
   },
   {
-   "t": 158334,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 160982,
+   "t": 145239,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 165118,
+   "t": 149375,
    "kind": "prompt",
    "text": "しまった！鍵がなくなった！",
    "pinyin": ""
   },
   {
-   "t": 180582,
+   "t": 164838,
    "kind": "answer",
    "text": "糟糕！钥匙不见了！",
    "pinyin": "Zāogāo! Yàoshi bú jiàn le!"
   },
   {
-   "t": 190549,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 193245,
+   "t": 174806,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 197381,
+   "t": 178942,
    "kind": "prompt",
    "text": "見つかった！",
    "pinyin": ""
   },
   {
-   "t": 206845,
+   "t": 188406,
    "kind": "answer",
    "text": "找到了！",
    "pinyin": "Zhǎodào le!"
   },
   {
-   "t": 213669,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 216316,
+   "t": 195229,
    "kind": "base",
    "text": "我有点困了。",
    "pinyin": "Wǒ yǒudiǎn kùn le."
   },
   {
-   "t": 224612,
+   "t": 203525,
    "kind": "inst",
    "text": "请改成正反疑问句",
    "pinyin": ""
   },
   {
-   "t": 233912,
+   "t": 212825,
    "kind": "answer",
    "text": "你困不困？",
    "pinyin": "Nǐ kùn bu kùn?"
   },
   {
-   "t": 239000,
+   "t": 217912,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 243136,
+   "t": 222048,
    "kind": "prompt",
    "text": "少し眠くなりました。",
    "pinyin": ""
   },
   {
-   "t": 254579,
+   "t": 233492,
    "kind": "answer",
    "text": "我有点困了。",
    "pinyin": "Wǒ yǒudiǎn kùn le."
   },
   {
-   "t": 261955,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 264651,
+   "t": 240868,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 268787,
+   "t": 245004,
    "kind": "prompt",
    "text": "もう少ししたら寝ます。",
    "pinyin": ""
   },
   {
-   "t": 280302,
+   "t": 256519,
    "kind": "answer",
    "text": "等一下就睡。",
    "pinyin": "Děng yíxià jiù shuì."
   },
   {
-   "t": 287798,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 290494,
+   "t": 264015,
    "kind": "base",
    "text": "明天又要上班了。",
    "pinyin": "Míngtiān yòu yào shàngbān le."
   },
   {
-   "t": 299750,
+   "t": 273271,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 310021,
+   "t": 283542,
    "kind": "answer",
    "text": "明天又要上班了吗？",
    "pinyin": "Míngtiān yòu yào shàngbān le ma?"
   },
   {
-   "t": 316309,
+   "t": 289830,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 320445,
+   "t": 293966,
    "kind": "prompt",
    "text": "明日はまた仕事です。",
    "pinyin": ""
   },
   {
-   "t": 332561,
+   "t": 306082,
    "kind": "answer",
    "text": "明天又要上班了。",
    "pinyin": "Míngtiān yòu yào shàngbān le."

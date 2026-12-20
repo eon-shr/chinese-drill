@@ -2,7 +2,7 @@
  "lesson_id": "27_hsk4_L02",
  "title": "27 中級（HSK4）第2課 可能補語・方向補語（瞬間作文）",
  "mp3": "27_hsk4_L02.mp3",
- "duration_ms": 342911,
+ "duration_ms": 316432,
  "items": [
   {
    "n": 1,
@@ -10,296 +10,236 @@
   },
   {
    "n": 2,
-   "t": 33699
+   "t": 31123
   },
   {
    "n": 3,
-   "t": 68146
+   "t": 62970
   },
   {
    "n": 4,
-   "t": 99281
+   "t": 91434
   },
   {
    "n": 5,
-   "t": 131845
+   "t": 121373
   },
   {
    "n": 6,
-   "t": 162044
+   "t": 148948
   },
   {
    "n": 7,
-   "t": 192987
+   "t": 177244
   },
   {
    "n": 8,
-   "t": 225982
+   "t": 207543
   },
   {
    "n": 9,
-   "t": 278072
+   "t": 256985
   },
   {
    "n": 10,
-   "t": 307383
+   "t": 283600
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 7212,
+   "t": 4636,
    "kind": "prompt",
    "text": "何と言いましたか？聞こえません。",
    "pinyin": ""
   },
   {
-   "t": 23539,
+   "t": 20963,
    "kind": "answer",
    "text": "你说什么？我听不见。",
    "pinyin": "Nǐ shuō shénme? Wǒ tīng bu jiàn."
   },
   {
-   "t": 33699,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 36299,
+   "t": 31123,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 40435,
+   "t": 35259,
    "kind": "prompt",
    "text": "肉を買ったけれど、冷蔵庫に入りきりません。",
    "pinyin": ""
   },
   {
-   "t": 57579,
+   "t": 52403,
    "kind": "answer",
    "text": "我买了肉，但冰箱里放不下了。",
    "pinyin": "Wǒ mǎile ròu, dàn bīngxiāng lǐ fàng bu xià le."
   },
   {
-   "t": 68146,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 70818,
+   "t": 62970,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 74954,
+   "t": 67106,
    "kind": "prompt",
    "text": "中は人でいっぱいで、入れません。",
    "pinyin": ""
   },
   {
-   "t": 89626,
+   "t": 81778,
    "kind": "answer",
    "text": "里面全是人，我进不去。",
    "pinyin": "Lǐmiàn quán shì rén, wǒ jìn bu qù."
   },
   {
-   "t": 99281,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 101905,
+   "t": 91434,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 106041,
+   "t": 95570,
    "kind": "prompt",
    "text": "内容が多すぎて、覚えきれません。",
    "pinyin": ""
   },
   {
-   "t": 121829,
+   "t": 111357,
    "kind": "answer",
    "text": "内容太多了，我背不下来。",
    "pinyin": "Nèiróng tài duō le, wǒ bèi bu xiàlái."
   },
   {
-   "t": 131845,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 134468,
+   "t": 121373,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 138604,
+   "t": 125509,
    "kind": "prompt",
    "text": "あなたの名前が思い出せません。",
    "pinyin": ""
   },
   {
-   "t": 152604,
+   "t": 139509,
    "kind": "answer",
    "text": "你的名字我想不起来了。",
    "pinyin": "Nǐ de míngzi wǒ xiǎng bu qǐlái le."
   },
   {
-   "t": 162044,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 164692,
+   "t": 148948,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 168828,
+   "t": 153084,
    "kind": "prompt",
    "text": "最近、店は忙しくて手が回りません。",
    "pinyin": ""
   },
   {
-   "t": 184411,
+   "t": 168668,
    "kind": "answer",
    "text": "最近店里忙不过来。",
    "pinyin": "Zuìjìn diàn lǐ máng bu guòlái."
   },
   {
-   "t": 192987,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 195683,
+   "t": 177244,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 199819,
+   "t": 181379,
    "kind": "prompt",
    "text": "メガネを外すと何もはっきり見えません。",
    "pinyin": ""
   },
   {
-   "t": 215558,
+   "t": 197119,
    "kind": "answer",
    "text": "我摘下眼镜后什么都看不清。",
    "pinyin": "Wǒ zhāixià yǎnjìng hòu shénme dōu kàn bu qīng."
   },
   {
-   "t": 225982,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 228630,
+   "t": 207543,
    "kind": "base",
    "text": "他终于醒过来了。",
    "pinyin": "Tā zhōngyú xǐng guòlái le."
   },
   {
-   "t": 237886,
+   "t": 216799,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 247653,
+   "t": 226566,
    "kind": "answer",
    "text": "他醒过来了吗？",
    "pinyin": "Tā xǐng guòlái le ma?"
   },
   {
-   "t": 253221,
+   "t": 232134,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 257357,
+   "t": 236270,
    "kind": "prompt",
    "text": "彼はやっと目を覚ましました。",
    "pinyin": ""
   },
   {
-   "t": 270049,
+   "t": 248961,
    "kind": "answer",
    "text": "他终于醒过来了。",
    "pinyin": "Tā zhōngyú xǐng guòlái le."
   },
   {
-   "t": 278072,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 280768,
+   "t": 256985,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 284904,
+   "t": 261121,
    "kind": "prompt",
    "text": "天気が急に寒くなってきました。",
    "pinyin": ""
   },
   {
-   "t": 298688,
+   "t": 274905,
    "kind": "answer",
    "text": "天气一下子冷起来了。",
    "pinyin": "Tiānqì yíxiàzi lěng qǐlái le."
   },
   {
-   "t": 307383,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 310079,
+   "t": 283600,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 314215,
+   "t": 287736,
    "kind": "prompt",
    "text": "もう歩けません、少し休みましょう。",
    "pinyin": ""
   },
   {
-   "t": 329703,
+   "t": 303224,
    "kind": "answer",
    "text": "我走不动了，我们休息一会儿吧。",
    "pinyin": "Wǒ zǒu bu dòng le, wǒmen xiūxi yíhuìr ba."

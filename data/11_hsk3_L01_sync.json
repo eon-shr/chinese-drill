@@ -2,7 +2,7 @@
  "lesson_id": "11_hsk3_L01",
  "title": "11 中級（HSK3）第1課 会話と日常",
  "mp3": "11_hsk3_L01.mp3",
- "duration_ms": 504896,
+ "duration_ms": 478417,
  "items": [
   {
    "n": 1,
@@ -10,416 +10,356 @@
   },
   {
    "n": 2,
-   "t": 46970
+   "t": 44394
   },
   {
    "n": 3,
-   "t": 94629
+   "t": 89453
   },
   {
    "n": 4,
-   "t": 155167
+   "t": 147319
   },
   {
    "n": 5,
-   "t": 200749
+   "t": 190278
   },
   {
    "n": 6,
-   "t": 258180
+   "t": 245084
   },
   {
    "n": 7,
-   "t": 308926
+   "t": 293183
   },
   {
    "n": 8,
-   "t": 363944
+   "t": 345505
   },
   {
    "n": 9,
-   "t": 409563
+   "t": 388476
   },
   {
    "n": 10,
-   "t": 474853
+   "t": 451070
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "base",
    "text": "我对做菜感兴趣。",
    "pinyin": "Wǒ duì zuò cài gǎn xìngqù."
   },
   {
-   "t": 12884,
+   "t": 10308,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 22831,
+   "t": 20255,
    "kind": "answer",
    "text": "我对做菜不感兴趣。",
    "pinyin": "Wǒ duì zuò cài bù gǎn xìngqù."
   },
   {
-   "t": 29479,
+   "t": 26903,
    "kind": "inst",
    "text": "请用“什么”提问",
    "pinyin": ""
   },
   {
-   "t": 38851,
+   "t": 36275,
    "kind": "answer",
    "text": "你对什么感兴趣？",
    "pinyin": "Nǐ duì shénme gǎn xìngqù?"
   },
   {
-   "t": 46970,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 49570,
+   "t": 44394,
    "kind": "base",
    "text": "我在超市打过工。",
    "pinyin": "Wǒ zài chāoshì dǎguo gōng."
   },
   {
-   "t": 59306,
+   "t": 54130,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 69758,
+   "t": 64582,
    "kind": "answer",
    "text": "你在超市打过工吗？",
    "pinyin": "Nǐ zài chāoshì dǎguo gōng ma?"
   },
   {
-   "t": 76285,
+   "t": 71110,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 86125,
+   "t": 80949,
    "kind": "answer",
    "text": "我没在超市打过工。",
    "pinyin": "Wǒ méi zài chāoshì dǎguo gōng."
   },
   {
-   "t": 94629,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 97301,
+   "t": 89453,
    "kind": "base",
    "text": "我把手机忘在电车上了。",
    "pinyin": "Wǒ bǎ shǒujī wàng zài diànchē shang le."
   },
   {
-   "t": 108476,
+   "t": 100629,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 112612,
+   "t": 104765,
    "kind": "prompt",
    "text": "私は携帯を電車に忘れました。",
    "pinyin": ""
   },
   {
-   "t": 127416,
+   "t": 119568,
    "kind": "answer",
    "text": "我把手机忘在电车上了。",
    "pinyin": "Wǒ bǎ shǒujī wàng zài diànchē shang le."
   },
   {
-   "t": 134688,
+   "t": 126840,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 145751,
+   "t": 137904,
    "kind": "answer",
    "text": "你把手机忘在电车上了吗？",
    "pinyin": "Nǐ bǎ shǒujī wàng zài diànchē shang le ma?"
   },
   {
-   "t": 155167,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 157791,
+   "t": 147319,
    "kind": "base",
    "text": "我今天要加班。",
    "pinyin": "Wǒ jīntiān yào jiābān."
   },
   {
-   "t": 166735,
+   "t": 156263,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 176394,
+   "t": 165923,
    "kind": "answer",
    "text": "我今天不用加班。",
    "pinyin": "Wǒ jīntiān búyòng jiābān."
   },
   {
-   "t": 182634,
+   "t": 172163,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 192726,
+   "t": 182254,
    "kind": "answer",
    "text": "你今天要加班吗？",
    "pinyin": "Nǐ jīntiān yào jiābān ma?"
   },
   {
-   "t": 200749,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 203373,
+   "t": 190278,
    "kind": "base",
    "text": "我最擅长打乒乓球。",
    "pinyin": "Wǒ zuì shàncháng dǎ pīngpāngqiú."
   },
   {
-   "t": 214237,
+   "t": 201142,
    "kind": "inst",
    "text": "请用“什么”提问",
    "pinyin": ""
   },
   {
-   "t": 223969,
+   "t": 210873,
    "kind": "answer",
    "text": "你最擅长什么运动？",
    "pinyin": "Nǐ zuì shàncháng shénme yùndòng?"
   },
   {
-   "t": 230616,
+   "t": 217521,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 234752,
+   "t": 221657,
    "kind": "prompt",
    "text": "私は卓球が一番得意です。",
    "pinyin": ""
   },
   {
-   "t": 249124,
+   "t": 236029,
    "kind": "answer",
    "text": "我最擅长打乒乓球。",
    "pinyin": "Wǒ zuì shàncháng dǎ pīngpāngqiú."
   },
   {
-   "t": 258180,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 260828,
+   "t": 245084,
    "kind": "base",
    "text": "电脑死机了。",
    "pinyin": "Diànnǎo sǐjī le."
   },
   {
-   "t": 269531,
+   "t": 253788,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 273667,
+   "t": 257924,
    "kind": "prompt",
    "text": "パソコンがフリーズしました。",
    "pinyin": ""
   },
   {
-   "t": 285675,
+   "t": 269932,
    "kind": "answer",
    "text": "电脑死机了。",
    "pinyin": "Diànnǎo sǐjī le."
   },
   {
-   "t": 291339,
+   "t": 275595,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 301214,
+   "t": 285471,
    "kind": "answer",
    "text": "电脑死机了吗？",
    "pinyin": "Diànnǎo sǐjī le ma?"
   },
   {
-   "t": 308926,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 311622,
+   "t": 293183,
    "kind": "base",
    "text": "我喜欢旅游和摄影。",
    "pinyin": "Wǒ xǐhuan lǚyóu hé shèyǐng."
   },
   {
-   "t": 321934,
+   "t": 303494,
    "kind": "inst",
    "text": "请用“什么”提问",
    "pinyin": ""
   },
   {
-   "t": 330873,
+   "t": 312434,
    "kind": "answer",
    "text": "你有什么爱好？",
    "pinyin": "Nǐ yǒu shénme àihào?"
   },
   {
-   "t": 336369,
+   "t": 317930,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 340505,
+   "t": 322066,
    "kind": "prompt",
    "text": "私は旅行と写真撮影が好きです。",
    "pinyin": ""
   },
   {
-   "t": 355249,
+   "t": 336809,
    "kind": "answer",
    "text": "我喜欢旅游和摄影。",
    "pinyin": "Wǒ xǐhuan lǚyóu hé shèyǐng."
   },
   {
-   "t": 363944,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 366592,
+   "t": 345505,
    "kind": "base",
    "text": "这件衣服打折吗？",
    "pinyin": "Zhè jiàn yīfu dǎzhé ma?"
   },
   {
-   "t": 376184,
+   "t": 355097,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 386576,
+   "t": 365488,
    "kind": "answer",
    "text": "打折，现在打五折。",
    "pinyin": "Dǎzhé, xiànzài dǎ wǔ zhé."
   },
   {
-   "t": 393775,
+   "t": 372688,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 402691,
+   "t": 381604,
    "kind": "answer",
    "text": "不打折。",
    "pinyin": "Bù dǎzhé."
   },
   {
-   "t": 409563,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 412259,
+   "t": 388476,
    "kind": "base",
    "text": "从这儿到公司走路大概二十分钟。",
    "pinyin": "Cóng zhèr dào gōngsī zǒulù dàgài èrshí fēnzhōng."
   },
   {
-   "t": 425906,
+   "t": 402123,
    "kind": "inst",
    "text": "请用“几”提问",
    "pinyin": ""
   },
   {
-   "t": 435974,
+   "t": 412191,
    "kind": "answer",
    "text": "从这儿到公司走路几分钟？",
    "pinyin": "Cóng zhèr dào gōngsī zǒulù jǐ fēnzhōng?"
   },
   {
-   "t": 443246,
+   "t": 419463,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 447382,
+   "t": 423599,
    "kind": "prompt",
    "text": "ここから会社まで歩いて約20分です。",
    "pinyin": ""
   },
   {
-   "t": 463973,
+   "t": 440190,
    "kind": "answer",
    "text": "从这儿到公司走路大概二十分钟。",
    "pinyin": "Cóng zhèr dào gōngsī zǒulù dàgài èrshí fēnzhōng."
   },
   {
-   "t": 474853,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 477549,
+   "t": 451070,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 481685,
+   "t": 455206,
    "kind": "prompt",
    "text": "やっと家に帰ってきました。",
    "pinyin": ""
   },
   {
-   "t": 494017,
+   "t": 467538,
    "kind": "answer",
    "text": "终于回到家了。",
    "pinyin": "Zhōngyú huí dào jiā le."

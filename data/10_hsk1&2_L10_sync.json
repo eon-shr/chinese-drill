@@ -2,7 +2,7 @@
  "lesson_id": "10_hsk1&2_L10",
  "title": "10 初級（HSK1-2）第10課 気持ち・様子",
  "mp3": "10_hsk1&2_L10.mp3",
- "duration_ms": 308045,
+ "duration_ms": 281566,
  "items": [
   {
    "n": 1,
@@ -10,314 +10,254 @@
   },
   {
    "n": 2,
-   "t": 25383
+   "t": 22807
   },
   {
    "n": 3,
-   "t": 55282
+   "t": 50106
   },
   {
    "n": 4,
-   "t": 94877
+   "t": 87029
   },
   {
    "n": 5,
-   "t": 121188
+   "t": 110716
   },
   {
    "n": 6,
-   "t": 164406
+   "t": 151311
   },
   {
    "n": 7,
-   "t": 188533
+   "t": 172790
   },
   {
    "n": 8,
-   "t": 212685
+   "t": 194245
   },
   {
    "n": 9,
-   "t": 234856
+   "t": 213769
   },
   {
    "n": 10,
-   "t": 278854
+   "t": 255071
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 7212,
+   "t": 4636,
    "kind": "prompt",
    "text": "最近どうですか？",
    "pinyin": ""
   },
   {
-   "t": 18103,
+   "t": 15527,
    "kind": "answer",
    "text": "最近怎么样？",
    "pinyin": "Zuìjìn zěnmeyàng?"
   },
   {
-   "t": 25383,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 27983,
+   "t": 22807,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 32119,
+   "t": 26943,
    "kind": "prompt",
    "text": "まあまあです、結構忙しいです。",
    "pinyin": ""
   },
   {
-   "t": 46635,
+   "t": 41459,
    "kind": "answer",
    "text": "还不错，挺忙的。",
    "pinyin": "Hái búcuò, tǐng máng de."
   },
   {
-   "t": 55282,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 57954,
+   "t": 50106,
    "kind": "base",
    "text": "你不困吗？",
    "pinyin": "Nǐ bù kùn ma?"
   },
   {
-   "t": 65698,
+   "t": 57850,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 74470,
+   "t": 66622,
    "kind": "answer",
    "text": "困死了。",
    "pinyin": "Kùn sǐ le."
   },
   {
-   "t": 79341,
+   "t": 71494,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 88149,
+   "t": 80301,
    "kind": "answer",
    "text": "我不困。",
    "pinyin": "Wǒ bú kùn."
   },
   {
-   "t": 94877,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 97501,
+   "t": 87029,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 101636,
+   "t": 91165,
    "kind": "prompt",
    "text": "本当に？（マジで？）",
    "pinyin": ""
   },
   {
-   "t": 114172,
+   "t": 103701,
    "kind": "answer",
    "text": "真的假的？",
    "pinyin": "Zhēn de jiǎ de?"
   },
   {
-   "t": 121188,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 123812,
+   "t": 110716,
    "kind": "base",
    "text": "今天你玩得开心吗？",
    "pinyin": "Jīntiān nǐ wán de kāixīn ma?"
   },
   {
-   "t": 133475,
+   "t": 120380,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 142607,
+   "t": 129512,
    "kind": "answer",
    "text": "非常开心。",
    "pinyin": "Fēicháng kāixīn."
   },
   {
-   "t": 148007,
+   "t": 134911,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 157175,
+   "t": 144079,
    "kind": "answer",
    "text": "不太开心。",
    "pinyin": "Bú tài kāixīn."
   },
   {
-   "t": 164406,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 167054,
+   "t": 151311,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 171190,
+   "t": 155447,
    "kind": "prompt",
    "text": "気をつけて。",
    "pinyin": ""
   },
   {
-   "t": 181206,
+   "t": 165462,
    "kind": "answer",
    "text": "小心一点。",
    "pinyin": "Xiǎoxīn yìdiǎn."
   },
   {
-   "t": 188533,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 191229,
+   "t": 172790,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 195365,
+   "t": 176926,
    "kind": "prompt",
    "text": "焦らないで。",
    "pinyin": ""
   },
   {
-   "t": 205453,
+   "t": 187014,
    "kind": "answer",
    "text": "不要着急。",
    "pinyin": "Búyào zháojí."
   },
   {
-   "t": 212685,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 215333,
+   "t": 194245,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 219468,
+   "t": 198381,
    "kind": "prompt",
    "text": "早く！",
    "pinyin": ""
   },
   {
-   "t": 228392,
+   "t": 207305,
    "kind": "answer",
    "text": "快点儿！",
    "pinyin": "Kuài diǎnr!"
   },
   {
-   "t": 234856,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 237552,
+   "t": 213769,
    "kind": "base",
    "text": "我想休息一下。",
    "pinyin": "Wǒ xiǎng xiūxi yíxià."
   },
   {
-   "t": 246255,
+   "t": 222472,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 256275,
+   "t": 232492,
    "kind": "answer",
    "text": "你想休息一下吗？",
    "pinyin": "Nǐ xiǎng xiūxi yíxià ma?"
   },
   {
-   "t": 262203,
+   "t": 238420,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 271358,
+   "t": 247575,
    "kind": "answer",
    "text": "我不想休息。",
    "pinyin": "Wǒ bù xiǎng xiūxi."
   },
   {
-   "t": 278854,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 281550,
+   "t": 255071,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 285686,
+   "t": 259207,
    "kind": "prompt",
    "text": "ゆっくり休んでください。",
    "pinyin": ""
   },
   {
-   "t": 297334,
+   "t": 270855,
    "kind": "answer",
    "text": "好好休息吧。",
    "pinyin": "Hǎohǎo xiūxi ba."

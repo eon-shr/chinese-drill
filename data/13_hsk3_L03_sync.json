@@ -2,7 +2,7 @@
  "lesson_id": "13_hsk3_L03",
  "title": "13 中級（HSK3）第3課 体調・お願い",
  "mp3": "13_hsk3_L03.mp3",
- "duration_ms": 398871,
+ "duration_ms": 372392,
  "items": [
   {
    "n": 1,
@@ -10,356 +10,296 @@
   },
   {
    "n": 2,
-   "t": 49962
+   "t": 47386
   },
   {
    "n": 3,
-   "t": 78217
+   "t": 73042
   },
   {
    "n": 4,
-   "t": 120776
+   "t": 112928
   },
   {
    "n": 5,
-   "t": 176310
+   "t": 165839
   },
   {
    "n": 6,
-   "t": 224125
+   "t": 211029
   },
   {
    "n": 7,
-   "t": 254552
+   "t": 238808
   },
   {
    "n": 8,
-   "t": 289263
+   "t": 270823
   },
   {
    "n": 9,
-   "t": 314122
+   "t": 293035
   },
   {
    "n": 10,
-   "t": 344777
+   "t": 320994
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "base",
    "text": "我头有点疼。",
    "pinyin": "Wǒ tóu yǒudiǎn téng."
   },
   {
-   "t": 11708,
+   "t": 9132,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 21151,
+   "t": 18575,
    "kind": "answer",
    "text": "你头疼吗？",
    "pinyin": "Nǐ tóu téng ma?"
   },
   {
-   "t": 26239,
+   "t": 23663,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 30375,
+   "t": 27799,
    "kind": "prompt",
    "text": "頭が少し痛いです。",
    "pinyin": ""
   },
   {
-   "t": 42346,
+   "t": 39771,
    "kind": "answer",
    "text": "我头有点疼。",
    "pinyin": "Wǒ tóu yǒudiǎn téng."
   },
   {
-   "t": 49962,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 52562,
+   "t": 47386,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 56698,
+   "t": 51522,
    "kind": "prompt",
    "text": "お腹の調子が少し悪いです。",
    "pinyin": ""
   },
   {
-   "t": 70026,
+   "t": 64850,
    "kind": "answer",
    "text": "肚子有点不舒服。",
    "pinyin": "Dùzi yǒudiǎn bù shūfu."
   },
   {
-   "t": 78217,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 80889,
+   "t": 73042,
    "kind": "base",
    "text": "我已经吃药了。",
    "pinyin": "Wǒ yǐjīng chī yào le."
   },
   {
-   "t": 89593,
+   "t": 81745,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 99109,
+   "t": 91261,
    "kind": "answer",
    "text": "你吃药了吗？",
    "pinyin": "Nǐ chī yào le ma?"
   },
   {
-   "t": 104292,
+   "t": 96445,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 113376,
+   "t": 105528,
    "kind": "answer",
    "text": "我还没吃药。",
    "pinyin": "Wǒ hái méi chī yào."
   },
   {
-   "t": 120776,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 123400,
+   "t": 112928,
    "kind": "base",
    "text": "我的感冒已经好多了。",
    "pinyin": "Wǒ de gǎnmào yǐjīng hǎo duō le."
   },
   {
-   "t": 134023,
+   "t": 123552,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 143935,
+   "t": 133464,
    "kind": "answer",
    "text": "你的感冒好了吗？",
    "pinyin": "Nǐ de gǎnmào hǎo le ma?"
   },
   {
-   "t": 149719,
+   "t": 139247,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 153855,
+   "t": 143383,
    "kind": "prompt",
    "text": "風邪はもうだいぶ良くなりました。",
    "pinyin": ""
   },
   {
-   "t": 167398,
+   "t": 156927,
    "kind": "answer",
    "text": "我的感冒已经好多了。",
    "pinyin": "Wǒ de gǎnmào yǐjīng hǎo duō le."
   },
   {
-   "t": 176310,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 178934,
+   "t": 165839,
    "kind": "base",
    "text": "有空可以帮我个忙吗？",
    "pinyin": "Yǒu kòng kěyǐ bāng wǒ ge máng ma?"
   },
   {
-   "t": 189054,
+   "t": 175958,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 198905,
+   "t": 185810,
    "kind": "answer",
    "text": "没问题，怎么帮？",
    "pinyin": "Méi wèntí, zěnme bāng?"
   },
   {
-   "t": 205337,
+   "t": 192242,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 215477,
+   "t": 202381,
    "kind": "answer",
    "text": "等我忙完手头的事。",
    "pinyin": "Děng wǒ mángwán shǒutóu de shì."
   },
   {
-   "t": 224125,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 226773,
+   "t": 211029,
    "kind": "base",
    "text": "可以帮我开下灯吗？",
    "pinyin": "Kěyǐ bāng wǒ kāi xià dēng ma?"
   },
   {
-   "t": 236436,
+   "t": 220693,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 246216,
+   "t": 230473,
    "kind": "answer",
    "text": "好的，没问题。",
    "pinyin": "Hǎo de, méi wèntí."
   },
   {
-   "t": 254552,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 257248,
+   "t": 238808,
    "kind": "base",
    "text": "我们可以交换联系方式吗？",
    "pinyin": "Wǒmen kěyǐ jiāohuàn liánxì fāngshì ma?"
   },
   {
-   "t": 268423,
+   "t": 249984,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 279319,
+   "t": 260880,
    "kind": "answer",
    "text": "当然可以，这是我的微信。",
    "pinyin": "Dāngrán kěyǐ, zhè shì wǒ de Wēixìn."
   },
   {
-   "t": 289263,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 291911,
+   "t": 270823,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 296046,
+   "t": 274959,
    "kind": "prompt",
    "text": "お待たせしました。",
    "pinyin": ""
   },
   {
-   "t": 306722,
+   "t": 285635,
    "kind": "answer",
    "text": "让你久等了。",
    "pinyin": "Ràng nǐ jiǔ děng le."
   },
   {
-   "t": 314122,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 316818,
+   "t": 293035,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 320954,
+   "t": 297171,
    "kind": "prompt",
    "text": "大丈夫です、私も来たばかりです。",
    "pinyin": ""
   },
   {
-   "t": 335769,
+   "t": 311986,
    "kind": "answer",
    "text": "没关系，我也刚到。",
    "pinyin": "Méi guānxi, wǒ yě gāng dào."
   },
   {
-   "t": 344777,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 347473,
+   "t": 320994,
    "kind": "base",
    "text": "我被老板骂了。",
    "pinyin": "Wǒ bèi lǎobǎn mà le."
   },
   {
-   "t": 356249,
+   "t": 329770,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 366268,
+   "t": 339789,
    "kind": "answer",
    "text": "你被老板骂了吗？",
    "pinyin": "Nǐ bèi lǎobǎn mà le ma?"
   },
   {
-   "t": 372196,
+   "t": 345717,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 376332,
+   "t": 349853,
    "kind": "prompt",
    "text": "上司に叱られました。",
    "pinyin": ""
   },
   {
-   "t": 387992,
+   "t": 361513,
    "kind": "answer",
    "text": "我被老板骂了。",
    "pinyin": "Wǒ bèi lǎobǎn mà le."

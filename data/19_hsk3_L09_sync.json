@@ -2,7 +2,7 @@
  "lesson_id": "19_hsk3_L09",
  "title": "19 中級（HSK3）第9課 食の好み・食事の独り言",
  "mp3": "19_hsk3_L09.mp3",
- "duration_ms": 376048,
+ "duration_ms": 349569,
  "items": [
   {
    "n": 1,
@@ -10,344 +10,284 @@
   },
   {
    "n": 2,
-   "t": 27327
+   "t": 24751
   },
   {
    "n": 3,
-   "t": 73642
+   "t": 68466
   },
   {
    "n": 4,
-   "t": 100229
+   "t": 92381
   },
   {
    "n": 5,
-   "t": 151587
+   "t": 141115
   },
   {
    "n": 6,
-   "t": 178990
+   "t": 165895
   },
   {
    "n": 7,
-   "t": 218885
+   "t": 203142
   },
   {
    "n": 8,
-   "t": 271324
+   "t": 252884
   },
   {
    "n": 9,
-   "t": 295883
+   "t": 274796
   },
   {
    "n": 10,
-   "t": 324834
+   "t": 301051
   }
  ],
  "timeline": [
   {
    "t": 500,
-   "kind": "num",
-   "text": "第1题",
-   "pinyin": ""
-  },
-  {
-   "t": 3076,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 7212,
+   "t": 4636,
    "kind": "prompt",
    "text": "何を食べるのが好きですか？",
    "pinyin": ""
   },
   {
-   "t": 19519,
+   "t": 16943,
    "kind": "answer",
    "text": "你喜欢吃什么？",
    "pinyin": "Nǐ xǐhuan chī shénme?"
   },
   {
-   "t": 27327,
-   "kind": "num",
-   "text": "第2题",
-   "pinyin": ""
-  },
-  {
-   "t": 29927,
+   "t": 24751,
    "kind": "base",
    "text": "你能吃辣吗？",
    "pinyin": "Nǐ néng chī là ma?"
   },
   {
-   "t": 38127,
+   "t": 32951,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 49058,
+   "t": 43883,
    "kind": "answer",
    "text": "爱吃，不过吃不了太辣的。",
    "pinyin": "Ài chī, búguò chī bu liǎo tài là de."
   },
   {
-   "t": 57074,
+   "t": 51898,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 66314,
+   "t": 61138,
    "kind": "answer",
    "text": "我不能吃辣。",
    "pinyin": "Wǒ bù néng chī là."
   },
   {
-   "t": 73642,
-   "kind": "num",
-   "text": "第3题",
-   "pinyin": ""
-  },
-  {
-   "t": 76313,
+   "t": 68466,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 80449,
+   "t": 72602,
    "kind": "prompt",
    "text": "辛いものがないとだめなんです。",
    "pinyin": ""
   },
   {
-   "t": 92853,
+   "t": 85005,
    "kind": "answer",
    "text": "我无辣不欢。",
    "pinyin": "Wǒ wú là bù huān."
   },
   {
-   "t": 100229,
-   "kind": "num",
-   "text": "第4题",
-   "pinyin": ""
-  },
-  {
-   "t": 102853,
+   "t": 92381,
    "kind": "base",
    "text": "你有不吃的东西吗？",
    "pinyin": "Nǐ yǒu bù chī de dōngxi ma?"
   },
   {
-   "t": 112180,
+   "t": 101709,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 121492,
+   "t": 111020,
    "kind": "answer",
    "text": "我什么都吃。",
    "pinyin": "Wǒ shénme dōu chī."
   },
   {
-   "t": 126940,
+   "t": 116468,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 131076,
+   "t": 120604,
    "kind": "prompt",
    "text": "食べられないものはありますか？",
    "pinyin": ""
   },
   {
-   "t": 143515,
+   "t": 133044,
    "kind": "answer",
    "text": "你有不吃的东西吗？",
    "pinyin": "Nǐ yǒu bù chī de dōngxi ma?"
   },
   {
-   "t": 151587,
-   "kind": "num",
-   "text": "第5题",
-   "pinyin": ""
-  },
-  {
-   "t": 154211,
+   "t": 141115,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 158347,
+   "t": 145251,
    "kind": "prompt",
    "text": "昼ご飯は何を食べようかな？",
    "pinyin": ""
   },
   {
-   "t": 171182,
+   "t": 158087,
    "kind": "answer",
    "text": "午餐要吃什么？",
    "pinyin": "Wǔcān yào chī shénme?"
   },
   {
-   "t": 178990,
-   "kind": "num",
-   "text": "第6题",
-   "pinyin": ""
-  },
-  {
-   "t": 181638,
+   "t": 165895,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 185774,
+   "t": 170031,
    "kind": "prompt",
    "text": "ハンバーガーにするか、それともパスタにするか考えています。",
    "pinyin": ""
   },
   {
-   "t": 206110,
+   "t": 190366,
    "kind": "answer",
    "text": "我在想要不要吃汉堡，还是吃意大利面。",
    "pinyin": "Wǒ zài xiǎng yào bu yào chī hànbǎo, háishi chī Yìdàlìmiàn."
   },
   {
-   "t": 218885,
-   "kind": "num",
-   "text": "第7题",
-   "pinyin": ""
-  },
-  {
-   "t": 221581,
+   "t": 203142,
    "kind": "base",
    "text": "我去外面吃饭吧。",
    "pinyin": "Wǒ qù wàimiàn chīfàn ba."
   },
   {
-   "t": 231149,
+   "t": 212710,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 241240,
+   "t": 222801,
    "kind": "answer",
    "text": "你去外面吃饭吗？",
    "pinyin": "Nǐ qù wàimiàn chīfàn ma?"
   },
   {
-   "t": 247240,
+   "t": 228801,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 251376,
+   "t": 232937,
    "kind": "prompt",
    "text": "外に食べに行こう。",
    "pinyin": ""
   },
   {
-   "t": 263108,
+   "t": 244669,
    "kind": "answer",
    "text": "我去外面吃饭吧。",
    "pinyin": "Wǒ qù wàimiàn chīfàn ba."
   },
   {
-   "t": 271324,
-   "kind": "num",
-   "text": "第8题",
-   "pinyin": ""
-  },
-  {
-   "t": 273971,
+   "t": 252884,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 278107,
+   "t": 257020,
    "kind": "prompt",
    "text": "持ち帰りにします。",
    "pinyin": ""
   },
   {
-   "t": 288867,
+   "t": 267780,
    "kind": "answer",
    "text": "我要打包。",
    "pinyin": "Wǒ yào dǎbāo."
   },
   {
-   "t": 295883,
-   "kind": "num",
-   "text": "第9题",
-   "pinyin": ""
-  },
-  {
-   "t": 298579,
+   "t": 274796,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 302714,
+   "t": 278931,
    "kind": "prompt",
    "text": "朝ご飯はいつも何を食べますか？",
    "pinyin": ""
   },
   {
-   "t": 316666,
+   "t": 292883,
    "kind": "answer",
    "text": "早饭都吃些什么？",
    "pinyin": "Zǎofàn dōu chī xiē shénme?"
   },
   {
-   "t": 324834,
-   "kind": "num",
-   "text": "第10题",
-   "pinyin": ""
-  },
-  {
-   "t": 327530,
+   "t": 301051,
    "kind": "base",
    "text": "我想减肥。",
    "pinyin": "Wǒ xiǎng jiǎnféi."
   },
   {
-   "t": 335753,
+   "t": 309275,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 345521,
+   "t": 319042,
    "kind": "answer",
    "text": "你想减肥吗？",
    "pinyin": "Nǐ xiǎng jiǎnféi ma?"
   },
   {
-   "t": 351089,
+   "t": 324610,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 355225,
+   "t": 328746,
    "kind": "prompt",
    "text": "痩せたいです。",
    "pinyin": ""
   },
   {
-   "t": 365528,
+   "t": 339050,
    "kind": "answer",
    "text": "我想减肥。",
    "pinyin": "Wǒ xiǎng jiǎnféi."
