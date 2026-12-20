@@ -2,7 +2,7 @@
  "lesson_id": "26_hsk4_L01",
  "title": "26 中級（HSK4）第1課 語順・文法（補語・比較・把・被）",
  "mp3": "26_hsk4_L01.mp3",
- "duration_ms": 381226,
+ "duration_ms": 336667,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 51418
+   "t": 48042
   },
   {
    "n": 3,
-   "t": 105493
+   "t": 98549
   },
   {
    "n": 4,
-   "t": 135060
+   "t": 123852
   },
   {
    "n": 5,
-   "t": 195530
+   "t": 179915
   },
   {
    "n": 6,
-   "t": 224654
+   "t": 205086
   },
   {
    "n": 7,
-   "t": 250213
+   "t": 227077
   },
   {
    "n": 8,
-   "t": 279396
+   "t": 251997
   },
   {
    "n": 9,
-   "t": 313607
+   "t": 281344
   },
   {
    "n": 10,
-   "t": 344255
+   "t": 307679
   }
  ],
  "timeline": [
@@ -71,211 +71,211 @@
    "pinyin": "Wǒ de tóu téng de lìhai."
   },
   {
-   "t": 32859,
+   "t": 29483,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 43131,
+   "t": 39755,
    "kind": "answer",
    "text": "你的头疼得厉害吗？",
    "pinyin": "Nǐ de tóu téng de lìhai ma?"
   },
   {
-   "t": 51418,
+   "t": 48042,
    "kind": "base",
    "text": "他家比我家大得多。",
    "pinyin": "Tā jiā bǐ wǒ jiā dà de duō."
   },
   {
-   "t": 61538,
+   "t": 58162,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 71126,
+   "t": 67750,
    "kind": "answer",
    "text": "他家没有我家大。",
    "pinyin": "Tā jiā méiyǒu wǒ jiā dà."
   },
   {
-   "t": 77246,
+   "t": 73870,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 81381,
+   "t": 78005,
    "kind": "prompt",
    "text": "彼の家は私の家よりずっと大きいです。",
    "pinyin": ""
   },
   {
-   "t": 96917,
+   "t": 93541,
    "kind": "answer",
    "text": "他家比我家大得多。",
    "pinyin": "Tā jiā bǐ wǒ jiā dà de duō."
   },
   {
-   "t": 105493,
+   "t": 98549,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 109629,
+   "t": 102685,
    "kind": "prompt",
    "text": "壁に世界地図が1枚掛かっています。",
    "pinyin": ""
   },
   {
-   "t": 125212,
+   "t": 118268,
    "kind": "answer",
    "text": "墙上挂着一幅世界地图。",
    "pinyin": "Qiáng shang guàzhe yì fú shìjiè dìtú."
   },
   {
-   "t": 135060,
+   "t": 123852,
    "kind": "base",
    "text": "我是大学的时候学的日语。",
    "pinyin": "Wǒ shì dàxué de shíhou xué de Rìyǔ."
   },
   {
-   "t": 147508,
+   "t": 136300,
    "kind": "inst",
    "text": "请用“什么时候”提问",
    "pinyin": ""
   },
   {
-   "t": 157695,
+   "t": 146488,
    "kind": "answer",
    "text": "你是什么时候学的日语？",
    "pinyin": "Nǐ shì shénme shíhou xué de Rìyǔ?"
   },
   {
-   "t": 164751,
+   "t": 153543,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 168887,
+   "t": 157679,
    "kind": "prompt",
    "text": "私は大学時代に日本語を学んだのです。",
    "pinyin": ""
   },
   {
-   "t": 185419,
+   "t": 174211,
    "kind": "answer",
    "text": "我是大学的时候学的日语。",
    "pinyin": "Wǒ shì dàxué de shíhou xué de Rìyǔ."
   },
   {
-   "t": 195530,
+   "t": 179915,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 199666,
+   "t": 184051,
    "kind": "prompt",
    "text": "私は人に1000元あまりだまし取られました。",
    "pinyin": ""
   },
   {
-   "t": 215382,
+   "t": 199766,
    "kind": "answer",
    "text": "我被人骗了一千多块钱。",
    "pinyin": "Wǒ bèi rén piànle yìqiān duō kuài qián."
   },
   {
-   "t": 224654,
+   "t": 205086,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 228790,
+   "t": 209222,
    "kind": "prompt",
    "text": "リモコンを取ってきてください。",
    "pinyin": ""
   },
   {
-   "t": 241637,
+   "t": 222070,
    "kind": "answer",
    "text": "帮我把遥控器拿过来。",
    "pinyin": "Bāng wǒ bǎ yáokòngqì ná guòlai."
   },
   {
-   "t": 250213,
+   "t": 227077,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 254349,
+   "t": 231213,
    "kind": "prompt",
    "text": "彼は歌を聴きながら宿題をします。",
    "pinyin": ""
   },
   {
-   "t": 269548,
+   "t": 246413,
    "kind": "answer",
    "text": "他一边听歌一边写作业。",
    "pinyin": "Tā yìbiān tīng gē yìbiān xiě zuòyè."
   },
   {
-   "t": 279396,
+   "t": 251997,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 283532,
+   "t": 256133,
    "kind": "prompt",
    "text": "もし明日雨が降らなければ、私たちはサッカーをします。",
    "pinyin": ""
   },
   {
-   "t": 302656,
+   "t": 275256,
    "kind": "answer",
    "text": "如果明天不下雨，我们就踢足球。",
    "pinyin": "Rúguǒ míngtiān bú xià yǔ, wǒmen jiù tī zúqiú."
   },
   {
-   "t": 313607,
+   "t": 281344,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 317743,
+   "t": 285480,
    "kind": "prompt",
    "text": "努力しさえすれば、必ず得るものがあります。",
    "pinyin": ""
   },
   {
-   "t": 334311,
+   "t": 302048,
    "kind": "answer",
    "text": "只要努力，就一定有收获。",
    "pinyin": "Zhǐyào nǔlì, jiù yídìng yǒu shōuhuò."
   },
   {
-   "t": 344255,
+   "t": 307679,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 348391,
+   "t": 311815,
    "kind": "prompt",
    "text": "私はやむを得ず3倍の値段で航空券を買いました。",
    "pinyin": ""
   },
   {
-   "t": 367202,
+   "t": 330627,
    "kind": "answer",
    "text": "我不得不花三倍的价钱买了机票。",
    "pinyin": "Wǒ bùdébù huā sān bèi de jiàqián mǎile jīpiào."

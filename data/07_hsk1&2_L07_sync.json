@@ -2,7 +2,7 @@
  "lesson_id": "07_hsk1&2_L07",
  "title": "07 初級（HSK1-2）第7課 聞き返し・お願い",
  "mp3": "07_hsk1&2_L07.mp3",
- "duration_ms": 293690,
+ "duration_ms": 266683,
  "items": [
   {
    "n": 1,
@@ -14,35 +14,35 @@
   },
   {
    "n": 3,
-   "t": 63126
+   "t": 60350
   },
   {
    "n": 4,
-   "t": 86177
+   "t": 80409
   },
   {
    "n": 5,
-   "t": 110104
+   "t": 101296
   },
   {
    "n": 6,
-   "t": 152415
+   "t": 143607
   },
   {
    "n": 7,
-   "t": 174770
+   "t": 163090
   },
   {
    "n": 8,
-   "t": 201841
+   "t": 186330
   },
   {
    "n": 9,
-   "t": 247024
+   "t": 228760
   },
   {
    "n": 10,
-   "t": 267975
+   "t": 247007
   }
  ],
  "timeline": [
@@ -95,175 +95,175 @@
    "pinyin": "Wǒ tīng bu dǒng."
   },
   {
-   "t": 63126,
+   "t": 60350,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 67262,
+   "t": 64486,
    "kind": "prompt",
    "text": "もう一度言ってください。",
    "pinyin": ""
   },
   {
-   "t": 78681,
+   "t": 75905,
    "kind": "answer",
    "text": "请再说一遍。",
    "pinyin": "Qǐng zài shuō yí biàn."
   },
   {
-   "t": 86177,
+   "t": 80409,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 90313,
+   "t": 84545,
    "kind": "prompt",
    "text": "はっきり聞き取れませんでした。",
    "pinyin": ""
   },
   {
-   "t": 102536,
+   "t": 96769,
    "kind": "answer",
    "text": "我没听清楚。",
    "pinyin": "Wǒ méi tīng qīngchu."
   },
   {
-   "t": 110104,
+   "t": 101296,
    "kind": "base",
    "text": "你能帮我吗？",
    "pinyin": "Nǐ néng bāng wǒ ma?"
   },
   {
-   "t": 118232,
+   "t": 109424,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 127543,
+   "t": 118736,
    "kind": "answer",
    "text": "没问题。",
    "pinyin": "Méi wèntí."
   },
   {
-   "t": 132823,
+   "t": 124015,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 143287,
+   "t": 134479,
    "kind": "answer",
    "text": "对不起，我现在很忙。",
    "pinyin": "Duìbuqǐ, wǒ xiànzài hěn máng."
   },
   {
-   "t": 152415,
+   "t": 143607,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 156550,
+   "t": 147743,
    "kind": "prompt",
    "text": "ちょっと待ってください。",
    "pinyin": ""
   },
   {
-   "t": 167490,
+   "t": 158682,
    "kind": "answer",
    "text": "请等我一下。",
    "pinyin": "Qǐng děng wǒ yíxià."
   },
   {
-   "t": 174770,
+   "t": 163090,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 178906,
+   "t": 167226,
    "kind": "prompt",
    "text": "ちょっと待って、すぐ戻ります。",
    "pinyin": ""
   },
   {
-   "t": 192809,
+   "t": 181130,
    "kind": "answer",
    "text": "等一下，我马上回来。",
    "pinyin": "Děng yíxià, wǒ mǎshàng huílái."
   },
   {
-   "t": 201841,
+   "t": 186330,
    "kind": "base",
    "text": "我不知道。",
    "pinyin": "Wǒ bù zhīdào."
   },
   {
-   "t": 209585,
+   "t": 194073,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 219208,
+   "t": 203697,
    "kind": "answer",
    "text": "你不知道吗？",
    "pinyin": "Nǐ bù zhīdào ma?"
   },
   {
-   "t": 224560,
+   "t": 209049,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 228696,
+   "t": 213185,
    "kind": "prompt",
    "text": "分かりません（知りません）。",
    "pinyin": ""
   },
   {
-   "t": 239984,
+   "t": 224472,
    "kind": "answer",
    "text": "我不知道。",
    "pinyin": "Wǒ bù zhīdào."
   },
   {
-   "t": 247024,
+   "t": 228760,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 251159,
+   "t": 232896,
    "kind": "prompt",
    "text": "話さないで。",
    "pinyin": ""
   },
   {
-   "t": 261031,
+   "t": 242768,
    "kind": "answer",
    "text": "别说话。",
    "pinyin": "Bié shuōhuà."
   },
   {
-   "t": 267975,
+   "t": 247007,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 272111,
+   "t": 251143,
    "kind": "prompt",
    "text": "少し静かにして。",
    "pinyin": ""
   },
   {
-   "t": 283242,
+   "t": 262275,
    "kind": "answer",
    "text": "安静一点。",
    "pinyin": "Ānjìng yìdiǎn."

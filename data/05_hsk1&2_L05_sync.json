@@ -2,7 +2,7 @@
  "lesson_id": "05_hsk1&2_L05",
  "title": "05 初級（HSK1-2）第5課 一日の行動",
  "mp3": "05_hsk1&2_L05.mp3",
- "duration_ms": 359208,
+ "duration_ms": 332704,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 21775
+   "t": 19119
   },
   {
    "n": 3,
-   "t": 66670
+   "t": 61070
   },
   {
    "n": 4,
-   "t": 89001
+   "t": 80577
   },
   {
    "n": 5,
-   "t": 129860
+   "t": 121436
   },
   {
    "n": 6,
-   "t": 179446
+   "t": 167910
   },
   {
    "n": 7,
-   "t": 224580
+   "t": 210029
   },
   {
    "n": 8,
-   "t": 245892
+   "t": 228660
   },
   {
    "n": 9,
-   "t": 269279
+   "t": 249056
   },
   {
    "n": 10,
-   "t": 315961
+   "t": 292626
   }
  ],
  "timeline": [
@@ -65,259 +65,259 @@
    "pinyin": "Tiān liàng le."
   },
   {
-   "t": 21775,
+   "t": 19119,
    "kind": "base",
    "text": "我要出门了。",
    "pinyin": "Wǒ yào chūmén le."
   },
   {
-   "t": 30071,
+   "t": 27415,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 39731,
+   "t": 37075,
    "kind": "answer",
    "text": "你要出门了吗？",
    "pinyin": "Nǐ yào chūmén le ma?"
   },
   {
-   "t": 45130,
+   "t": 42474,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 49266,
+   "t": 46610,
    "kind": "prompt",
    "text": "出かけます。",
    "pinyin": ""
   },
   {
-   "t": 59270,
+   "t": 56614,
    "kind": "answer",
    "text": "我要出门了。",
    "pinyin": "Wǒ yào chūmén le."
   },
   {
-   "t": 66670,
+   "t": 61070,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 70806,
+   "t": 65206,
    "kind": "prompt",
    "text": "道中気をつけて。",
    "pinyin": ""
   },
   {
-   "t": 81817,
+   "t": 76217,
    "kind": "answer",
    "text": "路上小心。",
    "pinyin": "Lùshang xiǎoxīn."
   },
   {
-   "t": 89001,
+   "t": 80577,
    "kind": "base",
    "text": "我到公司了。",
    "pinyin": "Wǒ dào gōngsī le."
   },
   {
-   "t": 97369,
+   "t": 88945,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 107172,
+   "t": 98749,
    "kind": "answer",
    "text": "你到公司了吗？",
    "pinyin": "Nǐ dào gōngsī le ma?"
   },
   {
-   "t": 112764,
+   "t": 104340,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 122100,
+   "t": 113676,
    "kind": "answer",
    "text": "我还没到公司。",
    "pinyin": "Wǒ hái méi dào gōngsī."
   },
   {
-   "t": 129860,
+   "t": 121436,
    "kind": "base",
    "text": "手机没电了。",
    "pinyin": "Shǒujī méi diàn le."
   },
   {
-   "t": 138659,
+   "t": 130235,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 148931,
+   "t": 140507,
    "kind": "answer",
    "text": "你的手机没电了吗？",
    "pinyin": "Nǐ de shǒujī méi diàn le ma?"
   },
   {
-   "t": 155219,
+   "t": 146795,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 159355,
+   "t": 150931,
    "kind": "prompt",
    "text": "携帯の充電が切れました。",
    "pinyin": ""
   },
   {
-   "t": 171734,
+   "t": 163310,
    "kind": "answer",
    "text": "手机没电了。",
    "pinyin": "Shǒujī méi diàn le."
   },
   {
-   "t": 179446,
+   "t": 167910,
    "kind": "base",
    "text": "我要洗衣服。",
    "pinyin": "Wǒ yào xǐ yīfu."
   },
   {
-   "t": 187982,
+   "t": 176446,
    "kind": "inst",
    "text": "请用“什么”提问",
    "pinyin": ""
   },
   {
-   "t": 196741,
+   "t": 185206,
    "kind": "answer",
    "text": "你要做什么？",
    "pinyin": "Nǐ yào zuò shénme?"
   },
   {
-   "t": 201973,
+   "t": 190437,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 206109,
+   "t": 194573,
    "kind": "prompt",
    "text": "洗濯をします。",
    "pinyin": ""
   },
   {
-   "t": 217037,
+   "t": 205501,
    "kind": "answer",
    "text": "我要洗衣服。",
    "pinyin": "Wǒ yào xǐ yīfu."
   },
   {
-   "t": 224580,
+   "t": 210029,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 228716,
+   "t": 214165,
    "kind": "prompt",
    "text": "暗くなりました。",
    "pinyin": ""
   },
   {
-   "t": 238972,
+   "t": 224420,
    "kind": "answer",
    "text": "天黑了。",
    "pinyin": "Tiān hēi le."
   },
   {
-   "t": 245892,
+   "t": 228660,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 250028,
+   "t": 232796,
    "kind": "prompt",
    "text": "私の携帯はどこ？",
    "pinyin": ""
   },
   {
-   "t": 261783,
+   "t": 244552,
    "kind": "answer",
    "text": "我的手机呢？",
    "pinyin": "Wǒ de shǒujī ne?"
   },
   {
-   "t": 269279,
+   "t": 249056,
    "kind": "base",
    "text": "今天太累了。",
    "pinyin": "Jīntiān tài lèi le."
   },
   {
-   "t": 278055,
+   "t": 257831,
    "kind": "inst",
    "text": "请改成正反疑问句",
    "pinyin": ""
   },
   {
-   "t": 287318,
+   "t": 267095,
    "kind": "answer",
    "text": "你累不累？",
    "pinyin": "Nǐ lèi bu lèi?"
   },
   {
-   "t": 292358,
+   "t": 272135,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 296494,
+   "t": 276271,
    "kind": "prompt",
    "text": "今日は疲れすぎました。",
    "pinyin": ""
   },
   {
-   "t": 308250,
+   "t": 288026,
    "kind": "answer",
    "text": "今天太累了。",
    "pinyin": "Jīntiān tài lèi le."
   },
   {
-   "t": 315961,
+   "t": 292626,
    "kind": "base",
    "text": "我想睡觉。",
    "pinyin": "Wǒ xiǎng shuìjiào."
   },
   {
-   "t": 324161,
+   "t": 300826,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 333317,
+   "t": 309981,
    "kind": "answer",
    "text": "我不想睡觉。",
    "pinyin": "Wǒ bù xiǎng shuìjiào."
   },
   {
-   "t": 338812,
+   "t": 315477,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 348544,
+   "t": 325209,
    "kind": "answer",
    "text": "你想睡觉吗？",
    "pinyin": "Nǐ xiǎng shuìjiào ma?"

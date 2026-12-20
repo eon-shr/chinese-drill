@@ -2,7 +2,7 @@
  "lesson_id": "04_hsk1&2_L04",
  "title": "04 初級（HSK1-2）第4課 買い物",
  "mp3": "04_hsk1&2_L04.mp3",
- "duration_ms": 377787,
+ "duration_ms": 358508,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 21439
+   "t": 18783
   },
   {
    "n": 3,
-   "t": 58902
+   "t": 56246
   },
   {
    "n": 4,
-   "t": 101440
+   "t": 98784
   },
   {
    "n": 5,
-   "t": 143823
+   "t": 141167
   },
   {
    "n": 6,
-   "t": 189389
+   "t": 183741
   },
   {
    "n": 7,
-   "t": 229576
+   "t": 223928
   },
   {
    "n": 8,
-   "t": 272582
+   "t": 266934
   },
   {
    "n": 9,
-   "t": 322709
+   "t": 313901
   },
   {
    "n": 10,
-   "t": 348664
+   "t": 336240
   }
  ],
  "timeline": [
@@ -65,259 +65,259 @@
    "pinyin": "Tài guì le."
   },
   {
-   "t": 21439,
+   "t": 18783,
    "kind": "base",
    "text": "可以便宜一点吗？",
    "pinyin": "Kěyǐ piányi yìdiǎn ma?"
   },
   {
-   "t": 30695,
+   "t": 28039,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 39179,
+   "t": 36523,
    "kind": "answer",
    "text": "可以。",
    "pinyin": "Kěyǐ."
   },
   {
-   "t": 43642,
+   "t": 40986,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 52342,
+   "t": 49686,
    "kind": "answer",
    "text": "不行。",
    "pinyin": "Bùxíng."
   },
   {
-   "t": 58902,
+   "t": 56246,
    "kind": "base",
    "text": "这里可以刷卡吗？",
    "pinyin": "Zhèlǐ kěyǐ shuākǎ ma?"
   },
   {
-   "t": 68229,
+   "t": 65573,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 76857,
+   "t": 74201,
    "kind": "answer",
    "text": "可以的。",
    "pinyin": "Kěyǐ de."
   },
   {
-   "t": 81513,
+   "t": 78857,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 92120,
+   "t": 89465,
    "kind": "answer",
    "text": "不可以，只能用现金。",
    "pinyin": "Bù kěyǐ, zhǐ néng yòng xiànjīn."
   },
   {
-   "t": 101440,
+   "t": 98784,
    "kind": "base",
    "text": "可以试穿吗？",
    "pinyin": "Kěyǐ shìchuān ma?"
   },
   {
-   "t": 109808,
+   "t": 107152,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 118796,
+   "t": 116140,
    "kind": "answer",
    "text": "当然可以。",
    "pinyin": "Dāngrán kěyǐ."
   },
   {
-   "t": 123979,
+   "t": 121323,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 134551,
+   "t": 131895,
    "kind": "answer",
    "text": "这件衣服不可以试穿。",
    "pinyin": "Zhè jiàn yīfu bù kěyǐ shìchuān."
   },
   {
-   "t": 143823,
+   "t": 141167,
    "kind": "base",
    "text": "我在找这个。",
    "pinyin": "Wǒ zài zhǎo zhège."
   },
   {
-   "t": 152286,
+   "t": 149631,
    "kind": "inst",
    "text": "请用“什么”提问",
    "pinyin": ""
   },
   {
-   "t": 161154,
+   "t": 158498,
    "kind": "answer",
    "text": "你在找什么？",
    "pinyin": "Nǐ zài zhǎo shénme?"
   },
   {
-   "t": 166530,
+   "t": 163874,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 170666,
+   "t": 168010,
    "kind": "prompt",
    "text": "これを探しています。",
    "pinyin": ""
   },
   {
-   "t": 181893,
+   "t": 179238,
    "kind": "answer",
    "text": "我在找这个。",
    "pinyin": "Wǒ zài zhǎo zhège."
   },
   {
-   "t": 189389,
+   "t": 183741,
    "kind": "base",
    "text": "我要买点零食。",
    "pinyin": "Wǒ yào mǎi diǎn língshí."
   },
   {
-   "t": 198573,
+   "t": 192925,
    "kind": "inst",
    "text": "请用“什么”提问",
    "pinyin": ""
   },
   {
-   "t": 207369,
+   "t": 201721,
    "kind": "answer",
    "text": "你要买什么？",
    "pinyin": "Nǐ yào mǎi shénme?"
   },
   {
-   "t": 212648,
+   "t": 207000,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 221912,
+   "t": 216264,
    "kind": "answer",
    "text": "我不买零食。",
    "pinyin": "Wǒ bù mǎi língshí."
   },
   {
-   "t": 229576,
+   "t": 223928,
    "kind": "base",
    "text": "这附近有便利店吗？",
    "pinyin": "Zhè fùjìn yǒu biànlìdiàn ma?"
   },
   {
-   "t": 239791,
+   "t": 234144,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 250183,
+   "t": 244535,
    "kind": "answer",
    "text": "有，楼底下就有一家。",
    "pinyin": "Yǒu, lóu dǐxia jiù yǒu yì jiā."
   },
   {
-   "t": 257407,
+   "t": 251759,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 266070,
+   "t": 260423,
    "kind": "answer",
    "text": "没有。",
    "pinyin": "Méiyǒu."
   },
   {
-   "t": 272582,
+   "t": 266934,
    "kind": "base",
    "text": "现在打五折。",
    "pinyin": "Xiànzài dǎ wǔ zhé."
   },
   {
-   "t": 281526,
+   "t": 275878,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 291402,
+   "t": 285754,
    "kind": "answer",
    "text": "现在打折吗？",
    "pinyin": "Xiànzài dǎzhé ma?"
   },
   {
-   "t": 297113,
+   "t": 291466,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 301249,
+   "t": 295601,
    "kind": "prompt",
    "text": "今は5割引（半額）です。",
    "pinyin": ""
   },
   {
-   "t": 314901,
+   "t": 309253,
    "kind": "answer",
    "text": "现在打五折。",
    "pinyin": "Xiànzài dǎ wǔ zhé."
   },
   {
-   "t": 322709,
+   "t": 313901,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 326845,
+   "t": 318037,
    "kind": "prompt",
    "text": "近くのコンビニで売っています。",
    "pinyin": ""
   },
   {
-   "t": 340016,
+   "t": 331208,
    "kind": "answer",
    "text": "附近便利店就有卖。",
    "pinyin": "Fùjìn biànlìdiàn jiù yǒu mài."
   },
   {
-   "t": 348664,
+   "t": 336240,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 352800,
+   "t": 340376,
    "kind": "prompt",
    "text": "野菜と果物を買います。",
    "pinyin": ""
   },
   {
-   "t": 365851,
+   "t": 353428,
    "kind": "answer",
    "text": "我要买些菜和水果。",
    "pinyin": "Wǒ yào mǎi xiē cài hé shuǐguǒ."

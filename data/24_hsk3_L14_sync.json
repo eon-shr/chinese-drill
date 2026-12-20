@@ -2,7 +2,7 @@
  "lesson_id": "24_hsk3_L14",
  "title": "24 中級（HSK3）第14課 健康・生活リズム",
  "mp3": "24_hsk3_L14.mp3",
- "duration_ms": 406816,
+ "duration_ms": 366865,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 51550
+   "t": 47886
   },
   {
    "n": 3,
-   "t": 108493
+   "t": 100925
   },
   {
    "n": 4,
-   "t": 171039
+   "t": 159303
   },
   {
    "n": 5,
-   "t": 219786
+   "t": 204866
   },
   {
    "n": 6,
-   "t": 243221
+   "t": 225141
   },
   {
    "n": 7,
-   "t": 270892
+   "t": 249005
   },
   {
    "n": 8,
-   "t": 299931
+   "t": 273948
   },
   {
    "n": 9,
-   "t": 349950
+   "t": 320639
   },
   {
    "n": 10,
-   "t": 381725
+   "t": 347718
   }
  ],
  "timeline": [
@@ -83,235 +83,235 @@
    "pinyin": "Píngshí nǐ dōu jǐ diǎn qǐchuáng?"
   },
   {
-   "t": 51550,
+   "t": 47886,
    "kind": "base",
    "text": "每天晚上几点睡觉呢？",
    "pinyin": "Měitiān wǎnshang jǐ diǎn shuìjiào ne?"
   },
   {
-   "t": 62582,
+   "t": 58918,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 73802,
+   "t": 70138,
    "kind": "answer",
    "text": "最近工作比较多，十二点吧。",
    "pinyin": "Zuìjìn gōngzuò bǐjiào duō, shí'èr diǎn ba."
   },
   {
-   "t": 82226,
+   "t": 78562,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 86361,
+   "t": 82697,
    "kind": "prompt",
    "text": "毎晩何時に寝ますか？",
    "pinyin": ""
   },
   {
-   "t": 99317,
+   "t": 95653,
    "kind": "answer",
    "text": "每天晚上几点睡觉呢？",
    "pinyin": "Měitiān wǎnshang jǐ diǎn shuìjiào ne?"
   },
   {
-   "t": 108493,
+   "t": 100925,
    "kind": "base",
    "text": "你最近酒喝得有点多吧？",
    "pinyin": "Nǐ zuìjìn jiǔ hē de yǒudiǎn duō ba?"
   },
   {
-   "t": 120316,
+   "t": 112749,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 132220,
+   "t": 124652,
    "kind": "answer",
    "text": "你怎么知道？最近压力有点大。",
    "pinyin": "Nǐ zěnme zhīdào? Zuìjìn yālì yǒudiǎn dà."
   },
   {
-   "t": 141652,
+   "t": 134084,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 145788,
+   "t": 138220,
    "kind": "prompt",
    "text": "最近ちょっとお酒を飲みすぎじゃないですか？",
    "pinyin": ""
   },
   {
-   "t": 161359,
+   "t": 153792,
    "kind": "answer",
    "text": "你最近酒喝得有点多吧？",
    "pinyin": "Nǐ zuìjìn jiǔ hē de yǒudiǎn duō ba?"
   },
   {
-   "t": 171039,
+   "t": 159303,
    "kind": "base",
    "text": "什么时候戒酒？",
    "pinyin": "Shénme shíhou jiè jiǔ?"
   },
   {
-   "t": 180055,
+   "t": 168319,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 189475,
+   "t": 177739,
    "kind": "answer",
    "text": "体检的时候戒。",
    "pinyin": "Tǐjiǎn de shíhou jiè."
   },
   {
-   "t": 195306,
+   "t": 183571,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 199442,
+   "t": 187707,
    "kind": "prompt",
    "text": "いつお酒をやめるのですか？",
    "pinyin": ""
   },
   {
-   "t": 211930,
+   "t": 200194,
    "kind": "answer",
    "text": "什么时候戒酒？",
    "pinyin": "Shénme shíhou jiè jiǔ?"
   },
   {
-   "t": 219786,
+   "t": 204866,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 223922,
+   "t": 209002,
    "kind": "prompt",
    "text": "たまに少し飲みます。",
    "pinyin": ""
   },
   {
-   "t": 235413,
+   "t": 220494,
    "kind": "answer",
    "text": "我偶尔喝一点。",
    "pinyin": "Wǒ ǒu'ěr hē yìdiǎn."
   },
   {
-   "t": 243221,
+   "t": 225141,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 247357,
+   "t": 229277,
    "kind": "prompt",
    "text": "最近なんだか少し疲れ気味です。",
    "pinyin": ""
   },
   {
-   "t": 261884,
+   "t": 243805,
    "kind": "answer",
    "text": "最近总觉得有点疲惫。",
    "pinyin": "Zuìjìn zǒng juéde yǒudiǎn píbèi."
   },
   {
-   "t": 270892,
+   "t": 249005,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 275028,
+   "t": 253141,
    "kind": "prompt",
    "text": "外を少し歩いてリラックスしませんか？",
    "pinyin": ""
   },
   {
-   "t": 290396,
+   "t": 268508,
    "kind": "answer",
    "text": "要不要出去走走放松一下？",
    "pinyin": "Yào bu yào chūqù zǒuzou fàngsōng yíxià?"
   },
   {
-   "t": 299931,
+   "t": 273948,
    "kind": "base",
    "text": "今天心情不错。",
    "pinyin": "Jīntiān xīnqíng búcuò."
   },
   {
-   "t": 309355,
+   "t": 283372,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 319555,
+   "t": 293571,
    "kind": "answer",
    "text": "你今天心情好吗？",
    "pinyin": "Nǐ jīntiān xīnqíng hǎo ma?"
   },
   {
-   "t": 325747,
+   "t": 299763,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 329883,
+   "t": 303899,
    "kind": "prompt",
    "text": "今日は気分がいいです。",
    "pinyin": ""
   },
   {
-   "t": 341830,
+   "t": 315847,
    "kind": "answer",
    "text": "今天心情不错。",
    "pinyin": "Jīntiān xīnqíng búcuò."
   },
   {
-   "t": 349950,
+   "t": 320639,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 354086,
+   "t": 324774,
    "kind": "prompt",
    "text": "気分がいいと、一日中うまくいきますよ。",
    "pinyin": ""
   },
   {
-   "t": 371061,
+   "t": 341750,
    "kind": "answer",
    "text": "有好心情，一整天都会顺利。",
    "pinyin": "Yǒu hǎo xīnqíng, yì zhěng tiān dōu huì shùnlì."
   },
   {
-   "t": 381725,
+   "t": 347718,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 385861,
+   "t": 351854,
    "kind": "prompt",
    "text": "ぼーっとしています。",
    "pinyin": ""
   },
   {
-   "t": 396561,
+   "t": 362553,
    "kind": "answer",
    "text": "我在发呆。",
    "pinyin": "Wǒ zài fādāi."

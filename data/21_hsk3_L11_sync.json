@@ -2,7 +2,7 @@
  "lesson_id": "21_hsk3_L11",
  "title": "21 中級（HSK3）第11課 身だしなみ・服",
  "mp3": "21_hsk3_L11.mp3",
- "duration_ms": 297831,
+ "duration_ms": 264232,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 25255
+   "t": 21807
   },
   {
    "n": 3,
-   "t": 49698
+   "t": 42923
   },
   {
    "n": 4,
-   "t": 73338
+   "t": 63594
   },
   {
    "n": 5,
-   "t": 121172
+   "t": 108292
   },
   {
    "n": 6,
-   "t": 149719
+   "t": 133128
   },
   {
    "n": 7,
-   "t": 176875
+   "t": 156835
   },
   {
    "n": 8,
-   "t": 199734
+   "t": 176631
   },
   {
    "n": 9,
-   "t": 241420
+   "t": 218317
   },
   {
    "n": 10,
-   "t": 264532
+   "t": 238388
   }
  ],
  "timeline": [
@@ -65,193 +65,193 @@
    "pinyin": "Wǒ jīntiān yào chuān shénme ne?"
   },
   {
-   "t": 25255,
+   "t": 21807,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 29391,
+   "t": 25943,
    "kind": "prompt",
    "text": "今日は短パンにしよう。",
    "pinyin": ""
   },
   {
-   "t": 41579,
+   "t": 38131,
    "kind": "answer",
    "text": "今天穿短裤吧。",
    "pinyin": "Jīntiān chuān duǎnkù ba."
   },
   {
-   "t": 49698,
+   "t": 42923,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 53834,
+   "t": 47059,
    "kind": "prompt",
    "text": "髪をセットしに行きます。",
    "pinyin": ""
   },
   {
-   "t": 65890,
+   "t": 59114,
    "kind": "answer",
    "text": "我要做头发。",
    "pinyin": "Wǒ yào zuò tóufa."
   },
   {
-   "t": 73338,
+   "t": 63594,
    "kind": "base",
    "text": "我想剪头发。",
    "pinyin": "Wǒ xiǎng jiǎn tóufa."
   },
   {
-   "t": 82185,
+   "t": 72442,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 92133,
+   "t": 82389,
    "kind": "answer",
    "text": "你想剪头发吗？",
    "pinyin": "Nǐ xiǎng jiǎn tóufa ma?"
   },
   {
-   "t": 97965,
+   "t": 88221,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 102101,
+   "t": 92357,
    "kind": "prompt",
    "text": "髪を切りたいです。",
    "pinyin": ""
   },
   {
-   "t": 113412,
+   "t": 103669,
    "kind": "answer",
    "text": "我想剪头发。",
    "pinyin": "Wǒ xiǎng jiǎn tóufa."
   },
   {
-   "t": 121172,
+   "t": 108292,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 125308,
+   "t": 112428,
    "kind": "prompt",
    "text": "最近ちょっと髪型を変えたいと思っています。",
    "pinyin": ""
   },
   {
-   "t": 140880,
+   "t": 128000,
    "kind": "answer",
    "text": "最近有点想换发型。",
    "pinyin": "Zuìjìn yǒudiǎn xiǎng huàn fàxíng."
   },
   {
-   "t": 149719,
+   "t": 133128,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 153855,
+   "t": 137264,
    "kind": "prompt",
    "text": "新しいスタイルを試してみるといいですよ。",
    "pinyin": ""
   },
   {
-   "t": 168539,
+   "t": 151947,
    "kind": "answer",
    "text": "可以试试新风格。",
    "pinyin": "Kěyǐ shìshi xīn fēnggé."
   },
   {
-   "t": 176875,
+   "t": 156835,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 181011,
+   "t": 160971,
    "kind": "prompt",
    "text": "ニキビができました。",
    "pinyin": ""
   },
   {
-   "t": 192118,
+   "t": 172079,
    "kind": "answer",
    "text": "我长痘痘了。",
    "pinyin": "Wǒ zhǎng dòudou le."
   },
   {
-   "t": 199734,
+   "t": 176631,
    "kind": "base",
    "text": "这件衣服怎么样？",
    "pinyin": "Zhè jiàn yīfu zěnmeyàng?"
   },
   {
-   "t": 208822,
+   "t": 185718,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 218133,
+   "t": 195030,
    "kind": "answer",
    "text": "非常适合你。",
    "pinyin": "Fēicháng shìhé nǐ."
   },
   {
-   "t": 223773,
+   "t": 200670,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 233445,
+   "t": 210341,
    "kind": "answer",
    "text": "看上去有点小。",
    "pinyin": "Kàn shàngqù yǒudiǎn xiǎo."
   },
   {
-   "t": 241420,
+   "t": 218317,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 245556,
+   "t": 222453,
    "kind": "prompt",
    "text": "2着とも買いましょう。",
    "pinyin": ""
   },
   {
-   "t": 256964,
+   "t": 233861,
    "kind": "answer",
    "text": "两件都买吧。",
    "pinyin": "Liǎng jiàn dōu mǎi ba."
   },
   {
-   "t": 264532,
+   "t": 238388,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 268668,
+   "t": 242524,
    "kind": "prompt",
    "text": "これは限定品で、もう手に入りません。",
    "pinyin": ""
   },
   {
-   "t": 284767,
+   "t": 258624,
    "kind": "answer",
    "text": "这个是限定款，买不到了。",
    "pinyin": "Zhège shì xiàndìngkuǎn, mǎi bu dào le."

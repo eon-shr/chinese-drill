@@ -2,7 +2,7 @@
  "lesson_id": "22_hsk3_L12",
  "title": "22 中級（HSK3）第12課 出身・家族・海外",
  "mp3": "22_hsk3_L12.mp3",
- "duration_ms": 514305,
+ "duration_ms": 486449,
  "items": [
   {
    "n": 1,
@@ -14,35 +14,35 @@
   },
   {
    "n": 3,
-   "t": 85233
+   "t": 82577
   },
   {
    "n": 4,
-   "t": 136643
+   "t": 130635
   },
   {
    "n": 5,
-   "t": 180694
+   "t": 174686
   },
   {
    "n": 6,
-   "t": 240036
+   "t": 230077
   },
   {
    "n": 7,
-   "t": 289323
+   "t": 276011
   },
   {
    "n": 8,
-   "t": 334273
+   "t": 320962
   },
   {
    "n": 9,
-   "t": 387544
+   "t": 370784
   },
   {
    "n": 10,
-   "t": 447738
+   "t": 426907
   }
  ],
  "timeline": [
@@ -113,277 +113,277 @@
    "pinyin": "Wǒ shǔ mǎ."
   },
   {
-   "t": 85233,
+   "t": 82577,
    "kind": "base",
    "text": "你有兄弟姐妹吗？",
    "pinyin": "Nǐ yǒu xiōngdì jiěmèi ma?"
   },
   {
-   "t": 94729,
+   "t": 92073,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 105156,
+   "t": 102500,
    "kind": "answer",
    "text": "没有，我是独生女。",
    "pinyin": "Méiyǒu, wǒ shì dúshēngnǚ."
   },
   {
-   "t": 112212,
+   "t": 109556,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 116348,
+   "t": 113692,
    "kind": "prompt",
    "text": "兄弟姉妹はいますか？",
    "pinyin": ""
   },
   {
-   "t": 128476,
+   "t": 125820,
    "kind": "answer",
    "text": "你有兄弟姐妹吗？",
    "pinyin": "Nǐ yǒu xiōngdì jiěmèi ma?"
   },
   {
-   "t": 136643,
+   "t": 130635,
    "kind": "base",
    "text": "大学的时候参加过社团活动吗？",
    "pinyin": "Dàxué de shíhou cānjiāguo shètuán huódòng ma?"
   },
   {
-   "t": 150315,
+   "t": 144307,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 159123,
+   "t": 153115,
    "kind": "answer",
    "text": "参加过。",
    "pinyin": "Cānjiāguo."
   },
   {
-   "t": 164042,
+   "t": 158035,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 173318,
+   "t": 167310,
    "kind": "answer",
    "text": "没参加过。",
    "pinyin": "Méi cānjiāguo."
   },
   {
-   "t": 180694,
+   "t": 174686,
    "kind": "base",
    "text": "你家人的身体状况怎么样？",
    "pinyin": "Nǐ jiārén de shēntǐ zhuàngkuàng zěnmeyàng?"
   },
   {
-   "t": 191870,
+   "t": 185862,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 203593,
+   "t": 197585,
    "kind": "answer",
    "text": "他们的身体状况很好，谢谢关心。",
    "pinyin": "Tāmen de shēntǐ zhuàngkuàng hěn hǎo, xièxie guānxīn."
   },
   {
-   "t": 212737,
+   "t": 206729,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 216873,
+   "t": 210865,
    "kind": "prompt",
    "text": "ご家族の体調はいかがですか？",
    "pinyin": ""
   },
   {
-   "t": 230765,
+   "t": 224757,
    "kind": "answer",
    "text": "你家人的身体状况怎么样？",
    "pinyin": "Nǐ jiārén de shēntǐ zhuàngkuàng zěnmeyàng?"
   },
   {
-   "t": 240036,
+   "t": 230077,
    "kind": "base",
    "text": "有多久没回国了？",
    "pinyin": "Yǒu duō jiǔ méi huíguó le?"
   },
   {
-   "t": 249532,
+   "t": 239572,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 258556,
+   "t": 248596,
    "kind": "answer",
    "text": "快三年了。",
    "pinyin": "Kuài sān nián le."
   },
   {
-   "t": 263787,
+   "t": 253828,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 267923,
+   "t": 257964,
    "kind": "prompt",
    "text": "どのくらい帰国していないのですか？",
    "pinyin": ""
   },
   {
-   "t": 281155,
+   "t": 271195,
    "kind": "answer",
    "text": "有多久没回国了？",
    "pinyin": "Yǒu duō jiǔ méi huíguó le?"
   },
   {
-   "t": 289323,
+   "t": 276011,
    "kind": "base",
    "text": "有去过国外吗？",
    "pinyin": "Yǒu qùguo guówài ma?"
   },
   {
-   "t": 298122,
+   "t": 284811,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 308622,
+   "t": 295310,
    "kind": "answer",
    "text": "去过日本，非常好玩。",
    "pinyin": "Qùguo Rìběn, fēicháng hǎowán."
   },
   {
-   "t": 316014,
+   "t": 302702,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 325938,
+   "t": 312626,
    "kind": "answer",
    "text": "我还没办过护照呢。",
    "pinyin": "Wǒ hái méi bànguo hùzhào ne."
   },
   {
-   "t": 334273,
+   "t": 320962,
    "kind": "base",
    "text": "去过中国什么地方？",
    "pinyin": "Qùguo Zhōngguó shénme dìfang?"
   },
   {
-   "t": 344033,
+   "t": 330721,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 354245,
+   "t": 340933,
    "kind": "answer",
    "text": "多得数都数不过来。",
    "pinyin": "Duō de shǔ dōu shǔ bu guòlái."
   },
   {
-   "t": 361205,
+   "t": 347893,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 365340,
+   "t": 352029,
    "kind": "prompt",
    "text": "中国のどこに行ったことがありますか？",
    "pinyin": ""
   },
   {
-   "t": 379208,
+   "t": 365896,
    "kind": "answer",
    "text": "去过中国什么地方？",
    "pinyin": "Qùguo Zhōngguó shénme dìfang?"
   },
   {
-   "t": 387544,
+   "t": 370784,
    "kind": "base",
    "text": "你去看过中国的兵马俑吗？",
    "pinyin": "Nǐ qù kànguo Zhōngguó de bīngmǎyǒng ma?"
   },
   {
-   "t": 399032,
+   "t": 382272,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 410143,
+   "t": 393384,
    "kind": "answer",
    "text": "还没有，总有一天我想去。",
    "pinyin": "Hái méiyǒu, zǒng yǒu yìtiān wǒ xiǎng qù."
   },
   {
-   "t": 418207,
+   "t": 401447,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 422343,
+   "t": 405583,
    "kind": "prompt",
    "text": "中国の兵馬俑を見に行ったことはありますか？",
    "pinyin": ""
   },
   {
-   "t": 438251,
+   "t": 421491,
    "kind": "answer",
    "text": "你去看过中国的兵马俑吗？",
    "pinyin": "Nǐ qù kànguo Zhōngguó de bīngmǎyǒng ma?"
   },
   {
-   "t": 447738,
+   "t": 426907,
    "kind": "base",
    "text": "能和中国同事沟通吗？",
    "pinyin": "Néng hé Zhōngguó tóngshì gōutōng ma?"
   },
   {
-   "t": 458626,
+   "t": 437795,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 471358,
+   "t": 450526,
    "kind": "answer",
    "text": "刚开始学习中文，可能还要过一段时间。",
    "pinyin": "Gāng kāishǐ xuéxí Zhōngwén, kěnéng hái yào guò yí duàn shíjiān."
   },
   {
-   "t": 481773,
+   "t": 460942,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 485909,
+   "t": 465078,
    "kind": "prompt",
    "text": "中国人の同僚とコミュニケーションは取れますか？",
    "pinyin": ""
   },
   {
-   "t": 502057,
+   "t": 481225,
    "kind": "answer",
    "text": "能和中国同事沟通吗？",
    "pinyin": "Néng hé Zhōngguó tóngshì gōutōng ma?"
