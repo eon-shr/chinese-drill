@@ -2,7 +2,7 @@
  "lesson_id": "25_hsk3_L15",
  "title": "25 中級（HSK3）第15課 街で・宿泊",
  "mp3": "25_hsk3_L15.mp3",
- "duration_ms": 354097,
+ "duration_ms": 303606,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 57362
+   "t": 38747
   },
   {
    "n": 3,
-   "t": 107817
+   "t": 72782
   },
   {
    "n": 4,
-   "t": 128140
+   "t": 96361
   },
   {
    "n": 5,
-   "t": 151451
+   "t": 123888
   },
   {
    "n": 6,
-   "t": 189850
+   "t": 162287
   },
   {
    "n": 7,
-   "t": 242728
+   "t": 198878
   },
   {
    "n": 8,
-   "t": 289275
+   "t": 228897
   },
   {
    "n": 9,
-   "t": 310438
+   "t": 253292
   },
   {
    "n": 10,
-   "t": 332586
+   "t": 278719
   }
  ],
  "timeline": [
@@ -54,276 +54,228 @@
   },
   {
    "t": 12252,
-   "kind": "inst",
-   "text": "请用肯定句回答",
-   "pinyin": ""
-  },
-  {
-   "t": 15980,
-   "kind": "prompt",
-   "text": "まっすぐ行けば大丈夫です。",
-   "pinyin": ""
-  },
-  {
-   "t": 25699,
-   "kind": "answer",
-   "text": "往前一直走就行。",
-   "pinyin": "Wǎng qián yìzhí zǒu jiù xíng."
-  },
-  {
-   "t": 32107,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 36243,
    "kind": "prompt",
    "text": "すみません、駅へはどう行けばいいですか？",
    "pinyin": ""
   },
   {
-   "t": 51875,
-   "kind": "answer",
-   "text": "不好意思，车站怎么走？",
-   "pinyin": "Bù hǎoyìsi, chēzhàn zěnme zǒu?"
-  },
-  {
-   "t": 57362,
-   "kind": "base",
-   "text": "这附近有厕所吗？",
-   "pinyin": "Zhè fùjìn yǒu cèsuǒ ma?"
-  },
-  {
-   "t": 67266,
+   "t": 16892,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 70994,
+   "t": 20619,
    "kind": "prompt",
-   "text": "すぐ横に1つあります。",
+   "text": "まっすぐ行けば大丈夫です。",
    "pinyin": ""
   },
   {
-   "t": 80078,
+   "t": 30339,
    "kind": "answer",
-   "text": "旁边有一个。",
-   "pinyin": "Pángbiān yǒu yí ge."
+   "text": "往前一直走就行。",
+   "pinyin": "Wǎng qián yìzhí zǒu jiù xíng."
   },
   {
-   "t": 85573,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
+   "t": 38747,
+   "kind": "base",
+   "text": "这附近有厕所吗？",
+   "pinyin": "Zhè fùjìn yǒu cèsuǒ ma?"
   },
   {
-   "t": 89709,
+   "t": 48651,
    "kind": "prompt",
    "text": "この近くにトイレはありますか？",
    "pinyin": ""
   },
   {
-   "t": 102881,
-   "kind": "answer",
-   "text": "这附近有厕所吗？",
-   "pinyin": "Zhè fùjìn yǒu cèsuǒ ma?"
+   "t": 52474,
+   "kind": "inst",
+   "text": "请用肯定句回答",
+   "pinyin": ""
   },
   {
-   "t": 107817,
+   "t": 56202,
+   "kind": "prompt",
+   "text": "すぐ横に1つあります。",
+   "pinyin": ""
+  },
+  {
+   "t": 65286,
+   "kind": "answer",
+   "text": "旁边有一个。",
+   "pinyin": "Pángbiān yǒu yí ge."
+  },
+  {
+   "t": 72782,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 111953,
+   "t": 76918,
    "kind": "prompt",
    "text": "自転車で行きます。",
    "pinyin": ""
   },
   {
-   "t": 123396,
+   "t": 88361,
    "kind": "answer",
    "text": "我要骑自行车。",
    "pinyin": "Wǒ yào qí zìxíngchē."
   },
   {
-   "t": 128140,
+   "t": 96361,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 132276,
+   "t": 100497,
    "kind": "prompt",
    "text": "ここにしばらく住んでいます。",
    "pinyin": ""
   },
   {
-   "t": 145916,
+   "t": 114136,
    "kind": "answer",
    "text": "我在这里住了一段时间了。",
    "pinyin": "Wǒ zài zhèlǐ zhùle yí duàn shíjiān le."
   },
   {
-   "t": 151451,
+   "t": 123888,
    "kind": "base",
    "text": "酒店提供早餐吗？",
    "pinyin": "Jiǔdiàn tígōng zǎocān ma?"
   },
   {
-   "t": 161115,
+   "t": 133552,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 169635,
+   "t": 142072,
    "kind": "answer",
    "text": "提供。",
    "pinyin": "Tígōng."
   },
   {
-   "t": 174147,
+   "t": 146583,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 183026,
+   "t": 155463,
    "kind": "answer",
    "text": "不提供。",
    "pinyin": "Bù tígōng."
   },
   {
-   "t": 189850,
+   "t": 162287,
    "kind": "base",
    "text": "这个礼物喜欢吗？",
    "pinyin": "Zhège lǐwù xǐhuan ma?"
   },
   {
-   "t": 199010,
-   "kind": "inst",
-   "text": "请用肯定句回答",
-   "pinyin": ""
-  },
-  {
-   "t": 202738,
-   "kind": "prompt",
-   "text": "とても気に入りました、ありがとう。",
-   "pinyin": ""
-  },
-  {
-   "t": 213297,
-   "kind": "answer",
-   "text": "太喜欢了，谢谢你。",
-   "pinyin": "Tài xǐhuan le, xièxie nǐ."
-  },
-  {
-   "t": 220209,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 224345,
+   "t": 171446,
    "kind": "prompt",
    "text": "このプレゼント、気に入りましたか？",
    "pinyin": ""
   },
   {
-   "t": 238009,
-   "kind": "answer",
-   "text": "这个礼物喜欢吗？",
-   "pinyin": "Zhège lǐwù xǐhuan ma?"
+   "t": 175678,
+   "kind": "inst",
+   "text": "请用肯定句回答",
+   "pinyin": ""
   },
   {
-   "t": 242728,
+   "t": 179406,
+   "kind": "prompt",
+   "text": "とても気に入りました、ありがとう。",
+   "pinyin": ""
+  },
+  {
+   "t": 189966,
+   "kind": "answer",
+   "text": "太喜欢了，谢谢你。",
+   "pinyin": "Tài xǐhuan le, xièxie nǐ."
+  },
+  {
+   "t": 198878,
    "kind": "base",
    "text": "我要买些生活用品。",
    "pinyin": "Wǒ yào mǎi xiē shēnghuó yòngpǐn."
   },
   {
-   "t": 253040,
-   "kind": "inst",
-   "text": "请用“什么”提问",
-   "pinyin": ""
-  },
-  {
-   "t": 261836,
-   "kind": "answer",
-   "text": "你要买什么？",
-   "pinyin": "Nǐ yào mǎi shénme?"
-  },
-  {
-   "t": 267116,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 271252,
+   "t": 209189,
    "kind": "prompt",
    "text": "生活用品を買います。",
    "pinyin": ""
   },
   {
-   "t": 284219,
-   "kind": "answer",
-   "text": "我要买些生活用品。",
-   "pinyin": "Wǒ yào mǎi xiē shēnghuó yòngpǐn."
+   "t": 212821,
+   "kind": "inst",
+   "text": "请用“什么”提问",
+   "pinyin": ""
   },
   {
-   "t": 289275,
+   "t": 221617,
+   "kind": "answer",
+   "text": "你要买什么？",
+   "pinyin": "Nǐ yào mǎi shénme?"
+  },
+  {
+   "t": 228897,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 293411,
+   "t": 233033,
    "kind": "prompt",
    "text": "公園はなかなかいいですよ。",
    "pinyin": ""
   },
   {
-   "t": 305743,
+   "t": 245364,
    "kind": "answer",
    "text": "公园挺不错的。",
    "pinyin": "Gōngyuán tǐng búcuò de."
   },
   {
-   "t": 310438,
+   "t": 253292,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 314574,
+   "t": 257428,
    "kind": "prompt",
    "text": "今夜は何かイベントがありますか？",
    "pinyin": ""
   },
   {
-   "t": 327842,
+   "t": 270695,
    "kind": "answer",
    "text": "今晚有什么活动？",
    "pinyin": "Jīnwǎn yǒu shénme huódòng?"
   },
   {
-   "t": 332586,
+   "t": 278719,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 336722,
+   "t": 282855,
    "kind": "prompt",
    "text": "おすすめの本はありますか？",
    "pinyin": ""
   },
   {
-   "t": 349281,
+   "t": 295415,
    "kind": "answer",
    "text": "有没有推荐的书？",
    "pinyin": "Yǒu méiyǒu tuījiàn de shū?"

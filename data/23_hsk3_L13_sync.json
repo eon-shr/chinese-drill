@@ -2,7 +2,7 @@
  "lesson_id": "23_hsk3_L13",
  "title": "23 中級（HSK3）第13課 連絡・トラブル",
  "mp3": "23_hsk3_L13.mp3",
- "duration_ms": 377321,
+ "duration_ms": 342818,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 54494
+   "t": 37511
   },
   {
    "n": 3,
-   "t": 75970
+   "t": 62170
   },
   {
    "n": 4,
-   "t": 125008
+   "t": 111209
   },
   {
    "n": 5,
-   "t": 183006
+   "t": 169207
   },
   {
    "n": 6,
-   "t": 202982
+   "t": 192222
   },
   {
    "n": 7,
-   "t": 265436
+   "t": 235005
   },
   {
    "n": 8,
-   "t": 286432
+   "t": 259256
   },
   {
    "n": 9,
-   "t": 310955
+   "t": 287923
   },
   {
    "n": 10,
-   "t": 355137
+   "t": 317258
   }
  ],
  "timeline": [
@@ -54,282 +54,246 @@
   },
   {
    "t": 11124,
-   "kind": "inst",
-   "text": "请用肯定句回答",
-   "pinyin": ""
-  },
-  {
-   "t": 14852,
-   "kind": "prompt",
-   "text": "そうだよ、どうして出なかったの？",
-   "pinyin": ""
-  },
-  {
-   "t": 25135,
-   "kind": "answer",
-   "text": "对啊，你怎么没接？",
-   "pinyin": "Duì a, nǐ zěnme méi jiē?"
-  },
-  {
-   "t": 31663,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 35799,
    "kind": "prompt",
    "text": "さっき私に電話しましたか？",
    "pinyin": ""
   },
   {
-   "t": 49342,
-   "kind": "answer",
-   "text": "你刚才打电话给我了吗？",
-   "pinyin": "Nǐ gāngcái dǎ diànhuà gěi wǒ le ma?"
+   "t": 14972,
+   "kind": "inst",
+   "text": "请用肯定句回答",
+   "pinyin": ""
   },
   {
-   "t": 54494,
+   "t": 18699,
+   "kind": "prompt",
+   "text": "そうだよ、どうして出なかったの？",
+   "pinyin": ""
+  },
+  {
+   "t": 28983,
+   "kind": "answer",
+   "text": "对啊，你怎么没接？",
+   "pinyin": "Duì a, nǐ zěnme méi jiē?"
+  },
+  {
+   "t": 37511,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 58630,
+   "t": 41647,
    "kind": "prompt",
    "text": "ちょっと携帯を確認します。",
    "pinyin": ""
   },
   {
-   "t": 71322,
+   "t": 54338,
    "kind": "answer",
    "text": "我查一下手机。",
    "pinyin": "Wǒ chá yíxià shǒujī."
   },
   {
-   "t": 75970,
+   "t": 62170,
    "kind": "base",
    "text": "晚上有空聊聊吗？",
    "pinyin": "Wǎnshang yǒu kòng liáoliao ma?"
   },
   {
-   "t": 85561,
+   "t": 71762,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 94549,
+   "t": 80749,
    "kind": "answer",
    "text": "当然可以。",
    "pinyin": "Dāngrán kěyǐ."
   },
   {
-   "t": 99733,
+   "t": 85933,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 103605,
+   "t": 89805,
    "kind": "prompt",
    "text": "今夜はちょっと忙しいので、また今度にしましょう。",
    "pinyin": ""
   },
   {
-   "t": 115640,
+   "t": 101841,
    "kind": "answer",
    "text": "今晚有点忙，改天吧。",
    "pinyin": "Jīnwǎn yǒudiǎn máng, gǎitiān ba."
   },
   {
-   "t": 125008,
+   "t": 111209,
    "kind": "base",
    "text": "还有问题吗？",
    "pinyin": "Hái yǒu wèntí ma?"
   },
   {
-   "t": 133232,
+   "t": 119432,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 137104,
+   "t": 123304,
    "kind": "prompt",
    "text": "今のところありません、ありがとうございます。",
    "pinyin": ""
   },
   {
-   "t": 148515,
+   "t": 134716,
    "kind": "answer",
    "text": "目前没有了，谢谢你。",
    "pinyin": "Mùqián méiyǒu le, xièxie nǐ."
   },
   {
-   "t": 155787,
+   "t": 141988,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 159515,
+   "t": 145715,
    "kind": "prompt",
    "text": "もう1つ質問があるのですが、答えてもらえますか？",
    "pinyin": ""
   },
   {
-   "t": 172487,
+   "t": 158687,
    "kind": "answer",
    "text": "我还有一个问题，能帮我解答吗？",
    "pinyin": "Wǒ hái yǒu yí ge wèntí, néng bāng wǒ jiědá ma?"
   },
   {
-   "t": 183006,
+   "t": 169207,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 187142,
+   "t": 173343,
    "kind": "prompt",
    "text": "何かあったのですか？",
    "pinyin": ""
   },
   {
-   "t": 198454,
+   "t": 184654,
    "kind": "answer",
    "text": "发生了什么吗？",
    "pinyin": "Fāshēngle shénme ma?"
   },
   {
-   "t": 202982,
+   "t": 192222,
    "kind": "base",
    "text": "糟了，你看到我的钱包吗？",
    "pinyin": "Zāo le, nǐ kàndào wǒ de qiánbāo ma?"
   },
   {
-   "t": 216006,
-   "kind": "inst",
-   "text": "请用否定句回答",
-   "pinyin": ""
-  },
-  {
-   "t": 219877,
-   "kind": "prompt",
-   "text": "見てないよ、まさか盗まれたんじゃないでしょうね。",
-   "pinyin": ""
-  },
-  {
-   "t": 231709,
-   "kind": "answer",
-   "text": "没有啊，不会被偷了吧。",
-   "pinyin": "Méiyǒu a, bú huì bèi tōu le ba."
-  },
-  {
-   "t": 239029,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 243165,
+   "t": 205246,
    "kind": "prompt",
    "text": "しまった、私の財布を見ませんでしたか？",
    "pinyin": ""
   },
   {
-   "t": 259564,
-   "kind": "answer",
-   "text": "糟了，你看到我的钱包吗？",
-   "pinyin": "Zāo le, nǐ kàndào wǒ de qiánbāo ma?"
+   "t": 209982,
+   "kind": "inst",
+   "text": "请用否定句回答",
+   "pinyin": ""
   },
   {
-   "t": 265436,
+   "t": 213854,
+   "kind": "prompt",
+   "text": "見てないよ、まさか盗まれたんじゃないでしょうね。",
+   "pinyin": ""
+  },
+  {
+   "t": 225685,
+   "kind": "answer",
+   "text": "没有啊，不会被偷了吧。",
+   "pinyin": "Méiyǒu a, bú huì bèi tōu le ba."
+  },
+  {
+   "t": 235005,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 269572,
+   "t": 239141,
    "kind": "prompt",
    "text": "家の鍵を忘れました。",
    "pinyin": ""
   },
   {
-   "t": 281688,
+   "t": 251256,
    "kind": "answer",
    "text": "家里的钥匙忘了。",
    "pinyin": "Jiā lǐ de yàoshi wàng le."
   },
   {
-   "t": 286432,
+   "t": 259256,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 290567,
+   "t": 263392,
    "kind": "prompt",
    "text": "もう8時です、早く帰りましょう。",
    "pinyin": ""
   },
   {
-   "t": 305491,
+   "t": 278316,
    "kind": "answer",
    "text": "已经八点了，快回家吧。",
    "pinyin": "Yǐjīng bā diǎn le, kuài huí jiā ba."
   },
   {
-   "t": 310955,
+   "t": 287923,
    "kind": "base",
    "text": "我被罚钱了。",
    "pinyin": "Wǒ bèi fáqián le."
   },
   {
-   "t": 319515,
-   "kind": "inst",
-   "text": "请用“吗”改成疑问句",
-   "pinyin": ""
-  },
-  {
-   "t": 329354,
-   "kind": "answer",
-   "text": "你被罚钱了吗？",
-   "pinyin": "Nǐ bèi fáqián le ma?"
-  },
-  {
-   "t": 335018,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 339154,
+   "t": 296483,
    "kind": "prompt",
    "text": "罰金を取られました。",
    "pinyin": ""
   },
   {
-   "t": 350610,
-   "kind": "answer",
-   "text": "我被罚钱了。",
-   "pinyin": "Wǒ bèi fáqián le."
+   "t": 299755,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
   },
   {
-   "t": 355137,
+   "t": 309595,
+   "kind": "answer",
+   "text": "你被罚钱了吗？",
+   "pinyin": "Nǐ bèi fáqián le ma?"
+  },
+  {
+   "t": 317258,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 359273,
+   "t": 321394,
    "kind": "prompt",
    "text": "もっと早く家を出るべきでした。",
    "pinyin": ""
   },
   {
-   "t": 372505,
+   "t": 334626,
    "kind": "answer",
    "text": "我应该早点出门。",
    "pinyin": "Wǒ yīnggāi zǎodiǎn chūmén."

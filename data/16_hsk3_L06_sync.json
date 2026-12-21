@@ -2,7 +2,7 @@
  "lesson_id": "16_hsk3_L06",
  "title": "16 中級（HSK3）第6課 天気・季節",
  "mp3": "16_hsk3_L06.mp3",
- "duration_ms": 371705,
+ "duration_ms": 344006,
  "items": [
   {
    "n": 1,
@@ -14,35 +14,35 @@
   },
   {
    "n": 3,
-   "t": 79578
+   "t": 83674
   },
   {
    "n": 4,
-   "t": 125848
+   "t": 114281
   },
   {
    "n": 5,
-   "t": 167895
+   "t": 156327
   },
   {
    "n": 6,
-   "t": 195526
+   "t": 188390
   },
   {
    "n": 7,
-   "t": 241425
+   "t": 218830
   },
   {
    "n": 8,
-   "t": 268180
+   "t": 249777
   },
   {
    "n": 9,
-   "t": 293340
+   "t": 278864
   },
   {
    "n": 10,
-   "t": 319627
+   "t": 309583
   }
  ],
  "timeline": [
@@ -107,214 +107,178 @@
    "pinyin": "Tǐng rè de, chūmén yào dài sǎn."
   },
   {
-   "t": 79578,
+   "t": 83674,
    "kind": "base",
    "text": "今天太阳很大。",
    "pinyin": "Jīntiān tàiyáng hěn dà."
   },
   {
-   "t": 88737,
-   "kind": "inst",
-   "text": "请用“吗”改成疑问句",
-   "pinyin": ""
-  },
-  {
-   "t": 98721,
-   "kind": "answer",
-   "text": "今天太阳大吗？",
-   "pinyin": "Jīntiān tàiyáng dà ma?"
-  },
-  {
-   "t": 104577,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 108713,
+   "t": 92833,
    "kind": "prompt",
    "text": "今日は日差しが強いです。",
    "pinyin": ""
   },
   {
-   "t": 121128,
-   "kind": "answer",
-   "text": "今天太阳很大。",
-   "pinyin": "Jīntiān tàiyáng hěn dà."
+   "t": 96441,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
   },
   {
-   "t": 125848,
+   "t": 106425,
+   "kind": "answer",
+   "text": "今天太阳大吗？",
+   "pinyin": "Jīntiān tàiyáng dà ma?"
+  },
+  {
+   "t": 114281,
    "kind": "base",
    "text": "晚上会下雨。",
    "pinyin": "Wǎnshang huì xià yǔ."
   },
   {
-   "t": 134624,
+   "t": 123056,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 144608,
+   "t": 133040,
    "kind": "answer",
    "text": "晚上会下雨吗？",
    "pinyin": "Wǎnshang huì xià yǔ ma?"
   },
   {
-   "t": 150463,
+   "t": 138896,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 159943,
+   "t": 148375,
    "kind": "answer",
    "text": "晚上不会下雨。",
    "pinyin": "Wǎnshang bú huì xià yǔ."
   },
   {
-   "t": 167895,
+   "t": 156327,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 172031,
+   "t": 160463,
    "kind": "prompt",
    "text": "天気が変わりやすいので、体に気をつけてください。",
    "pinyin": ""
   },
   {
-   "t": 189798,
+   "t": 178231,
    "kind": "answer",
    "text": "天气变化多，要注意身体。",
    "pinyin": "Tiānqì biànhuà duō, yào zhùyì shēntǐ."
   },
   {
-   "t": 195526,
+   "t": 188390,
    "kind": "base",
    "text": "今天的风很大。",
    "pinyin": "Jīntiān de fēng hěn dà."
   },
   {
-   "t": 204638,
-   "kind": "inst",
-   "text": "请改成正反疑问句",
-   "pinyin": ""
-  },
-  {
-   "t": 214550,
-   "kind": "answer",
-   "text": "今天风大不大？",
-   "pinyin": "Jīntiān fēng dà bu dà?"
-  },
-  {
-   "t": 220501,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 224637,
+   "t": 197502,
    "kind": "prompt",
    "text": "今日は風が強いです。",
    "pinyin": ""
   },
   {
-   "t": 236729,
-   "kind": "answer",
-   "text": "今天的风很大。",
-   "pinyin": "Jīntiān de fēng hěn dà."
+   "t": 200966,
+   "kind": "inst",
+   "text": "请改成正反疑问句",
+   "pinyin": ""
   },
   {
-   "t": 241425,
+   "t": 210878,
+   "kind": "answer",
+   "text": "今天风大不大？",
+   "pinyin": "Jīntiān fēng dà bu dà?"
+  },
+  {
+   "t": 218830,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 245561,
+   "t": 222965,
    "kind": "prompt",
    "text": "冬になって、空気がさらに乾燥してきました。",
    "pinyin": ""
   },
   {
-   "t": 262668,
+   "t": 240073,
    "kind": "answer",
    "text": "冬天到了，空气更干了。",
    "pinyin": "Dōngtiān dào le, kōngqì gèng gān le."
   },
   {
-   "t": 268180,
+   "t": 249777,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 272316,
+   "t": 253913,
    "kind": "prompt",
    "text": "冬に鍋を食べるのが一番気持ちいいです。",
    "pinyin": ""
   },
   {
-   "t": 288044,
+   "t": 269640,
    "kind": "answer",
    "text": "冬天吃火锅最舒服了。",
    "pinyin": "Dōngtiān chī huǒguō zuì shūfu le."
   },
   {
-   "t": 293340,
+   "t": 278864,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 297475,
+   "t": 283000,
    "kind": "prompt",
    "text": "服を多めに着て、風邪をひかないようにね。",
    "pinyin": ""
   },
   {
-   "t": 313899,
+   "t": 299424,
    "kind": "answer",
    "text": "要多穿点衣服，别感冒了。",
    "pinyin": "Yào duō chuān diǎn yīfu, bié gǎnmào le."
   },
   {
-   "t": 319627,
+   "t": 309583,
    "kind": "base",
    "text": "现在的水果真新鲜。",
    "pinyin": "Xiànzài de shuǐguǒ zhēn xīnxiān."
   },
   {
-   "t": 330395,
-   "kind": "inst",
-   "text": "请用“吗”改成疑问句",
-   "pinyin": ""
-  },
-  {
-   "t": 340954,
-   "kind": "answer",
-   "text": "现在的水果新鲜吗？",
-   "pinyin": "Xiànzài de shuǐguǒ xīnxiān ma?"
-  },
-  {
-   "t": 347650,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 351786,
+   "t": 320351,
    "kind": "prompt",
    "text": "今の果物は本当に新鮮です。",
    "pinyin": ""
   },
   {
-   "t": 366505,
+   "t": 324751,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
+  },
+  {
+   "t": 335310,
    "kind": "answer",
-   "text": "现在的水果真新鲜。",
-   "pinyin": "Xiànzài de shuǐguǒ zhēn xīnxiān."
+   "text": "现在的水果新鲜吗？",
+   "pinyin": "Xiànzài de shuǐguǒ xīnxiān ma?"
   }
  ]
 }

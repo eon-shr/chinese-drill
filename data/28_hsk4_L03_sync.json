@@ -2,7 +2,7 @@
  "lesson_id": "28_hsk4_L03",
  "title": "28 中級（HSK4）第3課 複文・接続パターン（瞬間作文）",
  "mp3": "28_hsk4_L03.mp3",
- "duration_ms": 281505,
+ "duration_ms": 329761,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 27675
+   "t": 32371
   },
   {
    "n": 3,
-   "t": 57971
+   "t": 68394
   },
   {
    "n": 4,
-   "t": 89298
+   "t": 105402
   },
   {
    "n": 5,
-   "t": 117109
+   "t": 137621
   },
   {
    "n": 6,
-   "t": 146157
+   "t": 171508
   },
   {
    "n": 7,
-   "t": 172852
+   "t": 202444
   },
   {
    "n": 8,
-   "t": 199235
+   "t": 233379
   },
   {
    "n": 9,
-   "t": 226387
+   "t": 265178
   },
   {
    "n": 10,
-   "t": 250418
+   "t": 293089
   }
  ],
  "timeline": [
@@ -65,163 +65,163 @@
    "pinyin": "Jìrán nǐ yě tóngyì, nà jiù zhème juédìng le."
   },
   {
-   "t": 27675,
+   "t": 32371,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 31811,
+   "t": 36507,
    "kind": "prompt",
    "text": "毎日運動を続けてこそ、健康を保てます。",
    "pinyin": ""
   },
   {
-   "t": 51139,
+   "t": 55835,
    "kind": "answer",
    "text": "只有每天坚持锻炼，才能保持身体健康。",
    "pinyin": "Zhǐyǒu měitiān jiānchí duànliàn, cáinéng bǎochí shēntǐ jiànkāng."
   },
   {
-   "t": 57971,
+   "t": 68394,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 62107,
+   "t": 72530,
    "kind": "prompt",
    "text": "小明は成績が良くないけれど、勉強はとてもまじめです。",
    "pinyin": ""
   },
   {
-   "t": 82514,
+   "t": 92938,
    "kind": "answer",
    "text": "虽然小明成绩不好，但是他学习很认真。",
    "pinyin": "Suīrán Xiǎomíng chéngjì bù hǎo, dànshì tā xuéxí hěn rènzhēn."
   },
   {
-   "t": 89298,
+   "t": 105402,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 93434,
+   "t": 109538,
    "kind": "prompt",
    "text": "修理に出すくらいなら、新しいのを買ったほうがいいです。",
    "pinyin": ""
   },
   {
-   "t": 111405,
+   "t": 127509,
    "kind": "answer",
    "text": "与其拿去修，不如买个新的。",
    "pinyin": "Yǔqí ná qù xiū, bùrú mǎi ge xīn de."
   },
   {
-   "t": 117109,
+   "t": 137621,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 121245,
+   "t": 141757,
    "kind": "prompt",
    "text": "見れば見るほど、このキャラクターは魅力的だと思います。",
    "pinyin": ""
   },
   {
-   "t": 140093,
+   "t": 160605,
    "kind": "answer",
    "text": "越看越觉得这个角色很有魅力。",
    "pinyin": "Yuè kàn yuè juéde zhège juésè hěn yǒu mèilì."
   },
   {
-   "t": 146157,
+   "t": 171508,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 150293,
+   "t": 175644,
    "kind": "prompt",
    "text": "彼のケーキ作りはますます上手になっています。",
    "pinyin": ""
   },
   {
-   "t": 167268,
+   "t": 192620,
    "kind": "answer",
    "text": "他的蛋糕做得越来越好了。",
    "pinyin": "Tā de dàngāo zuò de yuèláiyuè hǎo le."
   },
   {
-   "t": 172852,
+   "t": 202444,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 176988,
+   "t": 206579,
    "kind": "prompt",
    "text": "野菜料理以外、彼は何も食べません。",
    "pinyin": ""
   },
   {
-   "t": 193412,
+   "t": 223003,
    "kind": "answer",
    "text": "除了素菜以外，他什么都不吃。",
    "pinyin": "Chúle sùcài yǐwài, tā shénme dōu bù chī."
   },
   {
-   "t": 199235,
+   "t": 233379,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 203371,
+   "t": 237515,
    "kind": "prompt",
    "text": "父は朝食をとりながら新聞を読みます。",
    "pinyin": ""
   },
   {
-   "t": 220467,
+   "t": 254610,
    "kind": "answer",
    "text": "爸爸一面吃早餐一面看报纸。",
    "pinyin": "Bàba yímiàn chī zǎocān yímiàn kàn bàozhǐ."
   },
   {
-   "t": 226387,
+   "t": 265178,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 230523,
+   "t": 269314,
    "kind": "prompt",
    "text": "急いで、さもないと遅刻しますよ。",
    "pinyin": ""
   },
   {
-   "t": 245170,
+   "t": 283962,
    "kind": "answer",
    "text": "快点，不然要迟到了。",
    "pinyin": "Kuài diǎn, bùrán yào chídào le."
   },
   {
-   "t": 250418,
+   "t": 293089,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 254554,
+   "t": 297225,
    "kind": "prompt",
    "text": "夜更かしは太りやすいだけでなく、脳にもダメージを与えます。",
    "pinyin": ""
   },
   {
-   "t": 274818,
+   "t": 317489,
    "kind": "answer",
    "text": "熬夜不但容易发胖，而且会损伤大脑。",
    "pinyin": "Áoyè búdàn róngyì fāpàng, érqiě huì sǔnshāng dànǎo."

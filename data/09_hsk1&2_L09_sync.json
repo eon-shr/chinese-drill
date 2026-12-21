@@ -2,7 +2,7 @@
  "lesson_id": "09_hsk1&2_L09",
  "title": "09 初級（HSK1-2）第9課 移動・外出",
  "mp3": "09_hsk1&2_L09.mp3",
- "duration_ms": 259471,
+ "duration_ms": 248583,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 19695
+   "t": 22471
   },
   {
    "n": 3,
-   "t": 64910
+   "t": 52466
   },
   {
    "n": 4,
-   "t": 83325
+   "t": 73633
   },
   {
    "n": 5,
-   "t": 122708
+   "t": 113016
   },
   {
    "n": 6,
-   "t": 142215
+   "t": 135443
   },
   {
    "n": 7,
-   "t": 159766
+   "t": 155507
   },
   {
    "n": 8,
-   "t": 178578
+   "t": 176974
   },
   {
    "n": 9,
-   "t": 222076
+   "t": 205733
   },
   {
    "n": 10,
-   "t": 240768
+   "t": 227128
   }
  ],
  "timeline": [
@@ -65,211 +65,187 @@
    "pinyin": "Zǒulù qù ba."
   },
   {
-   "t": 19695,
+   "t": 22471,
    "kind": "base",
    "text": "我在坐电车。",
    "pinyin": "Wǒ zài zuò diànchē."
   },
   {
-   "t": 28327,
-   "kind": "inst",
-   "text": "请用“吗”改成疑问句",
-   "pinyin": ""
-  },
-  {
-   "t": 38275,
-   "kind": "answer",
-   "text": "你在坐电车吗？",
-   "pinyin": "Nǐ zài zuò diànchē ma?"
-  },
-  {
-   "t": 44106,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 48242,
+   "t": 31103,
    "kind": "prompt",
    "text": "電車に乗っているところです。",
    "pinyin": ""
   },
   {
-   "t": 60358,
-   "kind": "answer",
-   "text": "我在坐电车。",
-   "pinyin": "Wǒ zài zuò diànchē."
+   "t": 34687,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
   },
   {
-   "t": 64910,
+   "t": 44634,
+   "kind": "answer",
+   "text": "你在坐电车吗？",
+   "pinyin": "Nǐ zài zuò diànchē ma?"
+  },
+  {
+   "t": 52466,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 69046,
+   "t": 56602,
    "kind": "prompt",
    "text": "もう行きます。",
    "pinyin": ""
   },
   {
-   "t": 79037,
+   "t": 66594,
    "kind": "answer",
    "text": "我要走了。",
    "pinyin": "Wǒ yào zǒu le."
   },
   {
-   "t": 83325,
+   "t": 73633,
    "kind": "base",
    "text": "我去上班。",
    "pinyin": "Wǒ qù shàngbān."
   },
   {
-   "t": 91213,
+   "t": 81521,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 100872,
+   "t": 91181,
    "kind": "answer",
    "text": "你去上班吗？",
    "pinyin": "Nǐ qù shàngbān ma?"
   },
   {
-   "t": 106248,
+   "t": 96557,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 115332,
+   "t": 105640,
    "kind": "answer",
    "text": "我不去上班。",
    "pinyin": "Wǒ bú qù shàngbān."
   },
   {
-   "t": 122708,
+   "t": 113016,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 126844,
+   "t": 117152,
    "kind": "prompt",
    "text": "出発しましょう。",
    "pinyin": ""
   },
   {
-   "t": 137759,
+   "t": 128068,
    "kind": "answer",
    "text": "我们出发吧。",
    "pinyin": "Wǒmen chūfā ba."
   },
   {
-   "t": 142215,
+   "t": 135443,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 146351,
+   "t": 139579,
    "kind": "prompt",
    "text": "どうしよう！",
    "pinyin": ""
   },
   {
-   "t": 155671,
+   "t": 148899,
    "kind": "answer",
    "text": "怎么办！",
    "pinyin": "Zěnme bàn!"
   },
   {
-   "t": 159766,
+   "t": 155507,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 163902,
+   "t": 159642,
    "kind": "prompt",
    "text": "仕方がありません。",
    "pinyin": ""
   },
   {
-   "t": 174362,
+   "t": 170102,
    "kind": "answer",
    "text": "没办法。",
    "pinyin": "Méi bànfǎ."
   },
   {
-   "t": 178578,
+   "t": 176974,
    "kind": "base",
    "text": "我没带钱。",
    "pinyin": "Wǒ méi dài qián."
   },
   {
-   "t": 186730,
-   "kind": "inst",
-   "text": "请用“吗”改成疑问句",
-   "pinyin": ""
-  },
-  {
-   "t": 196425,
-   "kind": "answer",
-   "text": "你没带钱吗？",
-   "pinyin": "Nǐ méi dài qián ma?"
-  },
-  {
-   "t": 201873,
-   "kind": "inst",
-   "text": "请把日语翻译成中文",
-   "pinyin": ""
-  },
-  {
-   "t": 206009,
+   "t": 185126,
    "kind": "prompt",
    "text": "お金を持ってきていません。",
    "pinyin": ""
   },
   {
-   "t": 217669,
-   "kind": "answer",
-   "text": "我没带钱。",
-   "pinyin": "Wǒ méi dài qián."
+   "t": 188590,
+   "kind": "inst",
+   "text": "请用“吗”改成疑问句",
+   "pinyin": ""
   },
   {
-   "t": 222076,
+   "t": 198285,
+   "kind": "answer",
+   "text": "你没带钱吗？",
+   "pinyin": "Nǐ méi dài qián ma?"
+  },
+  {
+   "t": 205733,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 226212,
+   "t": 209869,
    "kind": "prompt",
    "text": "早く来て見て！",
    "pinyin": ""
   },
   {
-   "t": 236504,
+   "t": 220160,
    "kind": "answer",
    "text": "快来看看！",
    "pinyin": "Kuài lái kànkan!"
   },
   {
-   "t": 240768,
+   "t": 227128,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 244904,
+   "t": 231264,
    "kind": "prompt",
    "text": "出かけてきます。",
    "pinyin": ""
   },
   {
-   "t": 255183,
+   "t": 241544,
    "kind": "answer",
    "text": "我出去了。",
    "pinyin": "Wǒ chūqù le."
