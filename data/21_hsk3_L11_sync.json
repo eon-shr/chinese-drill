@@ -2,7 +2,7 @@
  "lesson_id": "21_hsk3_L11",
  "title": "21 中級（HSK3）第11課 身だしなみ・服",
  "mp3": "21_hsk3_L11.mp3",
- "duration_ms": 264232,
+ "duration_ms": 271400,
  "items": [
   {
    "n": 1,
@@ -38,11 +38,11 @@
   },
   {
    "n": 9,
-   "t": 218317
+   "t": 225485
   },
   {
    "n": 10,
-   "t": 238388
+   "t": 245556
   }
  ],
  "timeline": [
@@ -203,55 +203,67 @@
    "pinyin": ""
   },
   {
-   "t": 195030,
+   "t": 189446,
+   "kind": "prompt",
+   "text": "とてもよく似合っています。",
+   "pinyin": ""
+  },
+  {
+   "t": 198518,
    "kind": "answer",
    "text": "非常适合你。",
    "pinyin": "Fēicháng shìhé nǐ."
   },
   {
-   "t": 200670,
+   "t": 204158,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 210341,
+   "t": 208029,
+   "kind": "prompt",
+   "text": "少し小さそうに見えます。",
+   "pinyin": ""
+  },
+  {
+   "t": 217509,
    "kind": "answer",
    "text": "看上去有点小。",
    "pinyin": "Kàn shàngqù yǒudiǎn xiǎo."
   },
   {
-   "t": 218317,
+   "t": 225485,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 222453,
+   "t": 229621,
    "kind": "prompt",
    "text": "2着とも買いましょう。",
    "pinyin": ""
   },
   {
-   "t": 233861,
+   "t": 241028,
    "kind": "answer",
    "text": "两件都买吧。",
    "pinyin": "Liǎng jiàn dōu mǎi ba."
   },
   {
-   "t": 238388,
+   "t": 245556,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 242524,
+   "t": 249692,
    "kind": "prompt",
    "text": "これは限定品で、もう手に入りません。",
    "pinyin": ""
   },
   {
-   "t": 258624,
+   "t": 265792,
    "kind": "answer",
    "text": "这个是限定款，买不到了。",
    "pinyin": "Zhège shì xiàndìngkuǎn, mǎi bu dào le."

@@ -2,7 +2,7 @@
  "lesson_id": "06_hsk1&2_L06",
  "title": "06 初級（HSK1-2）第6課 食事",
  "mp3": "06_hsk1&2_L06.mp3",
- "duration_ms": 295750,
+ "duration_ms": 311838,
  "items": [
   {
    "n": 1,
@@ -10,39 +10,39 @@
   },
   {
    "n": 2,
-   "t": 38550
+   "t": 41798
   },
   {
    "n": 3,
-   "t": 60194
+   "t": 63442
   },
   {
    "n": 4,
-   "t": 80001
+   "t": 83249
   },
   {
    "n": 5,
-   "t": 124172
+   "t": 135571
   },
   {
    "n": 6,
-   "t": 143775
+   "t": 155175
   },
   {
    "n": 7,
-   "t": 187058
+   "t": 198457
   },
   {
    "n": 8,
-   "t": 208521
+   "t": 219921
   },
   {
    "n": 9,
-   "t": 253604
+   "t": 269691
   },
   {
    "n": 10,
-   "t": 274779
+   "t": 290867
   }
  ],
  "timeline": [
@@ -59,223 +59,247 @@
    "pinyin": ""
   },
   {
-   "t": 17687,
+   "t": 12428,
+   "kind": "prompt",
+   "text": "お腹がぺこぺこです。",
+   "pinyin": ""
+  },
+  {
+   "t": 20935,
    "kind": "answer",
    "text": "快饿死了。",
    "pinyin": "Kuài è sǐ le."
   },
   {
-   "t": 22871,
+   "t": 26119,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 31751,
+   "t": 34999,
    "kind": "answer",
    "text": "我不饿。",
    "pinyin": "Wǒ bú è."
   },
   {
-   "t": 38550,
+   "t": 41798,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 42686,
+   "t": 45934,
    "kind": "prompt",
    "text": "夕飯は何が食べたいですか？",
    "pinyin": ""
   },
   {
-   "t": 55498,
+   "t": 58746,
    "kind": "answer",
    "text": "晚饭想吃什么？",
    "pinyin": "Wǎnfàn xiǎng chī shénme?"
   },
   {
-   "t": 60194,
+   "t": 63442,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 64330,
+   "t": 67578,
    "kind": "prompt",
    "text": "本当においしい！",
    "pinyin": ""
   },
   {
-   "t": 75425,
+   "t": 78673,
    "kind": "answer",
    "text": "真好吃！",
    "pinyin": "Zhēn hǎochī!"
   },
   {
-   "t": 80001,
+   "t": 83249,
    "kind": "base",
    "text": "你要喝点什么吗？",
    "pinyin": "Nǐ yào hē diǎn shénme ma?"
   },
   {
-   "t": 89017,
+   "t": 92265,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 99193,
+   "t": 95993,
+   "kind": "prompt",
+   "text": "コーヒーを一杯ください、ありがとう。",
+   "pinyin": ""
+  },
+  {
+   "t": 106960,
    "kind": "answer",
    "text": "来杯咖啡，谢谢。",
    "pinyin": "Lái bēi kāfēi, xièxie."
   },
   {
-   "t": 106104,
+   "t": 113872,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 115956,
+   "t": 117744,
+   "kind": "prompt",
+   "text": "結構です、ありがとう。",
+   "pinyin": ""
+  },
+  {
+   "t": 127356,
    "kind": "answer",
    "text": "不用了，谢谢。",
    "pinyin": "Búyòng le, xièxie."
   },
   {
-   "t": 124172,
+   "t": 135571,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 128308,
+   "t": 139707,
    "kind": "prompt",
    "text": "パクチーは要りません。",
    "pinyin": ""
   },
   {
-   "t": 139319,
+   "t": 150719,
    "kind": "answer",
    "text": "我不要香菜。",
    "pinyin": "Wǒ bú yào xiāngcài."
   },
   {
-   "t": 143775,
+   "t": 155175,
    "kind": "base",
    "text": "我在店里吃。",
    "pinyin": "Wǒ zài diàn lǐ chī."
   },
   {
-   "t": 152143,
+   "t": 163543,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 161947,
+   "t": 173346,
    "kind": "answer",
    "text": "你在店里吃吗？",
    "pinyin": "Nǐ zài diàn lǐ chī ma?"
   },
   {
-   "t": 167538,
+   "t": 178938,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 171674,
+   "t": 183074,
    "kind": "prompt",
    "text": "店内で食べます。",
    "pinyin": ""
   },
   {
-   "t": 182578,
+   "t": 193977,
    "kind": "answer",
    "text": "我在店里吃。",
    "pinyin": "Wǒ zài diàn lǐ chī."
   },
   {
-   "t": 187058,
+   "t": 198457,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 191194,
+   "t": 202593,
    "kind": "prompt",
    "text": "もうこれ以上食べられません。",
    "pinyin": ""
   },
   {
-   "t": 203801,
+   "t": 215201,
    "kind": "answer",
    "text": "我已经吃不下了。",
    "pinyin": "Wǒ yǐjīng chī bu xià le."
   },
   {
-   "t": 208521,
+   "t": 219921,
    "kind": "base",
    "text": "我自己做饭。",
    "pinyin": "Wǒ zìjǐ zuò fàn."
   },
   {
-   "t": 217081,
+   "t": 228480,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 227100,
+   "t": 238500,
    "kind": "answer",
    "text": "你自己做饭吗？",
    "pinyin": "Nǐ zìjǐ zuò fàn ma?"
   },
   {
-   "t": 233004,
+   "t": 244404,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 243780,
+   "t": 248084,
+   "kind": "prompt",
+   "text": "料理はしません、よく出前を頼みます。",
+   "pinyin": ""
+  },
+  {
+   "t": 259867,
    "kind": "answer",
    "text": "我不做饭，经常点外卖。",
    "pinyin": "Wǒ bú zuò fàn, jīngcháng diǎn wàimài."
   },
   {
-   "t": 253604,
+   "t": 269691,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 257740,
+   "t": 273827,
    "kind": "prompt",
    "text": "この料理はいい匂いがします！",
    "pinyin": ""
   },
   {
-   "t": 270251,
+   "t": 286339,
    "kind": "answer",
    "text": "这个菜很香！",
    "pinyin": "Zhège cài hěn xiāng!"
   },
   {
-   "t": 274779,
+   "t": 290867,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 278915,
+   "t": 295002,
    "kind": "prompt",
    "text": "今日は鍋を作りました。",
    "pinyin": ""
   },
   {
-   "t": 291055,
+   "t": 307142,
    "kind": "answer",
    "text": "今天煮了火锅。",
    "pinyin": "Jīntiān zhǔle huǒguō."

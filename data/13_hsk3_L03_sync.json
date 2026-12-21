@@ -2,7 +2,7 @@
  "lesson_id": "13_hsk3_L03",
  "title": "13 中級（HSK3）第3課 体調・お願い",
  "mp3": "13_hsk3_L03.mp3",
- "duration_ms": 349161,
+ "duration_ms": 365656,
  "items": [
   {
    "n": 1,
@@ -26,23 +26,23 @@
   },
   {
    "n": 6,
-   "t": 200829
+   "t": 209461
   },
   {
    "n": 7,
-   "t": 228609
+   "t": 240320
   },
   {
    "n": 8,
-   "t": 260624
+   "t": 277119
   },
   {
    "n": 9,
-   "t": 279891
+   "t": 296387
   },
   {
    "n": 10,
-   "t": 304042
+   "t": 320538
   }
  ],
  "timeline": [
@@ -179,127 +179,151 @@
    "pinyin": ""
   },
   {
-   "t": 175610,
+   "t": 169486,
+   "kind": "prompt",
+   "text": "いいですよ、どう手伝いましょうか？",
+   "pinyin": ""
+  },
+  {
+   "t": 179722,
    "kind": "answer",
    "text": "没问题，怎么帮？",
    "pinyin": "Méi wèntí, zěnme bāng?"
   },
   {
-   "t": 182042,
+   "t": 186154,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 192182,
+   "t": 190026,
+   "kind": "prompt",
+   "text": "今やっていることが終わるまで待ってください。",
+   "pinyin": ""
+  },
+  {
+   "t": 200813,
    "kind": "answer",
    "text": "等我忙完手头的事。",
    "pinyin": "Děng wǒ mángwán shǒutóu de shì."
   },
   {
-   "t": 200829,
+   "t": 209461,
    "kind": "base",
    "text": "可以帮我开下灯吗？",
    "pinyin": "Kěyǐ bāng wǒ kāi xià dēng ma?"
   },
   {
-   "t": 210493,
+   "t": 219125,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 220273,
+   "t": 222853,
+   "kind": "prompt",
+   "text": "はい、いいですよ。",
+   "pinyin": ""
+  },
+  {
+   "t": 231984,
    "kind": "answer",
    "text": "好的，没问题。",
    "pinyin": "Hǎo de, méi wèntí."
   },
   {
-   "t": 228609,
+   "t": 240320,
    "kind": "base",
    "text": "我们可以交换联系方式吗？",
    "pinyin": "Wǒmen kěyǐ jiāohuàn liánxì fāngshì ma?"
   },
   {
-   "t": 239784,
+   "t": 251496,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 250680,
+   "t": 255224,
+   "kind": "prompt",
+   "text": "もちろんです、これが私のWeChatです。",
+   "pinyin": ""
+  },
+  {
+   "t": 267175,
    "kind": "answer",
    "text": "当然可以，这是我的微信。",
    "pinyin": "Dāngrán kěyǐ, zhè shì wǒ de Wēixìn."
   },
   {
-   "t": 260624,
+   "t": 277119,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 264760,
+   "t": 281255,
    "kind": "prompt",
    "text": "お待たせしました。",
    "pinyin": ""
   },
   {
-   "t": 275435,
+   "t": 291931,
    "kind": "answer",
    "text": "让你久等了。",
    "pinyin": "Ràng nǐ jiǔ děng le."
   },
   {
-   "t": 279891,
+   "t": 296387,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 284027,
+   "t": 300522,
    "kind": "prompt",
    "text": "大丈夫です、私も来たばかりです。",
    "pinyin": ""
   },
   {
-   "t": 298843,
+   "t": 315338,
    "kind": "answer",
    "text": "没关系，我也刚到。",
    "pinyin": "Méi guānxi, wǒ yě gāng dào."
   },
   {
-   "t": 304042,
+   "t": 320538,
    "kind": "base",
    "text": "我被老板骂了。",
    "pinyin": "Wǒ bèi lǎobǎn mà le."
   },
   {
-   "t": 312818,
+   "t": 329314,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 322838,
+   "t": 339333,
    "kind": "answer",
    "text": "你被老板骂了吗？",
    "pinyin": "Nǐ bèi lǎobǎn mà le ma?"
   },
   {
-   "t": 328766,
+   "t": 345261,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 332901,
+   "t": 349397,
    "kind": "prompt",
    "text": "上司に叱られました。",
    "pinyin": ""
   },
   {
-   "t": 344561,
+   "t": 361057,
    "kind": "answer",
    "text": "我被老板骂了。",
    "pinyin": "Wǒ bèi lǎobǎn mà le."

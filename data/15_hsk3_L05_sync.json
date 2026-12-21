@@ -2,7 +2,7 @@
  "lesson_id": "15_hsk3_L05",
  "title": "15 中級（HSK3）第5課 趣味・娯楽",
  "mp3": "15_hsk3_L05.mp3",
- "duration_ms": 404915,
+ "duration_ms": 450770,
  "items": [
   {
    "n": 1,
@@ -18,31 +18,31 @@
   },
   {
    "n": 4,
-   "t": 115812
+   "t": 123364
   },
   {
    "n": 5,
-   "t": 159731
+   "t": 175434
   },
   {
    "n": 6,
-   "t": 204429
+   "t": 229725
   },
   {
    "n": 7,
-   "t": 245120
+   "t": 274383
   },
   {
    "n": 8,
-   "t": 291546
+   "t": 329537
   },
   {
    "n": 9,
-   "t": 342761
+   "t": 385032
   },
   {
    "n": 10,
-   "t": 381303
+   "t": 427158
   }
  ],
  "timeline": [
@@ -113,223 +113,289 @@
    "pinyin": ""
   },
   {
-   "t": 91913,
+   "t": 86221,
+   "kind": "prompt",
+   "text": "小説を1冊読みました。",
+   "pinyin": ""
+  },
+  {
+   "t": 95617,
    "kind": "answer",
    "text": "看了一本小说。",
    "pinyin": "Kànle yì běn xiǎoshuō."
   },
   {
-   "t": 97721,
+   "t": 101425,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 107572,
+   "t": 105297,
+   "kind": "prompt",
+   "text": "最近はあまり読んでいません。",
+   "pinyin": ""
+  },
+  {
+   "t": 115124,
    "kind": "answer",
    "text": "最近没怎么看书。",
    "pinyin": "Zuìjìn méi zěnme kàn shū."
   },
   {
-   "t": 115812,
+   "t": 123364,
    "kind": "base",
    "text": "最近有没有运动？",
    "pinyin": "Zuìjìn yǒu méiyǒu yùndòng?"
   },
   {
-   "t": 125164,
+   "t": 132716,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 134404,
+   "t": 136444,
+   "kind": "prompt",
+   "text": "たまにランニングに行きます。",
+   "pinyin": ""
+  },
+  {
+   "t": 145443,
    "kind": "answer",
    "text": "偶尔去跑步。",
    "pinyin": "Ǒu'ěr qù pǎobù."
   },
   {
-   "t": 139971,
+   "t": 151011,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 150507,
+   "t": 154883,
+   "kind": "prompt",
+   "text": "最近忙しすぎて時間がありません。",
+   "pinyin": ""
+  },
+  {
+   "t": 166210,
    "kind": "answer",
    "text": "最近太忙，没时间。",
    "pinyin": "Zuìjìn tài máng, méi shíjiān."
   },
   {
-   "t": 159731,
+   "t": 175434,
    "kind": "base",
    "text": "最近有没有学新的东西？",
    "pinyin": "Zuìjìn yǒu méiyǒu xué xīn de dōngxi?"
   },
   {
-   "t": 170834,
+   "t": 186538,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 180254,
+   "t": 190266,
+   "kind": "prompt",
+   "text": "プログラミングを少し勉強しています。",
+   "pinyin": ""
+  },
+  {
+   "t": 200453,
    "kind": "answer",
    "text": "在学点编程。",
    "pinyin": "Zài xué diǎn biānchéng."
   },
   {
-   "t": 186086,
+   "t": 206285,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 196046,
+   "t": 210157,
+   "kind": "prompt",
+   "text": "最近は特に新しいことは学んでいません。",
+   "pinyin": ""
+  },
+  {
+   "t": 221341,
    "kind": "answer",
    "text": "最近没怎么学新的。",
    "pinyin": "Zuìjìn méi zěnme xué xīn de."
   },
   {
-   "t": 204429,
+   "t": 229725,
    "kind": "base",
    "text": "喜欢旅行吗？",
    "pinyin": "Xǐhuan lǚxíng ma?"
   },
   {
-   "t": 213133,
+   "t": 238428,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 221941,
+   "t": 247236,
    "kind": "answer",
    "text": "很喜欢。",
    "pinyin": "Hěn xǐhuan."
   },
   {
-   "t": 226860,
+   "t": 252156,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 236784,
+   "t": 256028,
+   "kind": "prompt",
+   "text": "家でのんびりするほうが好きです。",
+   "pinyin": ""
+  },
+  {
+   "t": 266047,
    "kind": "answer",
    "text": "我更喜欢宅在家。",
    "pinyin": "Wǒ gèng xǐhuan zhái zài jiā."
   },
   {
-   "t": 245120,
+   "t": 274383,
    "kind": "base",
    "text": "喜欢甜食吗？",
    "pinyin": "Xǐhuan tiánshí ma?"
   },
   {
-   "t": 253920,
+   "t": 283183,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 264383,
+   "t": 286911,
+   "kind": "prompt",
+   "text": "大好きです、プリンが好きです。",
+   "pinyin": ""
+  },
+  {
+   "t": 297686,
    "kind": "answer",
    "text": "很喜欢，我喜欢布丁。",
    "pinyin": "Hěn xǐhuan, wǒ xǐhuan bùdīng."
   },
   {
-   "t": 271703,
+   "t": 305006,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 282275,
+   "t": 308878,
+   "kind": "prompt",
+   "text": "最近ダイエット中で、あまり食べません。",
+   "pinyin": ""
+  },
+  {
+   "t": 320266,
    "kind": "answer",
    "text": "最近减肥，不怎么吃。",
    "pinyin": "Zuìjìn jiǎnféi, bù zěnme chī."
   },
   {
-   "t": 291546,
+   "t": 329537,
    "kind": "base",
    "text": "最近看什么电视剧？",
    "pinyin": "Zuìjìn kàn shénme diànshìjù?"
   },
   {
-   "t": 301762,
+   "t": 339753,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 312406,
+   "t": 343625,
+   "kind": "prompt",
+   "text": "最近は気に入ったドラマがありません。",
+   "pinyin": ""
+  },
+  {
+   "t": 354677,
    "kind": "answer",
    "text": "最近没啥喜欢的电视剧。",
    "pinyin": "Zuìjìn méi shá xǐhuan de diànshìjù."
   },
   {
-   "t": 319798,
+   "t": 362068,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 323933,
+   "t": 366204,
    "kind": "prompt",
    "text": "最近どんなドラマを見ていますか？",
    "pinyin": ""
   },
   {
-   "t": 337729,
+   "t": 380000,
    "kind": "answer",
    "text": "最近看什么电视剧？",
    "pinyin": "Zuìjìn kàn shénme diànshìjù?"
   },
   {
-   "t": 342761,
+   "t": 385032,
    "kind": "base",
    "text": "你养宠物吗？",
    "pinyin": "Nǐ yǎng chǒngwù ma?"
   },
   {
-   "t": 350985,
+   "t": 393256,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 360188,
+   "t": 396983,
+   "kind": "prompt",
+   "text": "猫を1匹飼っています。",
+   "pinyin": ""
+  },
+  {
+   "t": 406043,
    "kind": "answer",
    "text": "我养了一只猫。",
    "pinyin": "Wǒ yǎngle yì zhī māo."
   },
   {
-   "t": 365684,
+   "t": 411539,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 374528,
+   "t": 420382,
    "kind": "answer",
    "text": "没有养。",
    "pinyin": "Méiyǒu yǎng."
   },
   {
-   "t": 381303,
+   "t": 427158,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 385439,
+   "t": 431294,
    "kind": "prompt",
    "text": "最近、料理を習い始めました。",
    "pinyin": ""
   },
   {
-   "t": 399835,
+   "t": 445690,
    "kind": "answer",
    "text": "最近开始学做菜了。",
    "pinyin": "Zuìjìn kāishǐ xué zuò cài le."

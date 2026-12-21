@@ -2,7 +2,7 @@
  "lesson_id": "11_hsk3_L01",
  "title": "11 中級（HSK3）第1課 会話と日常",
  "mp3": "11_hsk3_L01.mp3",
- "duration_ms": 452810,
+ "duration_ms": 466754,
  "items": [
   {
    "n": 1,
@@ -26,23 +26,23 @@
   },
   {
    "n": 6,
-   "t": 237300
+   "t": 241484
   },
   {
    "n": 7,
-   "t": 282311
+   "t": 286495
   },
   {
    "n": 8,
-   "t": 330993
+   "t": 338521
   },
   {
    "n": 9,
-   "t": 373964
+   "t": 387908
   },
   {
    "n": 10,
-   "t": 431743
+   "t": 445686
   }
  ],
  "timeline": [
@@ -185,181 +185,199 @@
    "pinyin": ""
   },
   {
-   "t": 206921,
+   "t": 200654,
+   "kind": "prompt",
+   "text": "どんなスポーツが一番得意ですか？",
+   "pinyin": ""
+  },
+  {
+   "t": 211105,
    "kind": "answer",
    "text": "你最擅长什么运动？",
    "pinyin": "Nǐ zuì shàncháng shénme yùndòng?"
   },
   {
-   "t": 213569,
+   "t": 217753,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 217705,
+   "t": 221889,
    "kind": "prompt",
    "text": "私は卓球が一番得意です。",
    "pinyin": ""
   },
   {
-   "t": 232077,
+   "t": 236260,
    "kind": "answer",
    "text": "我最擅长打乒乓球。",
    "pinyin": "Wǒ zuì shàncháng dǎ pīngpāngqiú."
   },
   {
-   "t": 237300,
+   "t": 241484,
    "kind": "base",
    "text": "电脑死机了。",
    "pinyin": "Diànnǎo sǐjī le."
   },
   {
-   "t": 246004,
+   "t": 250188,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 250140,
+   "t": 254324,
    "kind": "prompt",
    "text": "パソコンがフリーズしました。",
    "pinyin": ""
   },
   {
-   "t": 262148,
+   "t": 266332,
    "kind": "answer",
    "text": "电脑死机了。",
    "pinyin": "Diànnǎo sǐjī le."
   },
   {
-   "t": 264724,
+   "t": 268907,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 274599,
+   "t": 278783,
    "kind": "answer",
    "text": "电脑死机了吗？",
    "pinyin": "Diànnǎo sǐjī le ma?"
   },
   {
-   "t": 282311,
+   "t": 286495,
    "kind": "base",
    "text": "我喜欢旅游和摄影。",
    "pinyin": "Wǒ xǐhuan lǚyóu hé shèyǐng."
   },
   {
-   "t": 292623,
+   "t": 296807,
    "kind": "inst",
    "text": "请用“什么”提问",
    "pinyin": ""
   },
   {
-   "t": 301562,
+   "t": 300270,
+   "kind": "prompt",
+   "text": "どんな趣味がありますか？",
+   "pinyin": ""
+  },
+  {
+   "t": 309090,
    "kind": "answer",
    "text": "你有什么爱好？",
    "pinyin": "Nǐ yǒu shénme àihào?"
   },
   {
-   "t": 307058,
+   "t": 314586,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 311194,
+   "t": 318722,
    "kind": "prompt",
    "text": "私は旅行と写真撮影が好きです。",
    "pinyin": ""
   },
   {
-   "t": 325938,
+   "t": 333465,
    "kind": "answer",
    "text": "我喜欢旅游和摄影。",
    "pinyin": "Wǒ xǐhuan lǚyóu hé shèyǐng."
   },
   {
-   "t": 330993,
+   "t": 338521,
    "kind": "base",
    "text": "这件衣服打折吗？",
    "pinyin": "Zhè jiàn yīfu dǎzhé ma?"
   },
   {
-   "t": 340585,
+   "t": 348113,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 350977,
+   "t": 351841,
+   "kind": "prompt",
+   "text": "割引しています。今は5割引（半額）です。",
+   "pinyin": ""
+  },
+  {
+   "t": 364920,
    "kind": "answer",
    "text": "打折，现在打五折。",
    "pinyin": "Dǎzhé, xiànzài dǎ wǔ zhé."
   },
   {
-   "t": 358177,
+   "t": 372120,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 367092,
+   "t": 381036,
    "kind": "answer",
    "text": "不打折。",
    "pinyin": "Bù dǎzhé."
   },
   {
-   "t": 373964,
+   "t": 387908,
    "kind": "base",
    "text": "从这儿到公司走路大概二十分钟。",
    "pinyin": "Cóng zhèr dào gōngsī zǒulù dàgài èrshí fēnzhōng."
   },
   {
-   "t": 387612,
+   "t": 401555,
    "kind": "inst",
    "text": "请用“几”提问",
    "pinyin": ""
   },
   {
-   "t": 397679,
+   "t": 411623,
    "kind": "answer",
    "text": "从这儿到公司走路几分钟？",
    "pinyin": "Cóng zhèr dào gōngsī zǒulù jǐ fēnzhōng?"
   },
   {
-   "t": 404951,
+   "t": 418895,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 409087,
+   "t": 423031,
    "kind": "prompt",
    "text": "ここから会社まで歩いて約20分です。",
    "pinyin": ""
   },
   {
-   "t": 425679,
+   "t": 439622,
    "kind": "answer",
    "text": "从这儿到公司走路大概二十分钟。",
    "pinyin": "Cóng zhèr dào gōngsī zǒulù dàgài èrshí fēnzhōng."
   },
   {
-   "t": 431743,
+   "t": 445686,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 435878,
+   "t": 449822,
    "kind": "prompt",
    "text": "やっと家に帰ってきました。",
    "pinyin": ""
   },
   {
-   "t": 448210,
+   "t": 462154,
    "kind": "answer",
    "text": "终于回到家了。",
    "pinyin": "Zhōngyú huí dào jiā le."
