@@ -62,7 +62,8 @@
    "t": 21707,
    "kind": "answer",
    "text": "既然你也同意，那就这么决定了。",
-   "pinyin": "Jìrán nǐ yě tóngyì, nà jiù zhème juédìng le."
+   "pinyin": "Jìrán nǐ yě tóngyì, nà jiù zhème juédìng le.",
+   "tip": "「既然〜，那就…」＝〜である以上…しよう。"
   },
   {
    "t": 32371,
@@ -80,7 +81,8 @@
    "t": 55835,
    "kind": "answer",
    "text": "只有每天坚持锻炼，才能保持身体健康。",
-   "pinyin": "Zhǐyǒu měitiān jiānchí duànliàn, cáinéng bǎochí shēntǐ jiànkāng."
+   "pinyin": "Zhǐyǒu měitiān jiānchí duànliàn, cáinéng bǎochí shēntǐ jiànkāng.",
+   "tip": "「只有〜，才…」＝〜してこそ…できる。"
   },
   {
    "t": 68394,
@@ -98,7 +100,8 @@
    "t": 92938,
    "kind": "answer",
    "text": "虽然小明成绩不好，但是他学习很认真。",
-   "pinyin": "Suīrán Xiǎomíng chéngjì bù hǎo, dànshì tā xuéxí hěn rènzhēn."
+   "pinyin": "Suīrán Xiǎomíng chéngjì bù hǎo, dànshì tā xuéxí hěn rènzhēn.",
+   "tip": "「虽然〜，但是…」＝〜だけれど…。"
   },
   {
    "t": 105402,
@@ -116,7 +119,8 @@
    "t": 127509,
    "kind": "answer",
    "text": "与其拿去修，不如买个新的。",
-   "pinyin": "Yǔqí ná qù xiū, bùrú mǎi ge xīn de."
+   "pinyin": "Yǔqí ná qù xiū, bùrú mǎi ge xīn de.",
+   "tip": "「与其A，不如B」＝AするよりBしたほうがいい。"
   },
   {
    "t": 137621,
@@ -134,7 +138,8 @@
    "t": 160605,
    "kind": "answer",
    "text": "越看越觉得这个角色很有魅力。",
-   "pinyin": "Yuè kàn yuè juéde zhège juésè hěn yǒu mèilì."
+   "pinyin": "Yuè kàn yuè juéde zhège juésè hěn yǒu mèilì.",
+   "tip": "「越A越B」＝AすればするほどB。"
   },
   {
    "t": 171508,
@@ -152,7 +157,8 @@
    "t": 192620,
    "kind": "answer",
    "text": "他的蛋糕做得越来越好了。",
-   "pinyin": "Tā de dàngāo zuò de yuèláiyuè hǎo le."
+   "pinyin": "Tā de dàngāo zuò de yuèláiyuè hǎo le.",
+   "tip": "「越来越〜」＝ますます〜。様態補語「做得〜」と組み合わせる。"
   },
   {
    "t": 202444,
@@ -170,7 +176,8 @@
    "t": 223003,
    "kind": "answer",
    "text": "除了素菜以外，他什么都不吃。",
-   "pinyin": "Chúle sùcài yǐwài, tā shénme dōu bù chī."
+   "pinyin": "Chúle sùcài yǐwài, tā shénme dōu bù chī.",
+   "tip": "「除了〜以外，什么都不…」＝〜以外は何も…しない。"
   },
   {
    "t": 233379,
@@ -188,7 +195,8 @@
    "t": 254610,
    "kind": "answer",
    "text": "爸爸一面吃早餐一面看报纸。",
-   "pinyin": "Bàba yímiàn chī zǎocān yímiàn kàn bàozhǐ."
+   "pinyin": "Bàba yímiàn chī zǎocān yímiàn kàn bàozhǐ.",
+   "tip": "「一面A一面B」＝AしながらBする（「一边」より書き言葉寄り）。"
   },
   {
    "t": 265178,
@@ -206,7 +214,8 @@
    "t": 283962,
    "kind": "answer",
    "text": "快点，不然要迟到了。",
-   "pinyin": "Kuài diǎn, bùrán yào chídào le."
+   "pinyin": "Kuài diǎn, bùrán yào chídào le.",
+   "tip": "「不然」＝さもないと。"
   },
   {
    "t": 293089,
@@ -224,7 +233,8 @@
    "t": 317489,
    "kind": "answer",
    "text": "熬夜不但容易发胖，而且会损伤大脑。",
-   "pinyin": "Áoyè búdàn róngyì fāpàng, érqiě huì sǔnshāng dànǎo."
+   "pinyin": "Áoyè búdàn róngyì fāpàng, érqiě huì sǔnshāng dànǎo.",
+   "tip": "「不但〜，而且…」＝〜だけでなく…も。"
   }
  ]
 }

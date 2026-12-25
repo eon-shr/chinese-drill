@@ -2,7 +2,7 @@
  "lesson_id": "21_hsk3_L11",
  "title": "21 中級（HSK3）第11課 身だしなみ・服",
  "mp3": "21_hsk3_L11.mp3",
- "duration_ms": 283751,
+ "duration_ms": 281296,
  "items": [
   {
    "n": 1,
@@ -18,31 +18,31 @@
   },
   {
    "n": 4,
-   "t": 73338
+   "t": 73818
   },
   {
    "n": 5,
-   "t": 103093
+   "t": 100601
   },
   {
    "n": 6,
-   "t": 131640
+   "t": 129148
   },
   {
    "n": 7,
-   "t": 158795
+   "t": 156303
   },
   {
    "n": 8,
-   "t": 181654
+   "t": 179463
   },
   {
    "n": 9,
-   "t": 230509
+   "t": 227693
   },
   {
    "n": 10,
-   "t": 253620
+   "t": 251164
   }
  ],
  "timeline": [
@@ -95,166 +95,163 @@
    "pinyin": ""
   },
   {
-   "t": 65890,
+   "t": 66178,
    "kind": "answer",
    "text": "我要做头发。",
    "pinyin": "Wǒ yào zuò tóufa."
   },
   {
-   "t": 73338,
+   "t": 73818,
    "kind": "base",
    "text": "我想剪头发。",
    "pinyin": "Wǒ xiǎng jiǎn tóufa."
   },
   {
-   "t": 82185,
-   "kind": "prompt",
-   "text": "髪を切りたいです。",
-   "pinyin": ""
-  },
-  {
-   "t": 85313,
+   "t": 82761,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 95261,
+   "t": 92745,
    "kind": "answer",
    "text": "你想剪头发吗？",
    "pinyin": "Nǐ xiǎng jiǎn tóufa ma?"
   },
   {
-   "t": 103093,
+   "t": 100601,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 107229,
+   "t": 104737,
    "kind": "prompt",
    "text": "最近ちょっと髪型を変えたいと思っています。",
    "pinyin": ""
   },
   {
-   "t": 122800,
+   "t": 120308,
    "kind": "answer",
    "text": "最近有点想换发型。",
    "pinyin": "Zuìjìn yǒudiǎn xiǎng huàn fàxíng."
   },
   {
-   "t": 131640,
+   "t": 129148,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 135776,
+   "t": 133284,
    "kind": "prompt",
    "text": "新しいスタイルを試してみるといいですよ。",
    "pinyin": ""
   },
   {
-   "t": 150460,
+   "t": 147968,
    "kind": "answer",
    "text": "可以试试新风格。",
    "pinyin": "Kěyǐ shìshi xīn fēnggé."
   },
   {
-   "t": 158795,
+   "t": 156303,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 162931,
+   "t": 160439,
    "kind": "prompt",
    "text": "ニキビができました。",
    "pinyin": ""
   },
   {
-   "t": 174039,
+   "t": 171727,
    "kind": "answer",
    "text": "我长痘痘了。",
    "pinyin": "Wǒ zhǎng dòudou le."
   },
   {
-   "t": 181654,
+   "t": 179463,
    "kind": "base",
    "text": "这件衣服怎么样？",
    "pinyin": "Zhè jiàn yīfu zěnmeyàng?"
   },
   {
-   "t": 190742,
+   "t": 188550,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 194470,
+   "t": 191918,
    "kind": "prompt",
    "text": "とてもよく似合っています。",
    "pinyin": ""
   },
   {
-   "t": 203542,
+   "t": 201134,
    "kind": "answer",
    "text": "非常适合你。",
-   "pinyin": "Fēicháng shìhé nǐ."
+   "pinyin": "Fēicháng shìhé nǐ.",
+   "tip": "「适合＋人」＝〜に似合う。"
   },
   {
-   "t": 209182,
+   "t": 206870,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 213053,
+   "t": 210238,
    "kind": "prompt",
    "text": "少し小さそうに見えます。",
    "pinyin": ""
   },
   {
-   "t": 222533,
+   "t": 219717,
    "kind": "answer",
    "text": "看上去有点小。",
-   "pinyin": "Kàn shàngqù yǒudiǎn xiǎo."
+   "pinyin": "Kàn shàngqù yǒudiǎn xiǎo.",
+   "tip": "「看上去〜」＝見たところ〜だ。"
   },
   {
-   "t": 230509,
+   "t": 227693,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 234645,
+   "t": 231829,
    "kind": "prompt",
    "text": "2着とも買いましょう。",
    "pinyin": ""
   },
   {
-   "t": 246052,
+   "t": 243453,
    "kind": "answer",
    "text": "两件都买吧。",
    "pinyin": "Liǎng jiàn dōu mǎi ba."
   },
   {
-   "t": 253620,
+   "t": 251164,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 257756,
+   "t": 255300,
    "kind": "prompt",
    "text": "これは限定品で、もう手に入りません。",
    "pinyin": ""
   },
   {
-   "t": 273856,
+   "t": 271400,
    "kind": "answer",
    "text": "这个是限定款，买不到了。",
-   "pinyin": "Zhège shì xiàndìngkuǎn, mǎi bu dào le."
+   "pinyin": "Zhège shì xiàndìngkuǎn, mǎi bu dào le.",
+   "tip": "「买不到」＝買おうとしても手に入らない。可能補語の否定。"
   }
  ]
 }

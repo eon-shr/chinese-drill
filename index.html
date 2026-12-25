@@ -46,6 +46,12 @@
   }
   #mainText { font-size: clamp(26px, 7vw, 44px); font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
   #pinyinText { font-size: clamp(15px, 4vw, 20px); color: var(--dim); overflow-wrap: anywhere; }
+  #tipText {
+    font-size: clamp(13px, 3.6vw, 16px); line-height: 1.6; color: var(--fg); text-align: left;
+    border-left: 3px solid var(--answer); background: var(--panel2);
+    border-radius: 6px; padding: 8px 12px; max-width: 34em;
+  }
+  #tipText:empty { display: none; }
   #mainText.kind-inst { color: var(--accent); }
   #mainText.kind-answer { color: var(--answer); }
   #mainText.kind-prompt { color: var(--prompt); font-size: clamp(20px, 5.5vw, 32px); }
@@ -85,6 +91,7 @@
   <span id="kindTag">－</span>
   <div id="mainText">レッスンを選んでください</div>
   <div id="pinyinText"></div>
+  <div id="tipText"></div>
 </div>
 
 <div id="controls">
@@ -113,6 +120,7 @@ const lessonSel = document.getElementById("lessonSel");
 const kindTag = document.getElementById("kindTag");
 const mainText = document.getElementById("mainText");
 const pinyinText = document.getElementById("pinyinText");
+const tipText = document.getElementById("tipText");
 const seek = document.getElementById("seek");
 const curTime = document.getElementById("curTime");
 const totTime = document.getElementById("totTime");
@@ -147,7 +155,7 @@ async function loadManifest() {
 async function loadLesson(idx, startSec = 0) {
   const l = lessons[idx];
   statusEl.textContent = "読み込み中…";
-  const res = await fetch(`data/${l.stem}_sync.json?v=${l.duration_ms}`);
+  const res = await fetch(`data/${l.stem}_sync.json?v=${l.duration_ms}`, { cache: "no-cache" });  // Tips だけ変えたときも新しい字幕を取る
   sync = await res.json();
   player.src = `audio/${l.stem}.mp3?v=${l.duration_ms}`;  // 再生成した音声が古いキャッシュで再生されないようにする
   player.load();
@@ -161,6 +169,7 @@ async function loadLesson(idx, startSec = 0) {
   mainText.textContent = sync.title;
   mainText.className = "";
   pinyinText.textContent = "";
+  tipText.textContent = "";
   statusEl.textContent = `全${sync.items.length}問`;
   if ("mediaSession" in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({
@@ -202,6 +211,7 @@ function updateDisplay() {
     mainText.textContent = cue.text;
     mainText.className = "kind-" + cue.kind;
     pinyinText.textContent = cue.pinyin || "";
+    tipText.textContent = cue.tip ? "Tips: " + cue.tip : "";
   }
   const qi = currentItemIndex();
   [...grid.children].forEach((b, i) => b.classList.toggle("active", i === qi));

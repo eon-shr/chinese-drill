@@ -4,189 +4,189 @@
   "lesson_id": "01_hsk1&2_L01",
   "title": "01 初級（HSK1-2）第1課 日常フレーズ",
   "items": 10,
-  "duration_ms": 383058
+  "duration_ms": 386323
  },
  {
   "stem": "02_hsk1&2_L02",
   "lesson_id": "02_hsk1&2_L02",
   "title": "02 初級（HSK1-2）第2課 あいさつ・決まり文句（瞬間作文）",
   "items": 10,
-  "duration_ms": 242916
+  "duration_ms": 254832
  },
  {
   "stem": "03_hsk1&2_L03",
   "lesson_id": "03_hsk1&2_L03",
   "title": "03 初級（HSK1-2）第3課 時間・起床",
   "items": 10,
-  "duration_ms": 320137
+  "duration_ms": 310242
  },
  {
   "stem": "04_hsk1&2_L04",
   "lesson_id": "04_hsk1&2_L04",
   "title": "04 初級（HSK1-2）第4課 買い物",
   "items": 10,
-  "duration_ms": 346420
+  "duration_ms": 347989
  },
  {
   "stem": "05_hsk1&2_L05",
   "lesson_id": "05_hsk1&2_L05",
   "title": "05 初級（HSK1-2）第5課 一日の行動",
   "items": 10,
-  "duration_ms": 287606
+  "duration_ms": 280715
  },
  {
   "stem": "06_hsk1&2_L06",
   "lesson_id": "06_hsk1&2_L06",
   "title": "06 初級（HSK1-2）第6課 食事",
   "items": 10,
-  "duration_ms": 315710
+  "duration_ms": 308482
  },
  {
   "stem": "07_hsk1&2_L07",
   "lesson_id": "07_hsk1&2_L07",
   "title": "07 初級（HSK1-2）第7課 聞き返し・お願い",
   "items": 10,
-  "duration_ms": 283626
+  "duration_ms": 286331
  },
  {
   "stem": "08_hsk1&2_L08",
   "lesson_id": "08_hsk1&2_L08",
   "title": "08 初級（HSK1-2）第8課 朝と夜（独り言）",
   "items": 10,
-  "duration_ms": 277635
+  "duration_ms": 281411
  },
  {
   "stem": "09_hsk1&2_L09",
   "lesson_id": "09_hsk1&2_L09",
   "title": "09 初級（HSK1-2）第9課 移動・外出",
   "items": 10,
-  "duration_ms": 248583
+  "duration_ms": 252924
  },
  {
   "stem": "10_hsk1&2_L10",
   "lesson_id": "10_hsk1&2_L10",
   "title": "10 初級（HSK1-2）第10課 気持ち・様子",
   "items": 10,
-  "duration_ms": 289150
+  "duration_ms": 299746
  },
  {
   "stem": "11_hsk3_L01",
   "lesson_id": "11_hsk3_L01",
   "title": "11 中級（HSK3）第1課 会話と日常",
   "items": 10,
-  "duration_ms": 381708
+  "duration_ms": 355277
  },
  {
   "stem": "12_hsk3_L02",
   "lesson_id": "12_hsk3_L02",
   "title": "12 中級（HSK3）第2課 自己紹介・趣味",
   "items": 10,
-  "duration_ms": 374816
+  "duration_ms": 343241
  },
  {
   "stem": "13_hsk3_L03",
   "lesson_id": "13_hsk3_L03",
   "title": "13 中級（HSK3）第3課 体調・お願い",
   "items": 10,
-  "duration_ms": 328578
+  "duration_ms": 319914
  },
  {
   "stem": "14_hsk3_L04",
   "lesson_id": "14_hsk3_L04",
   "title": "14 中級（HSK3）第4課 週末・予定・お誘い",
   "items": 10,
-  "duration_ms": 371896
+  "duration_ms": 363625
  },
  {
   "stem": "15_hsk3_L05",
   "lesson_id": "15_hsk3_L05",
   "title": "15 中級（HSK3）第5課 趣味・娯楽",
   "items": 10,
-  "duration_ms": 424718
+  "duration_ms": 416999
  },
  {
   "stem": "16_hsk3_L06",
   "lesson_id": "16_hsk3_L06",
   "title": "16 中級（HSK3）第6課 天気・季節",
   "items": 10,
-  "duration_ms": 344006
+  "duration_ms": 332151
  },
  {
   "stem": "17_hsk3_L07",
   "lesson_id": "17_hsk3_L07",
   "title": "17 中級（HSK3）第7課 仕事",
   "items": 10,
-  "duration_ms": 338494
+  "duration_ms": 325042
  },
  {
   "stem": "18_hsk3_L08",
   "lesson_id": "18_hsk3_L08",
   "title": "18 中級（HSK3）第8課 レストラン",
   "items": 10,
-  "duration_ms": 327142
+  "duration_ms": 314379
  },
  {
   "stem": "19_hsk3_L09",
   "lesson_id": "19_hsk3_L09",
   "title": "19 中級（HSK3）第9課 食の好み・食事の独り言",
   "items": 10,
-  "duration_ms": 299319
+  "duration_ms": 293091
  },
  {
   "stem": "20_hsk3_L10",
   "lesson_id": "20_hsk3_L10",
   "title": "20 中級（HSK3）第10課 家事・独り言",
   "items": 10,
-  "duration_ms": 274372
+  "duration_ms": 267528
  },
  {
   "stem": "21_hsk3_L11",
   "lesson_id": "21_hsk3_L11",
   "title": "21 中級（HSK3）第11課 身だしなみ・服",
   "items": 10,
-  "duration_ms": 283751
+  "duration_ms": 281296
  },
  {
   "stem": "22_hsk3_L12",
   "lesson_id": "22_hsk3_L12",
   "title": "22 中級（HSK3）第12課 出身・家族・海外",
   "items": 10,
-  "duration_ms": 405440
+  "duration_ms": 377593
  },
  {
   "stem": "23_hsk3_L13",
   "lesson_id": "23_hsk3_L13",
   "title": "23 中級（HSK3）第13課 連絡・トラブル",
   "items": 10,
-  "duration_ms": 342818
+  "duration_ms": 330986
  },
  {
   "stem": "24_hsk3_L14",
   "lesson_id": "24_hsk3_L14",
   "title": "24 中級（HSK3）第14課 健康・生活リズム",
   "items": 10,
-  "duration_ms": 320195
+  "duration_ms": 301495
  },
  {
   "stem": "25_hsk3_L15",
   "lesson_id": "25_hsk3_L15",
   "title": "25 中級（HSK3）第15課 街で・宿泊",
   "items": 10,
-  "duration_ms": 303606
+  "duration_ms": 290687
  },
  {
   "stem": "26_hsk4_L01",
   "lesson_id": "26_hsk4_L01",
   "title": "26 中級（HSK4）第1課 語順・文法（補語・比較・把・被）",
   "items": 10,
-  "duration_ms": 313656
+  "duration_ms": 300192
  },
  {
   "stem": "27_hsk4_L02",
   "lesson_id": "27_hsk4_L02",
   "title": "27 中級（HSK4）第2課 可能補語・方向補語（瞬間作文）",
   "items": 10,
-  "duration_ms": 294140
+  "duration_ms": 290773
  },
  {
   "stem": "28_hsk4_L03",

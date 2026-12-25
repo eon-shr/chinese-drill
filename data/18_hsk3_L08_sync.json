@@ -2,7 +2,7 @@
  "lesson_id": "18_hsk3_L08",
  "title": "18 中級（HSK3）第8課 レストラン",
  "mp3": "18_hsk3_L08.mp3",
- "duration_ms": 327142,
+ "duration_ms": 314379,
  "items": [
   {
    "n": 1,
@@ -14,35 +14,35 @@
   },
   {
    "n": 3,
-   "t": 69970
+   "t": 65978
   },
   {
    "n": 4,
-   "t": 104209
+   "t": 96921
   },
   {
    "n": 5,
-   "t": 136352
+   "t": 125828
   },
   {
    "n": 6,
-   "t": 182062
+   "t": 172427
   },
   {
    "n": 7,
-   "t": 210214
+   "t": 200578
   },
   {
    "n": 8,
-   "t": 234729
+   "t": 225093
   },
   {
    "n": 9,
-   "t": 264584
+   "t": 254948
   },
   {
    "n": 10,
-   "t": 294679
+   "t": 285044
   }
  ],
  "timeline": [
@@ -72,222 +72,204 @@
   },
   {
    "t": 37691,
-   "kind": "prompt",
-   "text": "何かおすすめはありますか？",
-   "pinyin": ""
-  },
-  {
-   "t": 41323,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 45051,
+   "t": 41059,
    "kind": "prompt",
    "text": "新しくオープンしたレストランでホイコーローを試してみるといいですよ。",
    "pinyin": ""
   },
   {
-   "t": 59066,
+   "t": 55074,
    "kind": "answer",
    "text": "可以去新开的饭店尝尝回锅肉。",
-   "pinyin": "Kěyǐ qù xīn kāi de fàndiàn chángchang huíguōròu."
+   "pinyin": "Kěyǐ qù xīn kāi de fàndiàn chángchang huíguōròu.",
+   "tip": "動詞の重ね型「尝尝」＝ちょっと〜してみる。"
   },
   {
-   "t": 69970,
+   "t": 65978,
    "kind": "base",
    "text": "有没有预订？",
    "pinyin": "Yǒu méiyǒu yùdìng?"
   },
   {
-   "t": 78266,
-   "kind": "prompt",
-   "text": "ご予約はありますか？",
-   "pinyin": ""
-  },
-  {
-   "t": 81490,
+   "t": 74706,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 85362,
+   "t": 78074,
    "kind": "prompt",
    "text": "あっ、予約を忘れました。",
    "pinyin": ""
   },
   {
-   "t": 95417,
+   "t": 88129,
    "kind": "answer",
-   "text": "啊，我忘记预定了。",
-   "pinyin": "Ā, wǒ wàngjì yùdìng le."
+   "text": "啊，我忘记预订了。",
+   "pinyin": "Ā, wǒ wàngjì yùdìng le.",
+   "tip": "「忘记＋動詞＋了」＝〜するのを忘れた。"
   },
   {
-   "t": 104209,
+   "t": 96921,
    "kind": "base",
-   "text": "这家店不用预定。",
+   "text": "这家店不用预订。",
    "pinyin": "Zhè jiā diàn búyòng yùdìng."
   },
   {
-   "t": 113945,
-   "kind": "prompt",
-   "text": "この店は予約不要です。",
-   "pinyin": ""
-  },
-  {
-   "t": 117601,
+   "t": 106657,
    "kind": "inst",
    "text": "请用“吗”改成疑问句",
    "pinyin": ""
   },
   {
-   "t": 127944,
+   "t": 117181,
    "kind": "answer",
-   "text": "这家店要预定吗？",
-   "pinyin": "Zhè jiā diàn yào yùdìng ma?"
+   "text": "这家店不用预订吗？",
+   "pinyin": "Zhè jiā diàn búyòng yùdìng ma?",
+   "tip": "「不用〜」＝〜しなくていい。"
   },
   {
-   "t": 136352,
+   "t": 125828,
    "kind": "base",
    "text": "还吃得下吗？",
    "pinyin": "Hái chī de xià ma?"
   },
   {
-   "t": 144984,
+   "t": 134700,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 148712,
+   "t": 138068,
    "kind": "prompt",
    "text": "もう一品頼みましょう。",
    "pinyin": ""
   },
   {
-   "t": 157471,
+   "t": 147188,
    "kind": "answer",
    "text": "再点一个菜。",
-   "pinyin": "Zài diǎn yí ge cài."
+   "pinyin": "Zài diǎn yí ge cài.",
+   "tip": "「再＋動詞」＝さらに〜する。"
   },
   {
-   "t": 162823,
+   "t": 152779,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 166695,
+   "t": 156147,
    "kind": "prompt",
    "text": "お腹いっぱいです。",
    "pinyin": ""
   },
   {
-   "t": 174927,
+   "t": 164883,
    "kind": "answer",
    "text": "我吃饱了。",
-   "pinyin": "Wǒ chī bǎo le."
+   "pinyin": "Wǒ chī bǎo le.",
+   "tip": "「吃饱」は結果補語（食べて満腹になる）。"
   },
   {
-   "t": 182062,
+   "t": 172427,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 186198,
+   "t": 176563,
    "kind": "prompt",
    "text": "この店の料理がとても気に入りました。",
    "pinyin": ""
   },
   {
-   "t": 201014,
+   "t": 191378,
    "kind": "answer",
    "text": "我很喜欢这家餐厅的菜。",
    "pinyin": "Wǒ hěn xǐhuan zhè jiā cāntīng de cài."
   },
   {
-   "t": 210214,
+   "t": 200578,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 214349,
+   "t": 204714,
    "kind": "prompt",
    "text": "今度また来ましょう。",
    "pinyin": ""
   },
   {
-   "t": 226201,
+   "t": 216565,
    "kind": "answer",
    "text": "下次我们可以再来。",
    "pinyin": "Xiàcì wǒmen kěyǐ zài lái."
   },
   {
-   "t": 234729,
+   "t": 225093,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 238865,
+   "t": 229229,
    "kind": "prompt",
    "text": "よく行くレストランは何という名前ですか？",
    "pinyin": ""
   },
   {
-   "t": 254544,
+   "t": 244909,
    "kind": "answer",
    "text": "你常去的餐厅叫什么名字？",
    "pinyin": "Nǐ cháng qù de cāntīng jiào shénme míngzi?"
   },
   {
-   "t": 264584,
+   "t": 254948,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 268720,
+   "t": 259084,
    "kind": "prompt",
    "text": "お水は温かいのと常温、どちらにしますか？",
    "pinyin": ""
   },
   {
-   "t": 285024,
+   "t": 275388,
    "kind": "answer",
    "text": "水要喝热的还是常温？",
-   "pinyin": "Shuǐ yào hē rè de háishi chángwēn?"
+   "pinyin": "Shuǐ yào hē rè de háishi chángwēn?",
+   "tip": "選ばせる疑問文は「A还是B？」。「吗」は付けない。"
   },
   {
-   "t": 294679,
+   "t": 285044,
    "kind": "base",
    "text": "你喜欢喝什么茶？",
    "pinyin": "Nǐ xǐhuan hē shénme chá?"
   },
   {
-   "t": 304247,
-   "kind": "prompt",
-   "text": "どんなお茶が好きですか？",
-   "pinyin": ""
-  },
-  {
-   "t": 307615,
+   "t": 294611,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 311343,
+   "t": 297979,
    "kind": "prompt",
    "text": "緑茶がいいですね。",
    "pinyin": ""
   },
   {
-   "t": 319814,
+   "t": 306811,
    "kind": "answer",
    "text": "绿茶不错。",
    "pinyin": "Lǜchá búcuò."

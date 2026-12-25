@@ -2,7 +2,7 @@
  "lesson_id": "15_hsk3_L05",
  "title": "15 中級（HSK3）第5課 趣味・娯楽",
  "mp3": "15_hsk3_L05.mp3",
- "duration_ms": 424718,
+ "duration_ms": 416999,
  "items": [
   {
    "n": 1,
@@ -14,35 +14,35 @@
   },
   {
    "n": 3,
-   "t": 60662
+   "t": 57270
   },
   {
    "n": 4,
-   "t": 110548
+   "t": 106353
   },
   {
    "n": 5,
-   "t": 162619
+   "t": 157919
   },
   {
    "n": 6,
-   "t": 216909
+   "t": 211405
   },
   {
    "n": 7,
-   "t": 261568
+   "t": 257024
   },
   {
    "n": 8,
-   "t": 316722
+   "t": 311458
   },
   {
    "n": 9,
-   "t": 355317
+   "t": 345485
   },
   {
    "n": 10,
-   "t": 397443
+   "t": 389724
   }
  ],
  "timeline": [
@@ -72,306 +72,305 @@
   },
   {
    "t": 38399,
-   "kind": "prompt",
-   "text": "ポップスのほうが好きです。",
-   "pinyin": ""
-  },
-  {
-   "t": 41791,
    "kind": "inst",
    "text": "请改成否定句",
    "pinyin": ""
   },
   {
-   "t": 51846,
+   "t": 48454,
    "kind": "answer",
    "text": "我不太喜欢流行音乐。",
-   "pinyin": "Wǒ bú tài xǐhuan liúxíng yīnyuè."
+   "pinyin": "Wǒ bú tài xǐhuan liúxíng yīnyuè.",
+   "tip": "「不太〜」＝あまり〜ない。「比较」は否定文で使わない。"
   },
   {
-   "t": 60662,
+   "t": 57270,
    "kind": "base",
    "text": "最近有看书吗？",
    "pinyin": "Zuìjìn yǒu kàn shū ma?"
   },
   {
-   "t": 69678,
+   "t": 66286,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 73406,
+   "t": 69654,
    "kind": "prompt",
    "text": "小説を1冊読みました。",
    "pinyin": ""
   },
   {
-   "t": 82801,
+   "t": 79085,
    "kind": "answer",
    "text": "看了一本小说。",
-   "pinyin": "Kànle yì běn xiǎoshuō."
+   "pinyin": "Kànle yì běn xiǎoshuō.",
+   "tip": "数量があるとき「了」は動詞の直後に置く。"
   },
   {
-   "t": 88609,
+   "t": 84917,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 92481,
+   "t": 88285,
    "kind": "prompt",
    "text": "最近はあまり読んでいません。",
    "pinyin": ""
   },
   {
-   "t": 102309,
+   "t": 98113,
    "kind": "answer",
    "text": "最近没怎么看书。",
-   "pinyin": "Zuìjìn méi zěnme kàn shū."
+   "pinyin": "Zuìjìn méi zěnme kàn shū.",
+   "tip": "「没怎么＋動詞」＝あまり〜していない。"
   },
   {
-   "t": 110548,
+   "t": 106353,
    "kind": "base",
    "text": "最近有没有运动？",
    "pinyin": "Zuìjìn yǒu méiyǒu yùndòng?"
   },
   {
-   "t": 119900,
+   "t": 115704,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 123628,
+   "t": 119072,
    "kind": "prompt",
    "text": "たまにランニングに行きます。",
    "pinyin": ""
   },
   {
-   "t": 132628,
+   "t": 128288,
    "kind": "answer",
    "text": "偶尔去跑步。",
-   "pinyin": "Ǒu'ěr qù pǎobù."
+   "pinyin": "Ǒu'ěr qù pǎobù.",
+   "tip": "「偶尔」＝たまに。動詞の前に置く。"
   },
   {
-   "t": 138195,
+   "t": 134000,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 142067,
+   "t": 137368,
    "kind": "prompt",
    "text": "最近忙しすぎて時間がありません。",
    "pinyin": ""
   },
   {
-   "t": 153395,
+   "t": 148695,
    "kind": "answer",
    "text": "最近太忙，没时间。",
    "pinyin": "Zuìjìn tài máng, méi shíjiān."
   },
   {
-   "t": 162619,
+   "t": 157919,
    "kind": "base",
    "text": "最近有没有学新的东西？",
    "pinyin": "Zuìjìn yǒu méiyǒu xué xīn de dōngxi?"
   },
   {
-   "t": 173722,
+   "t": 169023,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 177450,
+   "t": 172390,
    "kind": "prompt",
    "text": "プログラミングを少し勉強しています。",
    "pinyin": ""
   },
   {
-   "t": 187638,
+   "t": 182614,
    "kind": "answer",
    "text": "在学点编程。",
-   "pinyin": "Zài xué diǎn biānchéng."
+   "pinyin": "Zài xué diǎn biānchéng.",
+   "tip": "「在＋動詞」＝〜している。「学点」は「学一点」の略。"
   },
   {
-   "t": 193470,
+   "t": 188470,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 197342,
+   "t": 191838,
    "kind": "prompt",
    "text": "最近は特に新しいことは学んでいません。",
    "pinyin": ""
   },
   {
-   "t": 208525,
+   "t": 203022,
    "kind": "answer",
    "text": "最近没怎么学新的。",
-   "pinyin": "Zuìjìn méi zěnme xué xīn de."
+   "pinyin": "Zuìjìn méi zěnme xué xīn de.",
+   "tip": "「没怎么＋動詞」＝あまり〜していない。"
   },
   {
-   "t": 216909,
+   "t": 211405,
    "kind": "base",
    "text": "喜欢旅行吗？",
    "pinyin": "Xǐhuan lǚxíng ma?"
   },
   {
-   "t": 225613,
+   "t": 220301,
    "kind": "inst",
    "text": "请用肯定句回答",
    "pinyin": ""
   },
   {
-   "t": 234420,
+   "t": 229757,
    "kind": "answer",
    "text": "很喜欢。",
    "pinyin": "Hěn xǐhuan."
   },
   {
-   "t": 239340,
+   "t": 235300,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 243212,
+   "t": 238668,
    "kind": "prompt",
    "text": "家でのんびりするほうが好きです。",
    "pinyin": ""
   },
   {
-   "t": 253232,
+   "t": 248688,
    "kind": "answer",
    "text": "我更喜欢宅在家。",
-   "pinyin": "Wǒ gèng xǐhuan zhái zài jiā."
+   "pinyin": "Wǒ gèng xǐhuan zhái zài jiā.",
+   "tip": "「更喜欢〜」＝〜のほうが好き。"
   },
   {
-   "t": 261568,
+   "t": 257024,
    "kind": "base",
    "text": "喜欢甜食吗？",
    "pinyin": "Xǐhuan tiánshí ma?"
   },
   {
-   "t": 270367,
+   "t": 265967,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 274095,
+   "t": 269335,
    "kind": "prompt",
    "text": "大好きです、プリンが好きです。",
    "pinyin": ""
   },
   {
-   "t": 284871,
+   "t": 280111,
    "kind": "answer",
    "text": "很喜欢，我喜欢布丁。",
    "pinyin": "Hěn xǐhuan, wǒ xǐhuan bùdīng."
   },
   {
-   "t": 292191,
+   "t": 287431,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 296062,
+   "t": 290799,
    "kind": "prompt",
    "text": "最近ダイエット中で、あまり食べません。",
    "pinyin": ""
   },
   {
-   "t": 307450,
+   "t": 302186,
    "kind": "answer",
    "text": "最近减肥，不怎么吃。",
-   "pinyin": "Zuìjìn jiǎnféi, bù zěnme chī."
+   "pinyin": "Zuìjìn jiǎnféi, bù zěnme chī.",
+   "tip": "「不怎么＋動詞」＝あまり〜しない（習慣）。「没怎么」は「していない」。"
   },
   {
-   "t": 316722,
+   "t": 311458,
    "kind": "base",
    "text": "最近看什么电视剧？",
    "pinyin": "Zuìjìn kàn shénme diànshìjù?"
   },
   {
-   "t": 326938,
-   "kind": "prompt",
-   "text": "最近どんなドラマを見ていますか？",
-   "pinyin": ""
-  },
-  {
-   "t": 331001,
+   "t": 321674,
    "kind": "inst",
-   "text": "请用否定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 334873,
+   "t": 325042,
    "kind": "prompt",
    "text": "最近は気に入ったドラマがありません。",
    "pinyin": ""
   },
   {
-   "t": 345925,
+   "t": 336093,
    "kind": "answer",
    "text": "最近没啥喜欢的电视剧。",
-   "pinyin": "Zuìjìn méi shá xǐhuan de diànshìjù."
+   "pinyin": "Zuìjìn méi shá xǐhuan de diànshìjù.",
+   "tip": "「没啥」は「没什么」の口語。"
   },
   {
-   "t": 355317,
+   "t": 345485,
    "kind": "base",
    "text": "你养宠物吗？",
    "pinyin": "Nǐ yǎng chǒngwù ma?"
   },
   {
-   "t": 363540,
+   "t": 354189,
    "kind": "inst",
-   "text": "请用肯定句回答",
+   "text": "请这样回答",
    "pinyin": ""
   },
   {
-   "t": 367268,
+   "t": 357557,
    "kind": "prompt",
    "text": "猫を1匹飼っています。",
    "pinyin": ""
   },
   {
-   "t": 376328,
+   "t": 366868,
    "kind": "answer",
    "text": "我养了一只猫。",
-   "pinyin": "Wǒ yǎngle yì zhī māo."
+   "pinyin": "Wǒ yǎngle yì zhī māo.",
+   "tip": "数量があるとき「了」は動詞の直後に置く。"
   },
   {
-   "t": 381824,
+   "t": 372532,
    "kind": "inst",
    "text": "请用否定句回答",
    "pinyin": ""
   },
   {
-   "t": 390667,
+   "t": 382132,
    "kind": "answer",
-   "text": "没有养。",
-   "pinyin": "Méiyǒu yǎng."
+   "text": "我不养宠物。",
+   "pinyin": "Wǒ bù yǎng chǒngwù.",
+   "tip": "習慣・意志の否定は「不」。"
   },
   {
-   "t": 397443,
+   "t": 389724,
    "kind": "inst",
    "text": "请把日语翻译成中文",
    "pinyin": ""
   },
   {
-   "t": 401579,
+   "t": 393859,
    "kind": "prompt",
    "text": "最近、料理を習い始めました。",
    "pinyin": ""
   },
   {
-   "t": 415975,
+   "t": 408255,
    "kind": "answer",
    "text": "最近开始学做菜了。",
    "pinyin": "Zuìjìn kāishǐ xué zuò cài le."
